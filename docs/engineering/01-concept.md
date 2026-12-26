@@ -44,7 +44,7 @@ and no count stands on it.
 |---|---|---|
 | The comb (home) | `/` | One comb with the first channels, each as wide as its share, and the field "Find in the museum", which searches everything. |
 | A share | `/share/<facet>/` | One way to divide what the museum holds: by land, by period, by kind, by holder, by language of the sources. |
-| A land | `/land/<slug>/` | One land of the country: its places, its periods, its peoples and languages. |
+| A land | `/region/<slug>/` | One land of the country: its places, its periods, its peoples and languages. |
 | A period | `/period/<slug>/` | One period: states, peoples, places. |
 | A place | `/place/<slug>/` | A city, a town, a village, an oasis, a site. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and who holds it. |

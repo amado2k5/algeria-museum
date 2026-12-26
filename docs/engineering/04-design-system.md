@@ -24,8 +24,8 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#FDFCFA` | `#1D2019` |
-| `ground2` | `#EDE2CC` | `#262540` |
+| `ground` | `#FEFEFE` | `#1D2019` |
+| `ground2` | `#EED7B6` | `#262540` |
 | `ink` | `#1F1B16` | `#F3EEE2` |
 | `ink2` | `#554E44` | `#BDB7A8` |
 | `rule` | `#857B68` | `#7C8094` |
@@ -35,7 +35,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `accent` | `#9E6113` | `#8FA0FF` |
 | `onAccent` | `#FFFFFF` | `#14161F` |
 | `focus` | `#1F4E8C` | `#8FA0FF` |
-| `focus_on_accent` | `#FDFCFA` | `#1D2019` |
+| `focus_on_accent` | `#FEFEFE` | `#1D2019` |
 
 ### 1.1 Contrast
 
@@ -45,22 +45,22 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#1F1B16` | `#FDFCFA` | 16.70 | 4.5 |
-| light | ground | ink2 | `#554E44` | `#FDFCFA` | 8.00 | 4.5 |
-| light | ground | link | `#1F1B16` | `#FDFCFA` | 16.70 | 4.5 |
-| light | ground | visited | `#554E44` | `#FDFCFA` | 8.00 | 4.5 |
-| light | ground | rule | `#857B68` | `#FDFCFA` | 4.07 | 3 |
-| light | ground | focus | `#1F4E8C` | `#FDFCFA` | 8.11 | 3 |
-| light | ground | band | `#9E6113` | `#FDFCFA` | 4.91 | 3 |
-| light | ground | accent | `#9E6113` | `#FDFCFA` | 4.91 | 3 |
-| light | ground2 | ink | `#1F1B16` | `#EDE2CC` | 13.33 | 4.5 |
-| light | ground2 | ink2 | `#554E44` | `#EDE2CC` | 6.39 | 4.5 |
-| light | ground2 | link | `#1F1B16` | `#EDE2CC` | 13.33 | 4.5 |
-| light | ground2 | visited | `#554E44` | `#EDE2CC` | 6.39 | 4.5 |
-| light | ground2 | focus | `#1F4E8C` | `#EDE2CC` | 6.47 | 3 |
-| light | ground2 | band | `#9E6113` | `#EDE2CC` | 3.92 | 3 |
+| light | ground | ink | `#1F1B16` | `#FEFEFE` | 16.98 | 4.5 |
+| light | ground | ink2 | `#554E44` | `#FEFEFE` | 8.14 | 4.5 |
+| light | ground | link | `#1F1B16` | `#FEFEFE` | 16.98 | 4.5 |
+| light | ground | visited | `#554E44` | `#FEFEFE` | 8.14 | 4.5 |
+| light | ground | rule | `#857B68` | `#FEFEFE` | 4.14 | 3 |
+| light | ground | focus | `#1F4E8C` | `#FEFEFE` | 8.24 | 3 |
+| light | ground | band | `#9E6113` | `#FEFEFE` | 4.99 | 3 |
+| light | ground | accent | `#9E6113` | `#FEFEFE` | 4.99 | 3 |
+| light | ground2 | ink | `#1F1B16` | `#EED7B6` | 12.25 | 4.5 |
+| light | ground2 | ink2 | `#554E44` | `#EED7B6` | 5.87 | 4.5 |
+| light | ground2 | link | `#1F1B16` | `#EED7B6` | 12.25 | 4.5 |
+| light | ground2 | visited | `#554E44` | `#EED7B6` | 5.87 | 4.5 |
+| light | ground2 | focus | `#1F4E8C` | `#EED7B6` | 5.95 | 3 |
+| light | ground2 | band | `#9E6113` | `#EED7B6` | 3.60 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#9E6113` | 5.03 | 4.5 |
-| light | accent | focus | `#FDFCFA` | `#9E6113` | 4.91 | 3 |
+| light | accent | focus | `#FEFEFE` | `#9E6113` | 4.99 | 3 |
 | dark | ground | ink | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
 | dark | ground | ink2 | `#BDB7A8` | `#1D2019` | 8.25 | 4.5 |
 | dark | ground | link | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
@@ -173,8 +173,8 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 ### 3.1 Addresses and words that are this museum's own
 
-- The museum's own structures: `/share/<facet>/`, `/land/<slug>/`, `/land/<slug>/<period>/`.
-- A class whose page stands at an own address: `area` at `/land/<slug>/`. The class address redirects to it (engine decision E16).
+- The museum's own structures: `/share/<facet>/`, `/region/<slug>/`, `/region/<slug>/<period>/`.
+- A class whose page stands at an own address: `area` at `/region/<slug>/`. The class address redirects to it (engine decision E16).
 - Periods stand at the class address `/period/<slug>/`, without an address of their own.
 - Lists by name stand under `/ledger/`, and the page that ties two records is `/channel/`.
 - The header: Lands, Periods, Peoples, Things, Holders. The field in it says "Find in the museum". The move words:

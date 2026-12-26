@@ -12,15 +12,15 @@ build reads. `<slug>` is the last part of an address.
 ```
 /                                    the comb (home)
 /share/                              every way to divide what the museum holds
-/share/land/                         Lands: the comb by land
+/share/region/                         Lands: the comb by land
 /share/period/                       Periods: the comb by period
 /share/people/                       Peoples: the peoples and communities, in equal channels
 /share/kind/                         Things: the comb by kind of thing
 /share/holder/                       Holders: the comb by holder
 /share/language/                     the comb of the sources by their language
 /share/language/<lang>/              the sources in one language
-/land/<slug>/                        a land (stands for the class area)
-/land/<slug>/<period>/               one land in one period
+/region/<slug>/                        a land (stands for the class area)
+/region/<slug>/<period>/               one land in one period
 /period/<slug>/                      a period (class period)
 /place/<slug>/                       a city, a town, a village, an oasis, a site
 /monument/<slug>/                    a monument or a site with buildings
@@ -65,7 +65,7 @@ A list with more than 100 rows has further pages: `<address>2/`, `<address>3/`. 
 
 | Class | The museum's own structure | Where the page is | What the class address does |
 |---|---|---|---|
-| `area` | a land | `/land/<slug>/` | `/area/<slug>/` redirects for good to `/land/<slug>/` |
+| `area` | a land | `/region/<slug>/` | `/area/<slug>/` redirects for good to `/region/<slug>/` |
 | `period` | a period | `/period/<slug>/` | it is the page |
 | the 13 others | none | `/<class>/<slug>/` | it is the page |
 
@@ -74,7 +74,7 @@ land. The page of the period links to it there.
 
 ### The lists that the engine asks for
 
-`classIndex` of the museum: `area` is `/share/land/`, `period` is `/share/period/`, and every other class is
+`classIndex` of the museum: `area` is `/share/region/`, `period` is `/share/period/`, and every other class is
 `/ledger/<class>/`. The engine builds the address of a list of one kind from it: `/ledger/<class>/kind/<kind>/`.
 
 ## 2. The page types
@@ -83,16 +83,16 @@ land. The page of the period links to it there.
 |---|---|---|---|---|
 | 1 | The comb (home) | `/` | `home` | no |
 | 2 | The shares | `/share/` | `shares` | no |
-| 3 | Lands | `/share/land/` | `share-land` | no |
+| 3 | Lands | `/share/region/` | `share-land` | no |
 | 4 | Periods | `/share/period/` | `share-period` | no |
 | 5 | Peoples | `/share/people/` | `share-people` | no |
 | 6 | Things | `/share/kind/` | `share-kind` | no |
 | 7 | Holders | `/share/holder/` | `share-holder` | no |
 | 8 | Languages of the sources | `/share/language/` | `share-language` | no |
 | 9 | Sources in one language | `/share/language/<lang>/` | `language` | no |
-| 10 | A land | `/land/<slug>/` | `land` | yes |
+| 10 | A land | `/region/<slug>/` | `land` | yes |
 | 11 | A period | `/period/<slug>/` | `period` | yes |
-| 12 | A land in a period | `/land/<slug>/<period>/` | `land-period` | no |
+| 12 | A land in a period | `/region/<slug>/<period>/` | `land-period` | no |
 | 13 | A place | `/place/<slug>/` | `place` | yes |
 | 14 | A monument | `/monument/<slug>/` | `monument` | yes |
 | 15 | A road | `/route/<slug>/` | `route` | yes |
@@ -210,7 +210,7 @@ button that stays hidden until its script runs.
 - **Title:** "The shares". **Description:** "Six ways to divide what this museum holds, each one counted."
 - **Card:** `/share.jpg`. **Family:** `shares`.
 
-### 2.3 Lands: `/share/land/`
+### 2.3 Lands: `/share/region/`
 
 - **For:** the whole country at once, and the comparison that the concept asks for.
 - **Blocks:**
@@ -339,7 +339,7 @@ button that stays hidden until its script runs.
 - **Title:** "Sources in <language>". **Description:** "The <n> sources of this museum in <language>."
 - **Card:** `/share.jpg`. **Family:** `language`.
 
-### 2.10 A land: `/land/<slug>/`
+### 2.10 A land: `/region/<slug>/`
 
 - **For:** one land: its places, its periods, its peoples and its languages.
 - **Blocks:**
@@ -360,7 +360,7 @@ button that stays hidden until its script runs.
 - **Data:** `areaView` (`record`, `total`, `groups`, `chapters`, `units`, `before`, `after`), `figure`, `cites`,
   `name`.
 - **Fields:** the record of the class `area`: `names`, `desc`, `facts`, `img`, `src`; and `area` of all others.
-- **A channel leads to** `/land/<slug>/<period>/`.
+- **A channel leads to** `/region/<slug>/<period>/`.
 - **Pictures:** the lead picture is a place or a thing of the land. No picture of dunes at sunset.
 - **Without scripts:** the same page. **Three states:** none.
 - **With no record:** "The museum has no record of this land yet." The provinces still stand.
@@ -391,7 +391,7 @@ button that stays hidden until its script runs.
   of all others.
 - **The count of sources:** each source of a record of this period is counted once. A channel leads to
   `/ledger/source/kind/<kind>/`.
-- **A channel leads to** `/land/<land>/<slug>/`.
+- **A channel leads to** `/region/<land>/<slug>/`.
 - **Titles of periods** are those of the concept, word for word.
 - **The periods "French rule" and "The war of independence"** have the quiet tone: their comb is a plain list with
   counts, and they have no lead picture. Their text gives dated facts and links to the quiet pages.
@@ -400,7 +400,7 @@ button that stays hidden until its script runs.
 - **Title:** the title of the period. **Description:** `description` of its record.
 - **Card:** a picture card when allowed; never for the two periods with the quiet tone. **Family:** `period`.
 
-### 2.12 A land in a period: `/land/<slug>/<period>/`
+### 2.12 A land in a period: `/region/<slug>/<period>/`
 
 - **For:** the page that a channel of a land or of a period opens.
 - **Blocks:**
@@ -529,7 +529,7 @@ button that stays hidden until its script runs.
   10. "Follow the channel": the next holder in the same country.
 - **Data:** `recordView` (`groups`, `facts`, `ids`), `holdings`, `listView` for the full list, `thumb`.
 - **Fields:** the edges `held_by` that point here; `located_in`; `facts`; `src`.
-- **The channels lead to** the full list for a kind, and to `/land/<slug>/` for a land.
+- **The channels lead to** the full list for a kind, and to `/region/<slug>/` for a land.
 - **The line that prevents a mistake:** "This counts the records of this museum. The holder may keep more."
 - **The full list** is `/holder/<slug>/i-held-by-object/`, made as page type 26.
 - **Without scripts:** the same page. **Three states:** none.
@@ -991,7 +991,7 @@ button that stays hidden until its script runs.
 | Order | Word | Address | On a phone |
 |---|---|---|---|
 | 1 | The Share (the name) | `/` | first line, left |
-| 2 | Lands | `/share/land/` | second line |
+| 2 | Lands | `/share/region/` | second line |
 | 3 | Periods | `/share/period/` | second line |
 | 4 | Peoples | `/share/people/` | second line |
 | 5 | Things | `/share/kind/` | second line |
@@ -1150,7 +1150,7 @@ The share of the country's area and people is not a figure of the museum. It is 
 1. The header words lead to pages under `/share/`: `land`, `period`, `people`, `kind` and `holder`.
 2. `people` is a sixth way to divide. The concept names five; the header word Peoples needs a page.
 3. `/share/` itself is a page: the list of the six ways.
-4. One land in one period has the address `/land/<slug>/<period>/`. The period links to it there.
+4. One land in one period has the address `/region/<slug>/<period>/`. The period links to it there.
 5. The lists from A to Z stand under `/ledger/`.
 6. The page of the graph is `/channel/`.
 7. The field says "Find in the museum" in the header and on the home page, and it searches everything. A visitor can
