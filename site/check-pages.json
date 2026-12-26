@@ -10,7 +10,7 @@
  "also": ["/region/kabylia/", "/ledger/group/", "/about/method/", "/about/privacy/"],
  "scripted": [
   { "fills": "names-found", "page": "/search/#q=Tahert", "service": "search", "ready": "[data-answered]", "region": "#names-found", "empty": "/search/#q=zzzz+qqqq" },
-  { "fills": "texts-found", "page": "/search/#q=manuscript", "service": "texts", "ready": "[data-answered]", "region": "#texts-found", "empty": "/search/#q=zzzz+qqqq" },
+  { "fills": "texts-found", "page": "/search/#q=winter", "service": "texts", "ready": "[data-answered]", "region": "#texts-found", "empty": "/search/#q=zzzz+qqqq" },
   { "fills": "map", "page": "/map/?at=place/tahert", "service": "search", "ready": "[data-map-ready]", "region": "#map", "empty": "/map/#box=20,40,21,41" },
   { "fills": "between-names", "page": "/channel/#to=Tahert", "service": "search", "ready": "[data-between-ready]", "region": "#between-names", "empty": "/channel/#to=zzzzqqqq" },
   { "fills": "between", "page": "/channel/?from=place/tahert&to=person/abd-al-rahman-ibn-rustam", "service": "graph", "ready": "[data-between-ready]", "region": "#between",

@@ -10,9 +10,12 @@ export function el(tag, attrs, ...kids) {
 }
 
 const files = new Map();
-/** One file of the build, or null when it did not come. A file that failed is asked for again the next time. */
+/**
+ * One file of the build. Null: it did not come, and it is asked for again the next time. Undefined: the build has no such file,
+ * because no name or no text holds such a word.
+ */
 export function load(url) {
-  if (!files.has(url)) files.set(url, fetch(url).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((x) => { if (x === null) files.delete(url); return x; }));
+  if (!files.has(url)) files.set(url, fetch(url).then((r) => (r.ok ? r.json() : r.status === 404 ? undefined : null)).catch(() => null).then((x) => { if (x === null) files.delete(url); return x; }));
   return files.get(url);
 }
 

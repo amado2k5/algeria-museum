@@ -46,7 +46,7 @@ function storyPage(ctx: Ctx, story: Story, r: R, next: R | undefined): void {
   ctx.page(r.url, document(store, { url: r.url, title: story.title, desc: story.line, ...(quiet ? { tone: quiet.tone } : {}), trail: [everything(store), { text: t('home.stories'), href: listUrl('story') }], top: h`<h1>${story.title}</h1>${lede(story.line)}` }, h`
 <div class="block">${intro}</div>
 ${parts.map((p) => p.html)}
-<p class="block small">${writtenLine(story.front)}</p>
+<div class="block joined">${writtenLine(story.front)}</div>
 ${sources(sourceRows(store, notes), story.title, r.url)}
 ${follow([
     next ? { text: t('follow.next', next.label), href: next.url } : undefined,

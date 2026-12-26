@@ -51,7 +51,9 @@ async function ask(raw, scope) {
   const mine = ++turn;
   if (!word) { names.replaceChildren(); texts.replaceChildren(); said.textContent = before; root.removeAttribute('data-asked'); return; }
   root.setAttribute('data-asked', '');
-  const [found, list] = await Promise.all([look(word).then((x) => within(x, scope)), passages(word).catch(() => null)]);
+  // The names come first: their index brings the spellings by which the texts are looked up too.
+  const found = within(await look(word), scope);
+  const list = await passages(word).catch(() => null);
   // The answer to an older question is dropped.
   if (mine !== turn) return;
   showNames(found, word, scope);
