@@ -1,0 +1,11 @@
+{
+ "about": "The kind that this museum adds to the engine's: a unit of government of Algeria.",
+ "kinds": {
+  "place": {
+   "district": [
+    "district",
+    "districts"
+   ]
+  }
+ }
+}

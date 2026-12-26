@@ -1,0 +1,31 @@
+{
+ "about": "The units of government. The thin slice names one province and one district, from Wikidata; the others follow with the first import of places.",
+ "unit_key": "unit",
+ "levels": [
+  {
+   "kind": "country",
+   "rank": 5
+  },
+  {
+   "kind": "province",
+   "rank": 4,
+   "words": [
+    "Province"
+   ]
+  },
+  {
+   "kind": "district",
+   "rank": 3,
+   "words": [
+    "District"
+   ]
+  }
+ ],
+ "units": [
+  {
+   "unit": "tiaret",
+   "kind": "province",
+   "name": "Tiaret Province"
+  }
+ ]
+}

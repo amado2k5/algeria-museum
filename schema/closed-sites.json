@@ -1,0 +1,20 @@
+{
+ "about": "Sites whose robots.txt says no to the reading of this museum's makers, as read on the day named. None of them is a source of a record.",
+ "sites": [
+  [
+   "persee.fr",
+   "The robots.txt disallows every agent but named search engines",
+   "2026-12-26"
+  ],
+  [
+   "hal.science",
+   "The robots.txt names ClaudeBot and disallows it",
+   "2026-12-26"
+  ],
+  [
+   "shs.hal.science",
+   "The robots.txt names ClaudeBot and disallows it",
+   "2026-12-26"
+  ]
+ ]
+}

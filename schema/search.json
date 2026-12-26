@@ -1,0 +1,111 @@
+{
+ "about": "The spellings that count as one in the names of this land (docs/engineering/03-information-architecture.md, section 2.31): the forms of alif and hamza, ta marbuta and ha, alif maqsura and ya; the Kabyle letters beside plain ones; and the French and the English spelling of one sound, so that Tahert, Tihert and Tahart, or Rostémides and Rustamids, are one name. The article is left out in Arabic letters and as al- or el-. The list grows from the names in the data.",
+ "folds": [
+  [
+   "ا",
+   "أ",
+   "إ",
+   "آ",
+   "ٱ"
+  ],
+  [
+   "ء",
+   ""
+  ],
+  [
+   "ؤ",
+   "و"
+  ],
+  [
+   "ئ",
+   "ي",
+   "ى"
+  ],
+  [
+   "ة",
+   "ه"
+  ],
+  [
+   "ɣ",
+   "gh"
+  ],
+  [
+   "ɛ",
+   "a",
+   ""
+  ],
+  [
+   "č",
+   "ch"
+  ],
+  [
+   "ǧ",
+   "dj"
+  ],
+  [
+   "kh",
+   "x"
+  ],
+  [
+   "sh",
+   "ch"
+  ],
+  [
+   "dj",
+   "j",
+   "g"
+  ],
+  [
+   "dh",
+   "d"
+  ],
+  [
+   "th",
+   "t"
+  ],
+  [
+   "k",
+   "q",
+   "c"
+  ],
+  [
+   "z",
+   "s"
+  ],
+  [
+   "ou",
+   "u",
+   "w"
+  ],
+  [
+   "a",
+   "e",
+   "i",
+   "o",
+   "u",
+   "y",
+   "w",
+   ""
+  ],
+  [
+   "h$",
+   ""
+  ]
+ ],
+ "article": {
+  "word": "ال",
+  "after": "وبك"
+ },
+ "words": [
+  "en",
+  "ar"
+ ],
+ "own": {
+  "stop": "du des les",
+  "titles": "roi sultan calife emir imam cheikh",
+  "kinds": "mosquee ville village musee fort ksar qsar kalaa oued",
+  "around": "dans pres",
+  "small": "le la les un une et du des au dans par pour",
+  "filler": "est etait qui que quoi quand comment pourquoi ou"
+ }
+}

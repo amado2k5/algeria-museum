@@ -1,0 +1,66 @@
+{
+ "about": "The Share, the museum of Algeria in the family of islam.museum. This is the thin slice: Tahert, near Tiaret, and the Rustamid imams.",
+ "country": {
+  "slug": "algeria",
+  "name": "Algeria",
+  "wikidata": "Q262",
+  "iso": "DZ"
+ },
+ "engine": {
+  "ref": "ade875f128e8906d51a3b7516af2b394cb886712",
+  "sha": "ade875f128e8906d51a3b7516af2b394cb886712"
+ },
+ "lang": "en",
+ "title": "The Share",
+ "short_title": "The Share",
+ "tagline": "The whole history of Algeria, in shares that everyone can see.",
+ "themes": {
+  "dark": "Indigo",
+  "light": "Plaster"
+ },
+ "scripts": [
+  {
+   "id": "arab",
+   "lang": "ar",
+   "font": "Mada"
+  }
+ ],
+ "map": {
+  "frame": [
+   -9,
+   18.5,
+   12.5,
+   37.8
+  ],
+  "known": {
+   "north_of": [
+    "place/tahert",
+    "place/sedrata"
+   ],
+   "east_of": [
+    "place/sedrata",
+    "place/tahert"
+   ]
+  }
+ },
+ "floors": {
+  "connections": 2,
+  "same_point": 3,
+  "chapter_words": 300,
+  "chapter_citations": 5,
+  "chapter_pages": 20,
+  "cornerstone_accounts": 1,
+  "major_accounts": 0.5,
+  "stories": 20,
+  "guides": 50,
+  "start_people": 40,
+  "typed_queries": 12,
+  "min_nodes": 15000,
+  "min_pages": 60,
+  "max_writes": 2000
+ },
+ "budgets": {
+  "scripts": 60000,
+  "fonts": 370000
+ }
+}

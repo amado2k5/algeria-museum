@@ -1,0 +1,39 @@
+{
+ "about": "The labels and the frames of The Share (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as it names a holder in full; the label of a community's own account is added with the page of that community, in the name that the community uses, and the label of a court with the page that needs it. `frames` holds one frame so far: the row on the Ibadis of Tahert, Sedrata and the M'zab, kind F, for the page of the Rustamid imams of Tahert.",
+ "labels": [
+  "Academic consensus",
+  "Academic debate",
+  "Official position of Algeria",
+  "Official position of France",
+  "Official position of Morocco",
+  "Official position of Tunisia",
+  "Official position of Mali",
+  "Official position of Libya",
+  "Finding of the UN General Assembly",
+  "Finding of the UN Security Council",
+  "Finding of the UN Human Rights Committee",
+  "Finding of the UN Working Group on Enforced or Involuntary Disappearances",
+  "As Sunni tradition tells it",
+  "As Ibadi tradition tells it",
+  "As Sufi tradition tells it",
+  "As Jewish tradition tells it",
+  "As Christian tradition tells it"
+ ],
+ "frames": {
+  "state/rustamids": {
+   "frame": "ibadis-of-tahert",
+   "kind": "F",
+   "labels": [
+    "As Sunni tradition tells it",
+    "Academic consensus",
+    "As Ibadi tradition tells it"
+   ],
+   "left_to_others": [
+    "Kharijite",
+    "sect",
+    "heretics"
+   ],
+   "way_out": "place/tahert"
+  }
+ }
+}
