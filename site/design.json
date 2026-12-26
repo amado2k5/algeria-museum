@@ -14,11 +14,17 @@
   ],
   "own": [
     "/share/<facet>/",
-    "/land/<land>/"
+    "/land/<slug>/",
+    "/land/<slug>/<age>/",
+    "/age/<slug>/"
   ],
   "standsFor": {
-    "area": "/land/<slug>/"
+    "area": "/land/<slug>/",
+    "period": "/age/<slug>/"
   },
+  "lists": "/ledger/",
+  "graph": "/channel/",
+  "field": "Find in the museum",
   "faces": {
     "reading": "EB Garamond",
     "interface": "Inter",
