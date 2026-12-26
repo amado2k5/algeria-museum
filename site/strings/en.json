@@ -146,7 +146,7 @@
  "object.holder": "Holder:",
  "object.unnamed": "The sources of this museum name no holder.",
  "object.came": "How it came there",
- "object.noHistory": "The holder states nothing on how it came there.",
+ "object.noHistory": "This museum has not read what the holder says of how it came there.",
  "object.holds": "Who holds the objects?",
  "object.kindHolders": "{0}, by holder",
  "holder.keeps": "What it keeps of this country",

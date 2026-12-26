@@ -15,5 +15,5 @@ export const writtenAs = (v: Pick<RecordView, 'names'>): Raw | '' => (v.names.le
 /** The years of a state or a period, and the years of the Hijra beside them, which are computed. */
 export function yearsLine(years: string, r: R | undefined): Raw | '' {
   const [a, b] = [r?.start && hijriOf(r.start), r?.end && hijriOf(r.end)];
-  return years ? h`<p class="years">${years}${a ? h` <span class="m-derived">${t('rec.hijri', b ? t('years.to', a, b) : a)}</span>` : ''}</p>` : '';
+  return years ? h`<p class="years">${years}${a ? h` · <span class="m-derived">${t('rec.hijri', b ? t('years.to', a, b) : a)}</span>` : ''}</p>` : '';
 }
