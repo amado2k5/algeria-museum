@@ -1,0 +1,118 @@
+# The Share: decisions
+
+The decisions of the museum of Algeria, each with what was decided, why, and how to reverse it. The shared engine's
+decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
+below these, with the next number.
+
+All decisions below are of 26 December 2026.
+
+## D1 · The idea: The Share
+
+**Decided.** Water shared by a comb: a page is cut into channels whose widths are shares. The colour lies under the
+word, as water lies in its channel. The header says Lands, Ages, Peoples, Things, Holders. The move words are Follow
+the channel.
+
+**Why.** In the oases the water of a foggara is divided by a stone comb into shares. The museum divides what it
+holds in the same way, and a visitor follows one channel. Egypt's museum is entered through a timeline and a room,
+and Morocco's through its own; a third museum of the same build would be one site in another colour.
+
+**To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
+first.
+
+## D2 · One page for each thing
+
+**Decided.** The classes that stand at this museum's own addresses: `area` at `/land/<slug>/`; `period` at
+`/age/<slug>/`. The class address answers with a permanent redirect. Every other class keeps `/<class>/<slug>/`.
+
+**Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
+the class address.
+
+**To reverse.** Remove the class from `standsFor` in `site/museum.ts` and from `site/design.json`; the engine then
+writes the redirects the other way.
+
+## D3 · Words and addresses that are this museum's own
+
+**Decided.** Lists by name stand under `/ledger/`, the page that ties two records is `/channel/`, and the field in
+the header says "Find in the museum". After the comparison the lists moved from `/names/` to `/ledger/` and the page
+that ties two records from `/between/` to `/channel/`, because sisters chose the first words too. The field says
+"Find in the museum".
+
+**Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
+two museums share makes them one site.
+
+**To reverse.** Change the word in `03-information-architecture.md` and in `site/design.json`, and add a row to the
+redirect table for an address that was published.
+
+## D4 · Typefaces
+
+**Decided.** Reading: EB Garamond. Interface: Inter. Arabic script: Mada. The reading face sets every name.
+
+**Why.** EB Garamond is the book face of the French tradition, here under Algerian text; Inter's figures line up in
+columns for the shares. Mada holds the letters of Algerian names. The choice rests on measured coverage
+(`docs/engineering/notes/font-lab.md` in the engine), and no sister uses these faces in these roles.
+
+**To reverse.** Change the face in `site/design.json`, run the lab's script for it, and let `check fonts` read the
+built pages.
+
+## D5 · Colour
+
+**Decided.** Light ground `#FDFCFA`, dark ground `#1D2019`; links `#1F1B16` and `#F3EEE2`. After the comparison the
+dark ground became an olive night (`#1D2019`), away from Sudan's and Indonesia's blues. A link is text with a band
+under it; the focus ring is blue so that it is not taken for a band.
+
+**Why.** Each colour is measured on the surface it stands on and meets WCAG 2.2 AA; the table is in
+`04-design-system.md`. The colours are those of materials of this land, named in the concept.
+
+**To reverse.** Change the value in `site/design.json`; the contrast check and the comparison with the sisters must
+pass again.
+
+## D6 · Motion
+
+**Decided.** The museum has one movement: the chosen channel widens to the full width while the others narrow (280
+ms). Nothing else moves, and with reduced motion nothing moves.
+
+**Why.** A movement here says how the museum is travelled. More movement would be decoration, and would cost
+visitors on slow devices.
+
+**To reverse.** Remove the movement from `site/design.json`; every page already works without it.
+
+## D7 · The quiet page
+
+**Decided.** No ochre, no indigo, no comb: links have a 1 px line under them in the text colour. No picture as
+decoration. The accounts stand in blocks of equal type, divided by the double rule. What the sources agree on comes
+first, then the accounts in the order of the frames.
+
+**Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
+editorial method's (section 4).
+
+**To reverse.** Not to be reversed without the founder.
+
+## D8 · Names of armed parties
+
+**Decided.** The front that led the war of independence and its army are named. "Armed Islamist groups" of the 1990s
+are not named; the party that had been legal since 1989 is "an Islamist party" until the founder answers. Two
+movements on Algeria's list of 2021 are not named.
+
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
+put to the founder stays out until he answers.
+
+**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+
+## D9 · Plain words in titles
+
+**Decided.** The ages are titled "The coming of Islam and the first Muslim century" and "French rule". The frames
+say "the French army took Algiers in 1830 and fought for the rest of the country until 1871".
+
+**Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
+title of an age or of a page.
+
+**To reverse.** Not to be reversed; a title may change to another plain wording.
+
+## D10 · Pictures of human remains
+
+**Decided.** This museum shows no picture of human remains. They are told in words.
+
+**Why.** The concept says so: the remains this museum must speak of are those of people whose communities are
+present today.
+
+**To reverse.** Not to be reversed without the founder.
