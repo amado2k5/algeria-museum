@@ -1,0 +1,3 @@
+/* The faces of the device that stand in until a file has come, drawn at the width and the height of the museum's own letters. */
+@font-face { font-family: "EB Garamond fallback"; src: local("Georgia"), local("Times New Roman"); size-adjust: 90%; ascent-override: 112%; descent-override: 33%; line-gap-override: 0%; }
+@font-face { font-family: "Inter fallback"; src: local("Arial"), local("Helvetica Neue"); size-adjust: 107%; ascent-override: 90%; descent-override: 23%; line-gap-override: 0%; }
