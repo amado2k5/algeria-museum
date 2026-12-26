@@ -94,13 +94,13 @@ editorial method's (section 4).
 ## D8 · Names of armed parties
 
 **Decided.** The front that led the war of independence and its army are named. "Armed Islamist groups" of the 1990s
-are not named; the party that had been legal since 1989 is "an Islamist party" until the founder answers. Two
-movements on Algeria's list of 2021 are not named.
+are not named; the party that was legal from 1989 to 1992 is named, the Islamic Salvation Front, by the founder's
+decision of 26 December 2026. Two movements on Algeria's list of 2021 are not named.
 
-**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). A name that the frames
-put to the founder stays out until he answers.
+**Why.** islam.museum's hard block, and the naming test of the editorial method (section 6). The founder decided the
+open names on 26 December 2026; `05-editorial-frames.md` records each one.
 
-**To reverse.** The founder's answer; then one line in `05-editorial-frames.md`.
+**To reverse.** A decision of the founder; then one line in `05-editorial-frames.md`.
 
 ## D9 · Plain words in titles
 
