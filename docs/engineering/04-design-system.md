@@ -142,6 +142,13 @@ museum are in `schema/search.json`.
 - Layout: comb. Text column 44 rem at most. Margin: none; the comb is a row of channels on wide screens and a pile
   of bars on phones.
 
+### 3.1 Addresses and words that are this museum's own
+
+- The museum's own structures: `/share/<facet>/`, `/land/<slug>/`, `/land/<slug>/<age>/`, `/age/<slug>/`.
+- A class whose page stands at an own address: `area` at `/land/<slug>/`; `period` at `/age/<slug>/`. The class address redirects to it (engine decision E16).
+- Lists by name stand under `/ledger/`, and the page that ties two records is `/channel/`.
+- The header: Lands, Ages, Peoples, Things, Holders. The field in it says "Find in the museum". The move words: Follow the channel.
+
 ## 4. Motion
 
 | Move | Time | Curve | What moves |
@@ -211,8 +218,8 @@ frame, or with a caution flag, uses `/share.jpg`.
 - Nothing that Egypt's or Morocco's museum uses as its voice: their faces, their grounds, their header words, their
   motion.
 - No ruin at sunset, no war picture as decoration, no pattern taken from a people as wallpaper.
-- No picture of a prophet or a Companion, in any tradition's art. Human remains stand behind a notice with a blurred
-  preview.
+- No picture of a prophet or a Companion, in any tradition's art. This museum shows no picture of human
+  remains: they are told in words.
 
 ## 11. What the thin slice proves
 
