@@ -1,0 +1,32 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-26",
+ "question": "Were the Ibadis Kharijites?",
+ "agreed": "The Ibadis came together at Basra in the first two centuries of Islam. They held that the community should choose its imam, whatever his family or tribe. Later writers outside the community set them under the name of Kharijites, after the people who left the army of the caliph Ali in 657.",
+ "open": "Whether the name says who they were, or only what their opponents called them. The first writings of the oldest groups are lost, so most of what is told of those groups comes from others.",
+ "readings": [
+  {
+   "label": "As Sunni tradition tells it",
+   "says": "Ibn Khaldun counts them so. He writes that the teaching of the Kharijites spread among the Berbers, and that Abd al-Rahman ibn Rustam had taken up its principles.",
+   "sources": [
+    "source/ibn-khaldun-de-slane-1852"
+   ]
+  },
+  {
+   "label": "Academic consensus",
+   "says": "C. Agabi, in the Encyclopédie berbère, describes the Ibadis as the last of the Kharijites, and their moderate wing. Cyrille Aillet writes that they are generally seen so, and adds that the name comes from lists written by opponents, and that even to put the question is to accept those lists.",
+   "sources": [
+    "source/agabi-ibadites-2000",
+    "source/aillet-ibadism-2012"
+   ]
+  },
+  {
+   "label": "As Ibadi tradition tells it",
+   "says": "The Ibadis are not Kharijites. Muhammad Atfiyyash of the M'zab wrote that the name can be used of them only in the widest sense, and that the deeds held against them were done by others. Many Ibadis today present themselves as one school of law beside the others.",
+   "sources": [
+    "source/abu-zakariyya-masqueray-1879",
+    "source/aillet-ibadism-2012"
+   ]
+  }
+ ]
+}
