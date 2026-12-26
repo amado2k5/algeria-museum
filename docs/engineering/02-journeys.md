@@ -63,8 +63,8 @@ channels.
 
 1. On `/`, the child sees the first comb. A channel has one picture where the museum holds an open one.
 2. The child taps a channel, for example a land. The comb of the next page opens from that channel.
-3. On `/land/<land>/`, the child sees the periods of that land as channels and taps one.
-4. On `/land/<land>/<period>/`, the child taps a thing in the list. Each row has its picture, when it has an open one.
+3. On `/region/<land>/`, the child sees the periods of that land as channels and taps one.
+4. On `/region/<land>/<period>/`, the child taps a thing in the list. Each row has its picture, when it has an open one.
 5. On `/object/<slug>/`, the child sees the thing, one plain sentence, and the line "Who holds this?".
 6. Under "Follow the channel", the child taps the kind of thing to see others like it.
 7. The channel to this page leads back, one step at a time, to "Everything".
@@ -109,11 +109,11 @@ neighbours".
 **Arrives at** the home page, `/`, on the classroom computer.
 
 1. On `/`, the teacher puts the comb on the wall and asks: which land has the thinnest channel, and why?
-2. The teacher chooses the header word **Lands** and opens `/share/land/`.
+2. The teacher chooses the header word **Lands** and opens `/share/region/`.
 3. Beside each channel, the class reads the land's share of the country's area and of its people, each with a
    source.
 4. The class compares the two shares, land by land, and talks about where they differ.
-5. The teacher follows one channel to `/land/<land>/`. If a line "No record yet" stands there, the class reads it
+5. The teacher follows one channel to `/region/<land>/`. If a line "No record yet" stands there, the class reads it
    together.
 6. The teacher opens a story, `/story/<slug>/`, from "Stories to follow". Its parts are read aloud, one at a time.
 7. The teacher shares the address of the page with the class.
@@ -216,7 +216,7 @@ harkis.
 5. Two channels of the same width follow: the Mozabites' own account, and "Academic consensus". Each has its sources
    under it.
 6. Under "Places", the reader follows a link to a town of the M'zab, `/place/<slug>/`.
-7. Under "Follow the channel", the reader goes on to the land, `/land/<land>/`.
+7. Under "Follow the channel", the reader goes on to the land, `/region/<land>/`.
 
 **Leaves with** their people told in their own words, with sources they can check.
 
@@ -382,7 +382,7 @@ alone.
 1. A visitor of the museum of Sudan reads its short page on these roads.
 2. The link to the home of the subject opens `/route/<slug>/` here. The class word is the same in every museum.
 3. The visitor sees the stops of the road in order, each with a link to its place.
-4. The visitor follows the channel of a land that the road crosses, `/land/<land>/`.
+4. The visitor follows the channel of a land that the road crosses, `/region/<land>/`.
 5. A link in the footer leads back to the sister, when she is live.
 
 A people has no home museum. The page of the Tuareg here tells the Tuareg on this land. It links to the same people

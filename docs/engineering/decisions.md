@@ -22,7 +22,7 @@ first.
 
 ## D2 · One page for each thing
 
-**Decided.** The classes that stand at this museum's own addresses: `area` at `/land/<slug>/`. The class address
+**Decided.** The classes that stand at this museum's own addresses: `area` at `/region/<slug>/`. The class address
 answers with a permanent redirect. Periods stand at the class address `/period/<slug>/`. Every other class keeps
 `/<class>/<slug>/`.
 
@@ -60,7 +60,7 @@ built pages.
 
 ## D5 · Colour
 
-**Decided.** Light ground `#FDFCFA`, dark ground `#1D2019`; links `#1F1B16` and `#F3EEE2`. After the comparison the
+**Decided.** Light ground `#FEFEFE`, dark ground `#1D2019`; links `#1F1B16` and `#F3EEE2`. After the comparison the
 dark ground became an olive night (`#1D2019`), away from Sudan's and Indonesia's blues. A link is text with a band
 under it; the focus ring is blue so that it is not taken for a band.
 
@@ -133,14 +133,16 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
 
-## D12 · The second ground
+## D12 · Grounds that are this museum's own
 
-**Decided.** In the dark theme the second ground is the indigo of the band, very dark, `#262540`. It was `#1F2230`.
-The sand of the light theme stays.
+**Decided.** The plaster is `#FEFEFE` and the sand of the light theme `#EED7B6`, and the second ground of the dark
+theme is the indigo of the band, very dark, `#262540`. They were `#FDFCFA`, `#EDE2CC` (almost the same as a ground
+of Egypt's museum) and `#1F2230`.
 
-**Why.** The check of the eight designs against each other (`fingerprint`) measured the second grounds for the first
-time. Three museums had nearly the same one in the light theme, and two pairs in the dark theme. Each second ground
-now comes from a material of its own museum, and every colour on it still meets AA.
+**Why.** The check of the designs against each other (`fingerprint`) now measures grounds and second grounds of the
+eight museums and of Egypt and Morocco with one measure (CIEDE2000), and no two of the same role may stand nearer
+than 3.5. The values that stood nearer were moved, each inside its own material. Every colour on them still meets
+AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
