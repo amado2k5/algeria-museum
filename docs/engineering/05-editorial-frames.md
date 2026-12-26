@@ -65,8 +65,8 @@ The closed list for `schema/perspectives.json`:
 - **The naming test** (the method, section 6). The front that led the war of independence became the government and
   is named, with its army. Its rival movement was a party and is named. The party that won the first round of the
   vote of December 1991 was a legal party from 1989 to 1992, and no list that islam.museum's rule names holds it, so
-  the test allows its name on pages about the votes. It stays unnamed until the founder answers (section 4). Its
-  armed wing is not named.
+  the test allows its name on pages about the votes. The founder decided on 26 December 2026 that the party is
+  named: the Islamic Salvation Front. Its armed wing is not named.
 - Two movements that Algeria put on its own list in 2021 are not named.
 - The armed organisation of settlers and officers of 1961 and 1962 fails the naming test and is described, not
   named.
@@ -74,13 +74,13 @@ The closed list for `schema/perspectives.json`:
   published sources and gives no verdict of its own; the work order for those pages names each source.
 - A source whose title or address names a listed organisation is not cited.
 
-## 4. Sentences that the founder sees before phase B writes
+## 4. The sentences that phase B writes, as the founder decided them
 
 These are the forms. The figures and their sources are filled in from cited documents.
 
-1. "In December 1991 an Islamist party that had been legal since 1989 won the first round of the vote for
-   parliament. In January 1992 the president resigned and the second round was
-   cancelled. In March 1992 a court dissolved the party."
+1. "In December 1991 the Islamic Salvation Front, an Islamist party that had been legal since 1989, won the first
+   round of the vote for parliament. In January 1992 the president resigned and the second round was cancelled. In
+   March 1992 a court dissolved the party."
 2. "From 1992 armed Islamist groups fought the state. They killed officials, journalists, teachers, foreigners and
    villagers; the security forces killed and arrested members of the groups and people suspected of helping them."
 3. "The president of Algeria gave the number of the dead as about <number> (<document>). The state's own commission
@@ -91,11 +91,12 @@ These are the forms. The figures and their sources are filled in from cited docu
 5. "The law of 1999 and the Charter of 2005 offered members of the armed groups an end to prosecution, with
    exceptions, and gave compensation to families. The UN Human Rights Committee found that <finding> (<document>)."
 6. "On 16 January 2013 an armed group seized the gas plant near In Amenas. <Number> hostages died (<source>)."
-7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
-   done, where, when and to whom."
+7. "This museum names an armed group of the modern period only if it became a government, an army or a
+   legal party, or signed a published agreement with a state, and no official list of terrorist organisations
+   holds it. For every other group it tells what was done, where, when and to whom."
 
-Question for the founder, asked once: may the party of sentence 1 be named? The naming test allows it. Until the
-founder answers, the sentence stands as written, without the name.
+**Decided by the founder on 26 December 2026:** the party of sentence 1 is named. The armed groups of the years
+that followed are not named.
 
 ## 5. Tension cards
 
@@ -133,7 +134,7 @@ One finished page for each kind, each read by a second reader before it is merge
 |---|---|
 | A | The caves of the Dahra, June 1845 |
 | B | The border treaty of 1972 with Morocco |
-| C | The vote of December 1991 and the years that followed, after the founder has seen the sentences of section 4 |
+| C | The vote of December 1991 and the years that followed, in the sentences of section 4 |
 | D | The Mozabites |
 | E | The queen of the Aurès |
 | F | The Rustamid imams of Tahert, which the thin slice needs |
