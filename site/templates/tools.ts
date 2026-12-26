@@ -87,12 +87,12 @@ export function betweenPage(ctx: Ctx): void {
   const relations = Object.fromEntries(Object.entries(store.schema.predicates).map(([k, p]) => [k, p.out]));
   const S = JSON.stringify({ ...JSON.parse(words('between', ['many', 'one', 'none', 'failed', 'choose', 'same'])) as Record<string, string>, relations, own: { area: '/region/' } });
   write(ctx, '/channel/', { family: 'between' }, { title: t('between.title'), desc: t('between.desc'), trail: [everything(store)], scripts: ['/assets/between.js'], top: lede(t('between.desc')) }, h`
-<section class="block" aria-label="${t('between.title')}"><noscript><p class="m-notice">${t('between.noscript')}</p></noscript>
+<section class="block answers" aria-label="${t('between.title')}"><noscript><p class="m-notice">${t('between.noscript')}</p></noscript>
 <form id="between-form" class="pair-form needs-script" action="/channel/"><div><label for="between-from">${t('between.from')}</label><input id="between-from" type="text" autocomplete="off" spellcheck="false"></div><div><label for="between-to">${t('between.to')}</label><input id="between-to" type="text" autocomplete="off" spellcheck="false"></div><button type="submit">${t('between.button')}</button></form>
 <div id="between-names" class="needs-script" data-fills="between-names" data-strings="${words('between.names', ['one', 'many', 'none', 'failed'])}" aria-live="polite"></div>
 <div id="between" class="needs-script" data-fills="between" data-strings="${S}" aria-live="polite"></div>
-${nodes === undefined ? '' : h`<p class="small">${t('between.covers', nodes)}</p>`}</section>
-${block('examples', t('between.examples'), h`${examples(store).map((x) => h`<h3><a href="/channel/?from=${x.from.id}&amp;to=${x.to.id}">${t('between.pair', x.from.label, x.to.label)}</a></h3><ol class="steps">${x.steps.map((s) => h`<li>${linked(store, s.a)} <span class="small">${s.words}</span> ${linked(store, s.b)}</li>`)}</ol>`)}`)}
+</section>
+${block('examples', t('between.examples'), h`${examples(store).map((x) => h`<h3><a href="/channel/?from=${x.from.id}&amp;to=${x.to.id}">${t('between.pair', x.from.label, x.to.label)}</a></h3><ol class="steps">${x.steps.map((s) => h`<li>${linked(store, s.a)} <span class="small">${s.words}</span> ${linked(store, s.b)}</li>`)}</ol>`)}${nodes === undefined ? '' : h`<p class="small">${t('between.covers', nodes)}</p>`}`)}
 ${follow([{ text: t('names.title'), href: '/ledger/' }, { text: t('shares.title'), href: '/share/' }])}`);
 }
 

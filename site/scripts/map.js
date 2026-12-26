@@ -25,6 +25,17 @@ function start({ frame, places }) {
   const tools = el('div', { class: 'map-tools' }, ...[['closer', () => zoom(0.5)], ['wider', () => zoom(2)], ['north', () => move(0, 1)], ['south', () => move(0, -1)], ['west', () => move(-1, 0)], ['east', () => move(1, 0)]].map(([k, f]) => { const b = el('button', { type: 'button' }, S[k]); b.addEventListener('click', f); return b; }));
   back.addEventListener('click', () => { view = frame; draw(); });
   box.replaceChildren(status, sheet, picked, tools);
+  // Each point is one element for as long as the page lives, so a new size of the window takes no focus away.
+  const grid = svg('g', { class: 'degrees', 'aria-hidden': 'true' });
+  const points = places.map((p) => {
+    const [touch, dot] = ['touch', 'dot'].map((name) => svg('circle', { class: name }));
+    const g = svg('g', { class: `point${p.rough ? ' rough' : ''}`, role: 'button', tabindex: '0', 'aria-label': p.rough ? `${p.label}, ${S.rough}` : p.label }, touch, dot);
+    const take = () => { chosen = p; draw(); };
+    g.addEventListener('click', take);
+    g.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); take(); } });
+    return { p, g, touch, dot };
+  });
+  sheet.append(grid, ...points.map((x) => x.g));
 
   /** "#box=west,south,east,north" opens the map at a part of it. */
   function asked() {
@@ -55,23 +66,21 @@ function start({ frame, places }) {
     const y = (lat) => (n - lat) * k;
     const step = [10, 5, 2, 1, 0.5, 0.2, 0.1].find((d) => (n - s) / d >= 3) ?? 0.1;
     const round = (v) => Math.round(v * 10) / 10;
-    const grid = svg('g', { class: 'degrees', 'aria-hidden': 'true' });
+    grid.replaceChildren();
     for (let lon = Math.ceil(w / step) * step; lon < e; lon += step) grid.append(svg('path', { d: `M${x(lon)} 0V${high}` }));
     for (let lat = Math.ceil(s / step) * step; lat < n; lat += step) grid.append(svg('path', { d: `M0 ${y(lat)}H${wide}` }), svg('text', { x: 6 * unit, y: y(lat) - 5 * unit, 'font-size': 13 * unit }, `${round(Math.abs(lat))}°`));
-    const inside = places.filter((p) => p.lon > w && p.lon < e && p.lat > s && p.lat < n);
-    const points = inside.map((p) => {
-      const g = svg('g', { class: `point${p.rough ? ' rough' : ''}`, role: 'button', tabindex: '0', 'aria-label': p.rough ? `${p.label}, ${S.rough}` : p.label, 'aria-pressed': String(p === chosen) },
-        svg('circle', { class: 'touch', cx: x(p.lon), cy: y(p.lat), r: 22 * unit }), svg('circle', { class: 'dot', cx: x(p.lon), cy: y(p.lat), r: 6 * unit }));
-      const take = () => { chosen = p; draw(); sheet.querySelector('[aria-pressed="true"]')?.focus(); };
-      g.addEventListener('click', take);
-      g.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); take(); } });
-      return g;
-    });
+    let inside = 0;
+    for (const { p, g, touch, dot } of points) {
+      const seen = p.lon > w && p.lon < e && p.lat > s && p.lat < n;
+      inside += Number(seen);
+      if (seen) g.removeAttribute('display'); else g.setAttribute('display', 'none');
+      g.setAttribute('aria-pressed', String(p === chosen));
+      for (const [c, r] of [[touch, 22], [dot, 6]]) for (const [k, v] of [['cx', x(p.lon)], ['cy', y(p.lat)], ['r', r * unit]]) c.setAttribute(k, v);
+    }
     sheet.setAttribute('viewBox', `0 0 ${wide} ${Math.round(high)}`);
-    sheet.replaceChildren(grid, ...points);
-    status.replaceChildren(inside.length ? say(inside.length === 1 ? S.one : S.many, inside.length) : `${S.none} `, ...(inside.length ? [] : [back]));
+    status.replaceChildren(inside ? say(inside === 1 ? S.one : S.many, inside) : `${S.none} `, ...(inside ? [] : [back]));
     picked.replaceChildren(...(chosen ? [el('a', { href: chosen.url }, chosen.label), ' ', el('span', { class: 'small' }, [chosen.land, chosen.rough ? S.rough : ''].filter(Boolean).join(' · '))] : []));
-    root.toggleAttribute('data-empty', !inside.length);
+    root.toggleAttribute('data-empty', !inside);
   }
   let width = 0;
   new ResizeObserver(() => { if (box.clientWidth !== width) { width = box.clientWidth; draw(); } }).observe(box);

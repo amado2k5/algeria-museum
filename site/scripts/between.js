@@ -82,6 +82,7 @@ document.getElementById('between-form').addEventListener('submit', async (event)
 });
 
 const asked = new URLSearchParams(location.search);
+if (location.search.length > 1 || location.hash.length > 1) root.setAttribute('data-asked', '');
 for (const key of ['from', 'to']) { const id = asked.get(key); if (id && /^[a-z]+\/[a-z0-9-]+$/.test(id)) pick(key, id, await named(id)); }
 if (picked.from && picked.to) await steps();
 // "#to=Tahert" opens the page with a word already typed in a field.
