@@ -144,5 +144,18 @@
    "arab"
   ],
   "source": "8f0ffc6f2a8e36b7"
+ },
+ {
+  "family": "Share Sign",
+  "weight": "400",
+  "style": "normal",
+  "subset": "arab",
+  "file": "sign-after-the-name.woff2",
+  "script": "arab",
+  "range": "U+FDFA",
+  "scripts": [
+   "arab"
+  ],
+  "source": "b82d86933f6dc0fd"
  }
 ]

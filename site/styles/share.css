@@ -19,7 +19,7 @@ li + li { margin-block-start: .2rem; }
 figure { margin: 0 0 1.2rem; }
 code { font-size: .9em; }
 mark { background: var(--ground2); color: var(--ink); }
-:lang(ar) { font-family: "Mada", "EB Garamond", serif; line-height: 1.8; }
+:lang(ar) { font-family: "Mada", "Share Sign", "EB Garamond", serif; line-height: 1.8; }
 bdi:lang(ar) { font-size: 1.05em; }
 i:lang(ar-Latn) { font-style: italic; }
 :target { scroll-margin-top: 1rem; }

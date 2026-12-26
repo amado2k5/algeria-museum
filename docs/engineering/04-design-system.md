@@ -85,6 +85,7 @@ in a style sheet that no surface lists.
 | Reading | EB Garamond | All running text, and every name of a person, a place or a thing, wherever it stands |
 | Interface | Inter | The museum's own words, labels and figures |
 | Arabic script | Mada | As the table of scripts says |
+| The sign after the Prophet's name | Share Sign: U+FDFA alone, cut from Scheherazade New 400 | Behind Mada, which lacks the sign. No other use, and no preload |
 
 All faces are under the SIL Open Font License. The measured coverage is in the engine's
 `docs/engineering/notes/font-lab.md`. Font files are files of this repository, split by Unicode range and cut to the
