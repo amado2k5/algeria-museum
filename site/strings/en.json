@@ -290,5 +290,9 @@
  "comb.unit.sources.one": "source",
  "holder.countOne": "{0} object in this museum’s records.",
  "years.to": "{0} to {1}",
- "rec.written.how": "How this museum works"
+ "rec.written.how": "How this museum works",
+ "map.degN": "{0}° N",
+ "map.degS": "{0}° S",
+ "map.degE": "{0}° E",
+ "map.degW": "{0}° W"
 }

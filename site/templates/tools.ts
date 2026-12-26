@@ -39,7 +39,7 @@ export function mapPage(ctx: Ctx): void {
   ctx.out.write('search/map.json', `${JSON.stringify({ v: 1, frame: config().map!.frame, places: points.map((r) => ({ id: r.id, url: r.url, label: r.label, lat: r.geo![0], lon: r.geo![1], ...(isRough(r) ? { rough: 1 } : {}), land: store.areas.find((a) => a.id === r.area)?.label ?? '' })) })}\n`);
   write(ctx, '/map/', { family: 'map' }, { title: t('map.title'), desc: t('map.desc'), trail: [everything(store)], scripts: ['/assets/map.js'] }, h`
 <section class="block wide" aria-label="${t('map.title')}"><noscript><p class="m-notice">${t('map.noscript')}</p></noscript>
-<div id="map" class="needs-script" data-fills="map" data-strings="${words('map', ['one', 'many', 'none', 'whole', 'failed', 'closer', 'wider', 'west', 'east', 'north', 'south', 'label', 'rough'])}"></div></section>
+<div id="map" class="needs-script" data-fills="map" data-strings="${words('map', ['one', 'many', 'none', 'whole', 'failed', 'closer', 'wider', 'west', 'east', 'north', 'south', 'label', 'rough', 'degN', 'degS', 'degE', 'degW'])}"></div></section>
 ${block('silent', t('map.silent'), h`<p>${t('map.silent.text')}</p><p>${t('map.silent.rough')}</p>`)}
 ${block('lands', t('share.region'), h`<ul class="lands">${store.areas.map((a) => { const all = store.inArea.get(a.id) ?? []; return h`<li><a href="${areaUrl(a)}">${a.label}</a> <span class="n">${num(all.length)}</span>${still(store, points.filter((r) => r.area === a.id), t('still.land', a.label))}</li>`; })}</ul>`, 'wide')}
 ${block('sources', t('map.sources'), h`<p>${t('map.sources.text')}</p>`)}
@@ -86,7 +86,7 @@ export function betweenPage(ctx: Ctx): void {
   const nodes = typeof plan?.nodes === 'number' ? plan.nodes : Array.isArray(plan?.nodes) ? plan.nodes.length : undefined;
   const relations = Object.fromEntries(Object.entries(store.schema.predicates).map(([k, p]) => [k, p.out]));
   const S = JSON.stringify({ ...JSON.parse(words('between', ['many', 'one', 'none', 'failed', 'choose', 'same'])) as Record<string, string>, relations, own: { area: '/region/' } });
-  write(ctx, '/channel/', { family: 'between' }, { title: t('between.title'), desc: t('between.desc'), trail: [everything(store)], scripts: ['/assets/between.js'], top: lede(t('between.desc')) }, h`
+  write(ctx, '/channel/', { family: 'between' }, { title: t('between.title'), desc: t('between.desc'), trail: [everything(store)], early: ['/assets/theme.js', '/assets/asked.js'], scripts: ['/assets/between.js'], top: lede(t('between.desc')) }, h`
 <section class="block answers" aria-label="${t('between.title')}"><noscript><p class="m-notice">${t('between.noscript')}</p></noscript>
 <form id="between-form" class="pair-form needs-script" action="/channel/"><div><label for="between-from">${t('between.from')}</label><input id="between-from" type="text" autocomplete="off" spellcheck="false"></div><div><label for="between-to">${t('between.to')}</label><input id="between-to" type="text" autocomplete="off" spellcheck="false"></div><button type="submit">${t('between.button')}</button></form>
 <div id="between-names" class="needs-script" data-fills="between-names" data-strings="${words('between.names', ['one', 'many', 'none', 'failed'])}" aria-live="polite"></div>

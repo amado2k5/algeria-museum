@@ -187,7 +187,7 @@ function framed(ctx: Ctx, v: RecordView): void {
 ${core}
 ${accounts}
 ${after}
-<p class="block small">${f.written}</p>
+<div class="block joined">${f.written}</div>
 ${cardsBlock}
 ${words.length ? block('words', t('frame.words'), h`<p>${t('frame.words.line')}</p><ul class="rows">${words.map((w) => { const by = f.accounts.list.filter((a) => new RegExp(`\\b${w}`, 'i').test(a.text.s)).map((a) => a.label); return h`<li>“${w}” <span class="small">${by.length ? t('frame.words.by', by.join('; ')) : t('frame.words.none')}</span></li>`; })}</ul>`) : ''}
 ${block('cite', t('rec.cite'), h`${cite(v.citeName, r.url)}${review ? h`<p class="small">${t('frame.read', dayWords(review.date))}</p>` : ''}`)}

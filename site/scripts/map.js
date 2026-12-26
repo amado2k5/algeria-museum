@@ -30,12 +30,15 @@ function start({ frame, places }) {
   const points = places.map((p) => {
     const [touch, dot] = ['touch', 'dot'].map((name) => svg('circle', { class: name }));
     const g = svg('g', { class: `point${p.rough ? ' rough' : ''}`, role: 'button', tabindex: '0', 'aria-label': p.rough ? `${p.label}, ${S.rough}` : p.label }, touch, dot);
-    const take = () => { chosen = p; draw(); };
+    const take = () => { chosen = p; onTop(g); draw(); };
     g.addEventListener('click', take);
     g.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); take(); } });
     return { p, g, touch, dot };
   });
   sheet.append(grid, ...points.map((x) => x.g));
+  /** The chosen point lies above its neighbours, and keeps the focus. */
+  function onTop(g) { const had = document.activeElement === g; if (sheet.lastChild !== g) sheet.append(g); if (had) g.focus(); }
+  if (chosen) onTop(points.find((x) => x.p === chosen).g);
 
   /** "#box=west,south,east,north" opens the map at a part of it. */
   function asked() {
@@ -67,8 +70,10 @@ function start({ frame, places }) {
     const step = [10, 5, 2, 1, 0.5, 0.2, 0.1].find((d) => (n - s) / d >= 3) ?? 0.1;
     const round = (v) => Math.round(v * 10) / 10;
     grid.replaceChildren();
-    for (let lon = Math.ceil(w / step) * step; lon < e; lon += step) grid.append(svg('path', { d: `M${x(lon)} 0V${high}` }));
-    for (let lat = Math.ceil(s / step) * step; lat < n; lat += step) grid.append(svg('path', { d: `M0 ${y(lat)}H${wide}` }), svg('text', { x: 6 * unit, y: y(lat) - 5 * unit, 'font-size': 13 * unit }, `${round(Math.abs(lat))}°`));
+    const word = (at, text) => svg('text', { ...at, 'font-size': 13 * unit }, text);
+    const degree = (v, plus, minus) => (round(v) ? say(v < 0 ? S[minus] : S[plus], round(Math.abs(v))) : '0°');
+    for (let lon = Math.ceil(w / step) * step; lon < e; lon += step) grid.append(svg('path', { d: `M${x(lon)} 0V${high}` }), ...(x(lon) + 50 * unit < wide ? [word({ x: x(lon) + 5 * unit, y: high - 6 * unit }, degree(lon, 'degE', 'degW'))] : []));
+    for (let lat = Math.ceil(s / step) * step; lat < n; lat += step) grid.append(svg('path', { d: `M0 ${y(lat)}H${wide}` }), word({ x: 5 * unit, y: y(lat) - 5 * unit }, degree(lat, 'degN', 'degS')));
     let inside = 0;
     for (const { p, g, touch, dot } of points) {
       const seen = p.lon > w && p.lon < e && p.lat > s && p.lat < n;
