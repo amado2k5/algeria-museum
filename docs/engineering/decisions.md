@@ -132,3 +132,15 @@ touch what two museums shared are in `09-eight-designs-compared.md` in the engin
 
 **To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
 comparison to pass again.
+
+## D12 · The second ground
+
+**Decided.** In the dark theme the second ground is the indigo of the band, very dark, `#262540`. It was `#1F2230`.
+The sand of the light theme stays.
+
+**Why.** The check of the eight designs against each other (`fingerprint`) measured the second grounds for the first
+time. Three museums had nearly the same one in the light theme, and two pairs in the dark theme. Each second ground
+now comes from a material of its own museum, and every colour on it still meets AA.
+
+**To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
+engine against the other seven.

@@ -11,7 +11,8 @@ water lies in its channel.
 
 ## 1. Colour
 
-- White plaster (`ground`) and sand (`ground2`).
+- White plaster (`ground`) and sand (`ground2`). In the dark theme the second ground is the indigo of the band,
+  very dark.
 - A link is text of the page's own colour with a band 3 px high under it: ochre in the light theme, indigo in the
   dark theme (`band`). A visited link has the same band under text in `ink2`.
 - The bars of a comb are sand; the bar of the chosen channel is ochre or indigo with white or dark text on it
@@ -24,7 +25,7 @@ choice is kept on the visitor's device and sent nowhere.
 | Token | Light | Dark |
 |---|---|---|
 | `ground` | `#FDFCFA` | `#1D2019` |
-| `ground2` | `#EDE2CC` | `#1F2230` |
+| `ground2` | `#EDE2CC` | `#262540` |
 | `ink` | `#1F1B16` | `#F3EEE2` |
 | `ink2` | `#554E44` | `#BDB7A8` |
 | `rule` | `#857B68` | `#7C8094` |
@@ -68,12 +69,12 @@ in a style sheet that no surface lists.
 | dark | ground | focus | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
 | dark | ground | band | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
 | dark | ground | accent | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
-| dark | ground2 | ink | `#F3EEE2` | `#1F2230` | 13.64 | 4.5 |
-| dark | ground2 | ink2 | `#BDB7A8` | `#1F2230` | 7.90 | 4.5 |
-| dark | ground2 | link | `#F3EEE2` | `#1F2230` | 13.64 | 4.5 |
-| dark | ground2 | visited | `#BDB7A8` | `#1F2230` | 7.90 | 4.5 |
-| dark | ground2 | focus | `#8FA0FF` | `#1F2230` | 6.50 | 3 |
-| dark | ground2 | band | `#8FA0FF` | `#1F2230` | 6.50 | 3 |
+| dark | ground2 | ink | `#F3EEE2` | `#262540` | 12.76 | 4.5 |
+| dark | ground2 | ink2 | `#BDB7A8` | `#262540` | 7.39 | 4.5 |
+| dark | ground2 | link | `#F3EEE2` | `#262540` | 12.76 | 4.5 |
+| dark | ground2 | visited | `#BDB7A8` | `#262540` | 7.39 | 4.5 |
+| dark | ground2 | focus | `#8FA0FF` | `#262540` | 6.08 | 3 |
+| dark | ground2 | band | `#8FA0FF` | `#262540` | 6.08 | 3 |
 | dark | accent | onAccent | `#14161F` | `#8FA0FF` | 7.42 | 4.5 |
 | dark | accent | focus | `#1D2019` | `#8FA0FF` | 6.79 | 3 |
 
