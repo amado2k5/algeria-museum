@@ -64,13 +64,13 @@ in `schema/periods.json` by work order; no page states a date from this table.
 | Punic ports and Numidian kings | about 800 to 46 BCE |
 | Roman Africa | 46 BCE to 429 CE |
 | Vandals, Byzantines and the kingdoms of the interior | 429 to about 700 |
-| The conquest and the first Muslim century | about 670 to 776 |
+| The coming of Islam and the first Muslim century | about 670 to 776 |
 | The Rustamids of Tahert and their neighbours | 776 to 909 |
 | Fatimids, Zirids and Hammadids | 909 to 1152 |
 | Almoravids and Almohads | about 1080 to 1235 |
 | The Zayyanids of Tlemcen and their neighbours | 1235 to about 1550 |
 | The Regency of Algiers | about 1516 to 1830 |
-| Conquest and colonial rule | 1830 to 1954 |
+| French rule | 1830 to 1954 |
 | The war of independence | 1954 to 1962 |
 | Independent Algeria | 1962 to today |
 
@@ -122,7 +122,7 @@ record's own page, under the heading "Written as".
 
 ## 9. The quiet page
 
-Pages on the conquest, on May 1945, on the war of independence and on the 1990s are quiet pages: no ochre, no indigo,
+Pages on the French taking of the country, on May 1945, on the war of independence and on the 1990s are quiet pages: no ochre, no indigo,
 no comb, no picture as decoration. They give dated facts and counted figures, each with its source, and say when the
 sources disagree on a number. The labelled perspectives stand in equal blocks, in the order the frame states:
 Algerian official and national accounts, French official accounts, the accounts of the communities concerned,
