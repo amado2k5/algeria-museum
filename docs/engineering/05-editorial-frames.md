@@ -45,7 +45,7 @@ The closed list for `schema/perspectives.json`:
 | The nuclear tests in the Sahara, 1960 to 1966 | A | French official records and the law of 2010 on compensation; reports of the French parliament | Academic consensus; Official positions of Algeria and France; accounts of the people of Reggane and of the Hoggar | exploded, exposed, fell ill, with who counted | "clean"; "controlled" |
 | The border war with Morocco in 1963; the expulsions of 1975; the camps at Tindouf and Western Sahara | B | The border treaty of 1972; UN resolutions; the UN mission's reports; UN refugee agency counts | Findings of UN bodies; Academic consensus; Official positions of Algeria and Morocco, in alphabetical order; Sahrawi account | "Western Sahara, which the United Nations lists as a territory without self-government"; "Sahrawi refugees in the camps near Tindouf"; told briefly, because the territory lies outside the museum's borders; the Sahrawi front is named, because the United Nations and a treaty of 1979 name it as a party | "Moroccan Sahara"; "occupied territories"; "separatists"; "the last colony"; each stands under the label of who uses it |
 | October 1988 | A | Official counts; the reports of inquiries | Academic consensus; Official position of Algeria, dated | protested, were shot, were tortured, with who counted | "riots"; "plot" |
-| The years 1992 to 2002 | A and C | The cancelling of the vote in January 1992; decrees and laws, the law of 1999 and the Charter of 2005 included; official counts of the dead and the disappeared; findings of the UN Human Rights Committee | Findings of UN bodies; Academic consensus or debate; Official position of Algeria; accounts of the families of the victims and of the disappeared | "the violence of 1992 to 2002"; "the army", "the security forces"; "armed Islamist groups", not named; "the party that won the first round of the vote of December 1991" is named as a party; killed, disappeared, displaced | "civil war" stands under the label of the scholars who use it; "national tragedy" under the label of Algeria's law; "black decade"; "terrorist"; "eradicator"; "holy warrior"; every name of an armed group |
+| The years 1992 to 2002 | A and C | The cancelling of the vote in January 1992; decrees and laws, the law of 1999 and the Charter of 2005 included; official counts of the dead and the disappeared; findings of the UN Human Rights Committee | Findings of UN bodies; Academic consensus or debate; Official position of Algeria; accounts of the families of the victims and of the disappeared | "the violence of 1992 to 2002"; "the army", "the security forces"; "armed Islamist groups", not named; "the party that won the first round of the vote of December 1991"; killed, disappeared, displaced | "civil war" stands under the label of the scholars who use it; "national tragedy" under the label of Algeria's law; "black decade"; "terrorist"; "eradicator"; "holy warrior"; every name of an armed group |
 | The massacres of 1997 and 1998; the monks of Tibhirine in 1996 | A | Official statements; court files in France; UN findings | Findings of UN bodies and courts; Academic debate; Official position of Algeria; accounts of the families and of the Church | "armed men killed <number> people at <place> on the night of <date>"; where sources disagree on who did it, the page says so | a verdict on who did it; the names of armed groups |
 | Kabylia in 1980 and 2001; the Amazigh language in the law; the M'zab from 2013 to 2015 | A and D | Laws and constitutional changes; the report of the commission of inquiry of 2001; official counts | Finding of the commission; Academic consensus; Official position of Algeria; Kabyle account; Mozabite and Chaamba accounts | "Amazigh" and "Tamazight"; protested, were shot; the movement for a separate Kabylia is not named | "Berber" outside quotation and titles; "separatist"; "regionalist"; "dialect" for a language |
 | The movement of protest from February 2019 | A | Official statements; court records | Academic consensus; Official position of Algeria | marched, resigned, arrested, tried; a private person is named only as a judgment names them | "plot"; "the blessed movement" in the museum's voice |
@@ -65,7 +65,8 @@ The closed list for `schema/perspectives.json`:
 - **The naming test** (the method, section 6). The front that led the war of independence became the government and
   is named, with its army. Its rival movement was a party and is named. The party that won the first round of the
   vote of December 1991 was a legal party from 1989 to 1992, and no list that islam.museum's rule names holds it, so
-  the test allows its name on pages about the votes; its armed wing is not named.
+  the test allows its name on pages about the votes. It stays unnamed until the founder answers (section 4). Its
+  armed wing is not named.
 - Two movements that Algeria put on its own list in 2021 are not named.
 - The armed organisation of settlers and officers of 1961 and 1962 fails the naming test and is described, not
   named.
@@ -77,8 +78,8 @@ The closed list for `schema/perspectives.json`:
 
 These are the forms. The figures and their sources are filled in from cited documents.
 
-1. "In December 1991 the Islamic Salvation Front, a party that had been legal since 1989, won the first round of
-   the vote for parliament. In January 1992 the president resigned and the second round was
+1. "In December 1991 an Islamist party that had been legal since 1989 won the first round of the vote for
+   parliament. In January 1992 the president resigned and the second round was
    cancelled. In March 1992 a court dissolved the party."
 2. "From 1992 armed Islamist groups fought the state. They killed officials, journalists, teachers, foreigners and
    villagers; the security forces killed and arrested members of the groups and people suspected of helping them."
@@ -93,8 +94,8 @@ These are the forms. The figures and their sources are filled in from cited docu
 7. "This museum does not name armed groups of the modern period that an official list holds. It tells what was
    done, where, when and to whom."
 
-Question for the founder, asked once: may the party of sentence 1 be named? The naming test allows it; without the
-name the sentence reads "an Islamist party that had been legal since 1989".
+Question for the founder, asked once: may the party of sentence 1 be named? The naming test allows it. Until the
+founder answers, the sentence stands as written, without the name.
 
 ## 5. Tension cards
 
