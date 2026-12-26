@@ -7,14 +7,15 @@ which control they use, and how they leave. It follows from `01-concept.md`, whi
 Words used here:
 
 - **The comb** is a row or a pile of channels. Each channel is a link with a name and a count. Its width is its
-  share.
-- **The header words** are Lands, Ages, Peoples, Things and Holders. The header also has a field, "Find in the
+  share. The comb of the peoples is the one exception: its channels are equal, stand in the order of the alphabet and
+  have no count.
+- **The header words** are Lands, Periods, Peoples, Things and Holders. The header also has a field, "Find in the
   museum".
 - **Follow the channel** is the museum's one move. A visitor follows a channel when they choose a bar of a comb. The
   last block of every page has the heading "Follow the channel" and gives the ways on.
 - **The channel to this page** is the line above the title. It names the wider channels that hold this page, each
   with its count.
-- `<n>` is a number that the build reads from the data. `<land>`, `<age>` and `<slug>` are parts of an address.
+- `<n>` is a number that the build reads from the data. `<land>`, `<period>` and `<slug>` are parts of an address.
 
 ## 1. Where visitors arrive
 
@@ -34,10 +35,10 @@ A visitor can type a name or follow a channel. There is nothing to close and not
 Most visitors arrive here. They did not see the home page, so the first screen must stand alone.
 
 1. The header, with the museum's name and the five words.
-2. The channel to this page: "Everything <n>", then the land with its count, then the age with its count.
+2. The channel to this page: "Everything <n>", then the land with its count, then the period with its count.
 3. The kind of the record, its name, and the name in each script that a source uses.
 4. One sentence that says what it is, and its years.
-5. On an object, the line "Who holds this?" with the holder's name.
+5. On an object, under "Who holds this?", the line "Holder: <holder>, <city>".
 6. On a place, the first channels of its own comb: what the museum holds about it.
 
 A visitor who came for one fact finds it without scrolling far. A visitor who wants more follows one of the
@@ -62,8 +63,8 @@ channels.
 
 1. On `/`, the child sees the first comb. A channel has one picture where the museum holds an open one.
 2. The child taps a channel, for example a land. The comb of the next page opens from that channel.
-3. On `/land/<land>/`, the child sees the ages of that land as channels and taps one.
-4. On `/land/<land>/<age>/`, the child taps a thing in the list. Each row has its picture, when it has an open one.
+3. On `/land/<land>/`, the child sees the periods of that land as channels and taps one.
+4. On `/land/<land>/<period>/`, the child taps a thing in the list. Each row has its picture, when it has an open one.
 5. On `/object/<slug>/`, the child sees the thing, one plain sentence, and the line "Who holds this?".
 6. Under "Follow the channel", the child taps the kind of thing to see others like it.
 7. The channel to this page leads back, one step at a time, to "Everything".
@@ -79,18 +80,18 @@ channels.
 
 ### 2.2 A school student with homework
 
-**Who.** A student who must write about one age and name the sources.
+**Who.** A student who must write about one period and name the sources.
 
-**Arrives at** an age, `/age/<age>/`, from a search engine. The example is "The Rustamids of Tahert and their
+**Arrives at** a period, `/period/<period>/`, from a search engine. The example is "The Rustamids of Tahert and their
 neighbours".
 
-1. On `/age/<age>/`, the student reads the title, the years and the first paragraph.
+1. On `/period/<period>/`, the student reads the title, the years and the first paragraph.
 2. The student chooses a small number in the text. It leads to the source with that number, lower on the page.
-3. The student reads the comb "What this age rests on". It shows how much comes from which kind of source.
+3. The student reads the comb "What this period rests on". It shows how much comes from which kind of source.
 4. Under "States", the student follows the link to the Rustamids, `/state/<slug>/`.
 5. There the student reads what the sources agree on, then the labelled accounts, each with its own sources.
 6. At the foot, the student copies the line under "Cite this page".
-7. The student goes back to the ages with the header word **Ages** and compares two channels.
+7. The student goes back to the periods with the header word **Periods** and compares two channels.
 
 **Leaves with** facts with sources, a line to cite, and a view of how sure the knowledge is.
 
@@ -99,7 +100,7 @@ neighbours".
 - Two accounts differ, and the student wants one answer. The page gives the agreed facts first, and then says who
   says what.
 - The student cites the home page and not the record. Every record page has its own line to cite.
-- A wide channel looks like an important age. The line under the comb says what a width means and what it does not.
+- A wide channel looks like an important period. The line under the comb says what a width means and what it does not.
 
 ### 2.3 A teacher with a class and a projector
 
@@ -111,8 +112,9 @@ neighbours".
 2. The teacher chooses the header word **Lands** and opens `/share/land/`.
 3. Beside each channel, the class reads the land's share of the country's area and of its people, each with a
    source.
-4. The class compares the two shares. The deep Sahara is the example: most of the land, few of the records.
-5. The teacher follows that channel to `/land/<land>/` and reads the line "No record yet" together with the class.
+4. The class compares the two shares, land by land, and talks about where they differ.
+5. The teacher follows one channel to `/land/<land>/`. If a line "No record yet" stands there, the class reads it
+   together.
 6. The teacher opens a story, `/story/<slug>/`, from "Stories to follow". Its parts are read aloud, one at a time.
 7. The teacher shares the address of the page with the class.
 
@@ -120,7 +122,8 @@ neighbours".
 
 **What could stop them, and what prevents it.**
 
-- The projector is weak. The names and the counts are dark text on a light ground. No meaning rests on colour alone.
+- The projector is weak. The page has the layout of a laptop, with the running text one step larger. The names and
+  the counts are dark text on a light ground. No meaning rests on colour alone.
 - The network fails in class. An open page is complete. It asks for nothing while the class reads it.
 - A painful page opens in front of children. Its title says its subject in plain words, and no picture stands on it
   that the frames forbid.
@@ -182,9 +185,9 @@ harkis.
 **Arrives at** the home page, `/`, with the name of a town as the family wrote it.
 
 1. In "Find in the museum", the person types the name in an old spelling, or in French.
-2. On `/search/?q=<name>&in=place`, the person chooses the place. Similar spellings stand under their own heading.
+2. On `/search/?q=<name>`, the person chooses the place. Similar spellings stand under their own heading.
 3. On `/place/<slug>/`, the person finds the family's spelling under "Written as", with the source that used it.
-4. The person follows the channel of an age and reads what the museum holds of the place in it.
+4. The person follows the channel of a period and reads what the museum holds of the place in it.
 5. With the header word **Peoples**, the person opens `/share/people/` and chooses their own community.
 6. On `/group/<slug>/`, they read the community's account under its label, in the place that the frame gives to it.
 7. A link leads to a page on a painful subject. Its title says what it is about before the person chooses it.
@@ -205,9 +208,9 @@ harkis.
 
 **Arrives at** `/share/people/`, by the header word **Peoples**.
 
-1. On `/share/people/`, the reader sees the peoples and communities in the order of the alphabet, each with its
-   count.
-2. The reader reads the line: "A width says how much this museum holds. It does not say how many people there are."
+1. On `/share/people/`, the reader sees the peoples and communities in the order of the alphabet, all in channels of
+   the same width.
+2. The reader reads the line: "A people is not measured here. Every channel is equal, in the order of the alphabet."
 3. The reader follows the channel "Mozabites" to `/group/<slug>/`.
 4. The page has the community's own name first, then what the sources agree on.
 5. Two channels of the same width follow: the Mozabites' own account, and "Academic consensus". Each has its sources
@@ -220,7 +223,7 @@ harkis.
 **What could stop them, and what prevents it.**
 
 - The page speaks about the people and not with them. The community's own account stands under its own label.
-- The channel is thin. The page says how many records there are, and that more is missing.
+- The museum holds little yet. The people's own page says how many records there are, and that more is missing.
 - The name is one that others gave. The page uses the community's own name, with the other names under "Written as".
 
 ### 2.8 A person who looks for their own city, town or village
@@ -230,9 +233,9 @@ harkis.
 **Arrives at** the home page, `/`, or directly at `/place/<slug>/`.
 
 1. In "Find in the museum" on `/`, the person types the name and chooses "Find".
-2. On `/search/?q=<name>&in=place`, places with the same name stand one under another, each with its district or
+2. On `/search/?q=<name>`, places with the same name stand one under another, each with its district or
    province.
-3. The person chooses theirs and reads `/place/<slug>/`: its land, its ages, and its comb.
+3. The person chooses theirs and reads `/place/<slug>/`: its land, its periods, and its comb.
 4. If the museum holds little, the page says it: "This museum holds the name and the position of this place, and
    nothing more yet."
 5. The person follows the channel to this page upwards, to the district, the province and the land.
@@ -319,7 +322,7 @@ The journey is the one of section 2.8: from the home page to a village, its land
 The example is the frame's own example page: the caves of the Dahra, June 1845. It stands under the frame on the
 French taking of the country.
 
-**How the visitor reaches it.** From the age "French rule", under "Events"; from a list of names; from a search
+**How the visitor reaches it.** From the period "French rule", under "Events"; from a list of names; from a search
 engine; or from a sentence on another page. The link says the subject in plain words. No picture stands beside it.
 No comb on the home page and no story puts it forward as an attraction.
 
@@ -358,14 +361,14 @@ These pages wait until the founder has seen the sentences of that section.
 **Before the page exists.** A second reader, who did not write it, reads the page and its sources. Without that
 reading there is no page. Until then the record stands in lists as a line without a link.
 
-**When a visitor meets such a subject on another page.** The page of a town or an age says it in one plain sentence
+**When a visitor meets such a subject on another page.** The page of a town or a period says it in one plain sentence
 with its source, and links to the quiet page. It does not tell the subject a second time.
 
 ## 5. Journeys between museums
 
 ### Out: the Almoravids, whose home is Morocco's museum
 
-1. The visitor is on `/age/<age>/`, "Almoravids and Almohads".
+1. The visitor is on `/period/<period>/`, "Almoravids and Almohads".
 2. Under "States", the visitor chooses the Almoravids and opens `/state/<slug>/` in this museum.
 3. The page is short: the name, the years, and one paragraph on what the Almoravids did on this land.
 4. A line says: "The home of this subject is the museum of Morocco." The link after it leads to the page there.
@@ -390,11 +393,11 @@ in a sister that is live.
 - **No account.** Nothing is kept for members only.
 - **No cookie banner,** because the museum sets no cookies. The choice of the theme stays on the device.
 - **No tracking.** The answers are found on the visitor's device. A word typed in a field stands in the address
-  `/search/?q=<word>`, so the host receives it as it receives any address. The museum keeps no log of it. The one
-  part that asks a service is `/channel/`: it sends the two records that the visitor chose, and nothing on the
-  visitor.
+  `/search/?q=<word>`, so the host receives it as it receives any address. This museum sets no cookie and keeps no
+  record of its visitors. Its host, Cloudflare, handles each request as its own policy says. The one part that asks
+  a service is `/channel/`: it sends the two records that the visitor chose, and nothing on the visitor.
 - **No AI at run time.** Every page is built before the visitor comes. No model answers and no model writes for one
-  visitor.
-- **No dead end.** Every page ends with the block "Follow the channel": the land, the age, the kind and the holder
-  that this page belongs to, each with its count. A quiet page ends with its one line to a calmer page. An address
-  that does not exist ends with the five header words and the lists from A to Z.
+  visitor. "Who made this museum" says that AI agents built it under the direction of the founder of islam.museum.
+- **No dead end.** Every page ends with the block "Follow the channel": the land, the period, the kind and the
+  holder that this page belongs to, each with its count (a people has none). A quiet page ends with its one line to
+  a calmer page. An address that does not exist ends with the five header words and the lists from A to Z.

@@ -13,15 +13,15 @@ build reads. `<slug>` is the last part of an address.
 /                                    the comb (home)
 /share/                              every way to divide what the museum holds
 /share/land/                         Lands: the comb by land
-/share/age/                          Ages: the comb by age
-/share/people/                       Peoples: the comb of peoples and communities
+/share/period/                       Periods: the comb by period
+/share/people/                       Peoples: the peoples and communities, in equal channels
 /share/kind/                         Things: the comb by kind of thing
 /share/holder/                       Holders: the comb by holder
 /share/language/                     the comb of the sources by their language
 /share/language/<lang>/              the sources in one language
 /land/<slug>/                        a land (stands for the class area)
-/land/<slug>/<age>/                  one land in one age
-/age/<slug>/                         an age (stands for the class period)
+/land/<slug>/<period>/               one land in one period
+/period/<slug>/                      a period (class period)
 /place/<slug>/                       a city, a town, a village, an oasis, a site
 /monument/<slug>/                    a monument or a site with buildings
 /route/<slug>/                       a road or a crossing
@@ -66,15 +66,15 @@ A list with more than 100 rows has further pages: `<address>2/`, `<address>3/`. 
 | Class | The museum's own structure | Where the page is | What the class address does |
 |---|---|---|---|
 | `area` | a land | `/land/<slug>/` | `/area/<slug>/` redirects for good to `/land/<slug>/` |
-| `period` | an age | `/age/<slug>/` | `/period/<slug>/` redirects for good to `/age/<slug>/` |
+| `period` | a period | `/period/<slug>/` | it is the page |
 | the 13 others | none | `/<class>/<slug>/` | it is the page |
 
-Links inside the museum always use the final address. The page of one land in one age has one address, under the
-land. The page of the age links to it there.
+Links inside the museum always use the final address. The page of one land in one period has one address, under the
+land. The page of the period links to it there.
 
 ### The lists that the engine asks for
 
-`classIndex` of the museum: `area` is `/share/land/`, `period` is `/share/age/`, and every other class is
+`classIndex` of the museum: `area` is `/share/land/`, `period` is `/share/period/`, and every other class is
 `/ledger/<class>/`. The engine builds the address of a list of one kind from it: `/ledger/<class>/kind/<kind>/`.
 
 ## 2. The page types
@@ -84,15 +84,15 @@ land. The page of the age links to it there.
 | 1 | The comb (home) | `/` | `home` | no |
 | 2 | The shares | `/share/` | `shares` | no |
 | 3 | Lands | `/share/land/` | `share-land` | no |
-| 4 | Ages | `/share/age/` | `share-age` | no |
+| 4 | Periods | `/share/period/` | `share-period` | no |
 | 5 | Peoples | `/share/people/` | `share-people` | no |
 | 6 | Things | `/share/kind/` | `share-kind` | no |
 | 7 | Holders | `/share/holder/` | `share-holder` | no |
 | 8 | Languages of the sources | `/share/language/` | `share-language` | no |
 | 9 | Sources in one language | `/share/language/<lang>/` | `language` | no |
 | 10 | A land | `/land/<slug>/` | `land` | yes |
-| 11 | An age | `/age/<slug>/` | `age` | yes |
-| 12 | A land in an age | `/land/<slug>/<age>/` | `land-age` | no |
+| 11 | A period | `/period/<slug>/` | `period` | yes |
+| 12 | A land in a period | `/land/<slug>/<period>/` | `land-period` | no |
 | 13 | A place | `/place/<slug>/` | `place` | yes |
 | 14 | A monument | `/monument/<slug>/` | `monument` | yes |
 | 15 | A road | `/route/<slug>/` | `route` | yes |
@@ -128,21 +128,23 @@ museum's own text card, `/share.jpg`.
 **The comb.** One template draws every comb. It is an ordered list of links. Each link has a name and a count, and
 the build writes its share into the link as a number that CSS turns into a width.
 
+- **The comb of the peoples is different** (2.5): its channels are equal, in the order of the alphabet, and have no
+  count. The rules on widths, counts and "No record yet" below do not hold for it.
 - The line over it: "Each channel is as wide as its share of <n> records."
 - A channel has a least width. Where it is drawn wider than its share, the words "drawn wider than its share" stand
   after its count.
 - A channel with no record is not drawn. A line under the comb names it: "No record yet: <names>." Each name is a
   link when it has a page.
 - What the data does not state has a channel of its own, so that the channels add up to the whole: "Land not
-  stated", "Age not stated", "Holder not named", "Language not stated". It leads to the A to Z list of the class, or
-  to `/ledger/` where the comb holds several classes.
-- A comb of lands and a comb of ages always have all their channels. Any other comb has twelve at most, and then
+  stated", "Period not stated", "Holder not named", "Language not stated". It leads to the A to Z list of the class,
+  or to `/ledger/` where the comb holds several classes.
+- A comb of lands and a comb of periods always have all their channels. Any other comb has twelve at most, and then
   "All others", which leads to the full list.
 - On a phone held upright, every comb is a pile of bars. On every other screen, a comb of eight channels or fewer is
   a row, and a longer one is a pile.
 - Without CSS and for a screen reader it is a list: "<name>, <n> records, <n> in every hundred".
-- A record is counted once in a comb. Three combs differ, and each says so in one line: peoples, holders, and what a
-  record is joined to.
+- A record is counted once in a comb. Two combs differ, and each says so in one line: holders, and what a record is
+  joined to.
 
 **What is counted.** A comb counts the records of the ten classes in `STORY_CLASSES`: state, person, place,
 monument, object, event, work, topic, group and route. Holders and sources have combs of their own.
@@ -155,7 +157,7 @@ gives it:
 
 1. "Next along this channel: <name>", from `later` of `recordView`, or from `way.next`.
 2. The land: "<land>, <n> records".
-3. The age: "<age>, <n> records".
+3. The period: "<period>, <n> records".
 4. The kind: "<kind>, <n> records", to `/ledger/<class>/kind/<kind>/`.
 5. The holder, on an object: "<holder>, <n> objects".
 
@@ -179,7 +181,7 @@ button that stays hidden until its script runs.
 - **For:** the first choice. A visitor types a name or follows a channel.
 - **Blocks:**
   1. the name of the museum and "This museum divides what it holds into shares that everyone can see.";
-  2. the field "Find in the museum";
+  2. the field "Find in the museum", which searches everything;
   3. the first comb, with one open picture in each channel that has one;
   4. the line "No record yet";
   5. "Other ways to divide": links to the six shares, each with one line;
@@ -188,7 +190,7 @@ button that stays hidden until its script runs.
 - **Data:** `areaView` for each land (`total`), `store.areas`, `thumb` for the pictures, `rowOf` for the stories.
 - **Fields:** `area`, `img`, `imp`, `flags`.
 - **Pictures:** the most important record of the channel for which `hasThumb` is true. Never a record under a frame.
-- **Without scripts:** the same page. The field is a plain form that opens `/search/` with `in=place`.
+- **Without scripts:** the same page. The field is a plain form that opens `/search/`.
 - **Three states:** no part of this page is filled by a script.
 - **Title:** the title of `museum.json`, "The Share". The description is the tagline of `museum.json`: "The whole
   history of Algeria, in shares that everyone can see."
@@ -199,8 +201,8 @@ button that stays hidden until its script runs.
 - **For:** the list of every way to divide what the museum holds.
 - **Blocks:**
   1. title and one sentence;
-  2. six entries (Lands, Ages, Peoples, Things, Holders, Languages of the sources), each with its three widest
-     channels as words and its link;
+  2. six entries (Lands, Periods, Peoples, Things, Holders, Languages of the sources), each with its three widest
+     channels as words and its link; Peoples has its link and one sentence, and no widest channel;
   3. "How the shares are counted", a link;
   4. "Follow the channel": the six shares.
 - **Data:** the counts of pages 3 to 8. **Fields:** none of its own.
@@ -217,7 +219,7 @@ button that stays hidden until its script runs.
   3. a table: the land, its share of the records, its share of the country's area, its share of the country's
      people, each with its source;
   4. the lands as a list, each with one sentence and its provinces;
-  5. neighbouring lands, where an age reaches over the border;
+  5. neighbouring lands, where a period reaches over the border;
   6. "On the map", a link to `/map/`;
   7. the sources of the table;
   8. "Follow the channel".
@@ -229,39 +231,39 @@ button that stays hidden until its script runs.
 - **Title:** "Lands". **Description:** "Each land of Algeria, as wide as what this museum holds of it."
 - **Card:** `/share.jpg`. **Family:** `share-land`.
 
-### 2.4 Ages: `/share/age/`
+### 2.4 Periods: `/share/period/`
 
-- **For:** time. Each age is a channel, and its length in years stands beside it in words.
+- **For:** time. Each period is a channel, and its length in years stands beside it in words.
 - **Blocks:**
   1. title;
-  2. the comb by age, in the order of time; each channel has its name, its count and its years;
-  3. the line "The width is the share of the records. The years say how long the age was.";
-  4. the line "Two ages can overlap. A record stands in one of them.";
-  5. for each age, its best known events;
+  2. the comb by period, in the order of time; each channel has its name, its count and its years;
+  3. the line "The width is the share of the records. The years say how long the period was.";
+  4. the line "Two periods can overlap. A record stands in one of them.";
+  5. for each period, its best known events;
   6. "Follow the channel".
 - **Data:** `store.chapters`, `chapterView` (`total`, `years`), `timelineView` for the events.
-- **Fields:** `chapter`, `start`, `end`; the edge `in_period`, which a record states itself where ages overlap.
+- **Fields:** `chapter`, `start`, `end`; the edge `in_period`, which a record states itself where periods overlap.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Ages". **Description:** "The ages of Algeria, each as wide as its share of the records."
-- **Card:** `/share.jpg`. **Family:** `share-age`.
+- **Title:** "Periods". **Description:** "The periods of Algeria, each as wide as its share of the records."
+- **Card:** `/share.jpg`. **Family:** `share-period`.
 
 ### 2.5 Peoples: `/share/people/`
 
 - **For:** the peoples and communities of the land, each with a strand of its own.
 - **Blocks:**
   1. title;
-  2. the line "A width says how much this museum holds. It does not say how many people there are.";
-  3. the comb, in the order of the alphabet;
-  4. the line "A record of two peoples is counted in both channels.";
+  2. the line "A people is not measured here. Every channel is equal, in the order of the alphabet.";
+  3. the comb: one channel for each people and community, all of the same width, in the order of the alphabet, with no
+     count;
+  4. the line "Each people's own page says how many records this museum holds of it.";
   5. a list with each people's own name and one sentence;
   6. "Persons, by name", a link to `/ledger/person/`;
   7. "Institutions, orders and societies", a link to `/ledger/group/`;
   8. "Follow the channel".
-- **Data:** the `group` records of the kinds `people` and `religious-community`; for each, the records that
-  `connections` gives; `rowOf`; `name`.
-- **Fields:** `kind`, `names`, `desc`, the edges `of_people` and `member_of`.
-- **Order:** the alphabet and not the width, so that no people stands first because it has more records. This comb
-  always has all its channels, so that no people is put under "All others".
+- **Data:** the `group` records of the kinds `people` and `religious-community`; `rowOf`; `name`.
+- **Fields:** `kind`, `names`, `desc`.
+- **Order and width:** no people stands first or wider because it has more records. This comb always has all its
+  channels, so that no people is put under "All others". A people with no record yet has the same channel.
 - **Pictures:** none. A picture of one person does not stand for a people.
 - **Without scripts:** the same page. **Three states:** none.
 - **Title:** "Peoples". **Description:** "The peoples and communities of Algeria, each under its own name."
@@ -339,12 +341,12 @@ button that stays hidden until its script runs.
 
 ### 2.10 A land: `/land/<slug>/`
 
-- **For:** one land: its places, its ages, its peoples and its languages.
+- **For:** one land: its places, its periods, its peoples and its languages.
 - **Blocks:**
   1. the channel to this page;
   2. title and name line;
   3. one sentence;
-  4. the comb of the land by age;
+  4. the comb of the land by period;
   5. "Beside the records": its share of the country's area and people, with sources;
   6. the account;
   7. the lead picture;
@@ -358,64 +360,64 @@ button that stays hidden until its script runs.
 - **Data:** `areaView` (`record`, `total`, `groups`, `chapters`, `units`, `before`, `after`), `figure`, `cites`,
   `name`.
 - **Fields:** the record of the class `area`: `names`, `desc`, `facts`, `img`, `src`; and `area` of all others.
-- **A channel leads to** `/land/<slug>/<age>/`.
+- **A channel leads to** `/land/<slug>/<period>/`.
 - **Pictures:** the lead picture is a place or a thing of the land. No picture of dunes at sunset.
 - **Without scripts:** the same page. **Three states:** none.
 - **With no record:** "The museum has no record of this land yet." The provinces still stand.
 - **Title:** the name of the land. **Description:** `description` of its record.
 - **Card:** a picture card when the rule of the table allows it. **Family:** `land`.
 
-### 2.11 An age: `/age/<slug>/`
+### 2.11 A period: `/period/<slug>/`
 
-- **For:** one age: its states, its peoples and its places, and what the knowledge rests on.
+- **For:** one period: its states, its peoples and its places, and what the knowledge rests on.
 - **Blocks:**
   1. the channel to this page;
   2. title and years, with the Hijri years from 622 CE on;
   3. one sentence;
-  4. the comb of the age by land;
+  4. the comb of the period by land;
   5. the account;
   6. "States";
   7. "Peoples";
   8. "Places";
   9. "Events", in the order of time;
   10. "Persons", "Things" and the other classes;
-  11. "What this age rests on": the comb of its sources by kind;
-  12. neighbouring lands of this age, with links to a live sister;
+  11. "What this period rests on": the comb of its sources by kind;
+  12. neighbouring lands of this period, with links to a live sister;
   13. sources;
-  14. "Follow the channel": the next age and the age before it.
+  14. "Follow the channel": the next period and the period before it.
 - **Data:** `chapterView` (`record`, `years`, `total`, `groups`, `areas`, `earlier`, `later`), `timelineView`,
   `hijri`, `sourceRows`.
 - **Fields:** the record of the class `period`: `label`, `desc`, `start`, `end`, `src`; `chapter`, `kind` and `src`
   of all others.
-- **The count of sources:** each source of a record of this age is counted once. A channel leads to
+- **The count of sources:** each source of a record of this period is counted once. A channel leads to
   `/ledger/source/kind/<kind>/`.
 - **A channel leads to** `/land/<land>/<slug>/`.
-- **Titles of ages** are those of the concept, word for word.
-- **The ages "French rule" and "The war of independence"** have the quiet tone: their comb is a plain list with
+- **Titles of periods** are those of the concept, word for word.
+- **The periods "French rule" and "The war of independence"** have the quiet tone: their comb is a plain list with
   counts, and they have no lead picture. Their text gives dated facts and links to the quiet pages.
 - **Without scripts:** the same page. **Three states:** none.
-- **With no record:** "The museum has no record of this age yet."
-- **Title:** the title of the age. **Description:** `description` of its record.
-- **Card:** a picture card when allowed; never for the two ages with the quiet tone. **Family:** `age`.
+- **With no record:** "The museum has no record of this period yet."
+- **Title:** the title of the period. **Description:** `description` of its record.
+- **Card:** a picture card when allowed; never for the two periods with the quiet tone. **Family:** `period`.
 
-### 2.12 A land in an age: `/land/<slug>/<age>/`
+### 2.12 A land in a period: `/land/<slug>/<period>/`
 
-- **For:** the page that a channel of a land or of an age opens.
+- **For:** the page that a channel of a land or of a period opens.
 - **Blocks:**
   1. the channel to this page;
   2. title and years;
   3. the comb by class: places, states, persons, things and the others;
   4. the groups under it, the best known first;
-  5. "Follow the channel": the same land in the next age, the same age as a whole, the land as a whole.
+  5. "Follow the channel": the same land in the next period, the same period as a whole, the land as a whole.
 - **Data:** `crossingView` (`total`, `groups`, `years`), `thumb`.
 - **Fields:** `area`, `chapter`, `cls`, `imp`.
 - **A channel leads to** its group lower on the page. A group has 100 rows at most, and then a link to the A to Z
   list of the class.
 - **Without scripts:** the same page. **Three states:** none.
-- **With no record:** the page is not made. The line "No record yet" on the land and on the age names it without a
+- **With no record:** the page is not made. The line "No record yet" on the land and on the period names it without a
   link.
-- **Title:** "<land>: <age>". **Description:** "What this museum holds of <land> in the age “<age>”."
-- **Card:** `/share.jpg`. **Family:** `land-age`.
+- **Title:** "<land>: <period>". **Description:** "What this museum holds of <land> in the period “<period>”."
+- **Card:** `/share.jpg`. **Family:** `land-period`.
 
 ### 2.13 A place: `/place/<slug>/`
 
@@ -428,7 +430,7 @@ button that stays hidden until its script runs.
   5. the comb of what the museum holds about it, by class;
   6. the lead picture;
   7. the account;
-  8. its ages: the ages of the records tied to it, as a list with counts;
+  8. its periods: the periods of the records tied to it, as a list with counts;
   9. the groups of connections, monuments first;
   10. "Where it is": the still drawing, the position in numbers and its doubt, and "On the map";
   11. "Near this place";
@@ -456,7 +458,7 @@ button that stays hidden until its script runs.
 
 - **For:** what stands, or stood, in one spot.
 - **Blocks:** those of a place, with these differences: after the sentence stand its years and who had it built; the
-  block "What stands and what is lost" replaces "its ages"; things found there stand first among the connections.
+  block "What stands and what is lost" replaces "its periods"; things found there stand first among the connections.
 - **Data and fields:** as 2.13, with `dates`, and the edges `built`, `commissioned_by`, `found_at`.
 - **Pictures:** a building, a plan or a site. An old postcard stands only as an object of history, with its context.
 - **Without scripts:** the same page. **Three states:** none.
@@ -487,13 +489,15 @@ button that stays hidden until its script runs.
   1. the channel to this page;
   2. the kind;
   3. title and name line;
-  4. **"Who holds this?"**: the holder, its country, the museum number and a link to its page;
+  4. **"Who holds this?"**: the line "Holder: <holder>, <city>", its country, the museum number and a link to its
+     page;
   5. the picture;
   6. one sentence and years;
   7. "How it came there": the provenance that the holder states, a return included;
   8. the account;
   9. facts: where it was made, where it was found, the material, the size;
-  10. "Written as" and the text of an inscription with its reading;
+  10. "Written as" and the text of an inscription with its reading; Libyco-Berber and Tifinagh stand as text wherever
+      Unicode has the letters, with a transliteration, and a picture of the stone is the evidence beside them;
   11. connections;
   12. the comb of the holders of this kind;
   13. "Identifiers" and the licence of the data;
@@ -568,7 +572,8 @@ button that stays hidden until its script runs.
   8. the tension cards and "The words that people use";
   9. its places;
   10. its languages;
-  11. its persons, its works and its things, with counts;
+  11. "This museum holds <n> records of this people", then its persons, its works and its things, with counts; a
+      record of two peoples is counted on both pages;
   12. "Written as", with the names that others gave and who used them;
   13. the same people in a live sister;
   14. "Cite this page";
@@ -577,9 +582,10 @@ button that stays hidden until its script runs.
 - **Fields:** `kind`, `names`, `rel`, `flags`, `src`; the label of each account.
 - **An institution** has no accounts: a plain account stands in place of blocks 5 to 8, and "Sources" stands before
   "Cite this page".
-- **The order can differ.** The frame of the subject decides it. For the Ibadis it is Sunni sources, Academic
-  consensus, Ibadi account. For the harkis the academic work and the two states come before the account of the
-  families.
+- **The order can differ.** The frame of the subject decides it. On the page about the Ibadis their own account
+  comes first, and then the academic consensus. On the question on which Muslims differ, Sunni sources come first,
+  then the Ibadi account, then the academic consensus. For the harkis the academic work and the two states come
+  before the account of the families.
 - **A people never gets a rank.** The page has no "tribe" as a rank and no words of colour as a rank.
 - **Without scripts:** the same page. **Three states:** none.
 - **Title and description:** `fullTitle`, `description`.
@@ -623,7 +629,7 @@ button that stays hidden until its script runs.
   7. its places and its things;
   8. how it is remembered;
   9. sources;
-  10. "Follow the channel": the next event of the age.
+  10. "Follow the channel": the next event of the period.
 - **Data:** `recordView` (`dates`, `groups`, `later`), `hijri`. **Fields:** `start`, `end`, `rel`, `flags`, `src`.
 - **The kind on the page.** Some kinds of the engine are words that carry a judgment (section 5 of the method). For
   an event of such a kind, and for every event under a frame, the kind reads "Event": here, in every list, in the
@@ -676,19 +682,19 @@ button that stays hidden until its script runs.
 
 ### 2.24 A story: `/story/<slug>/`
 
-- **For:** one subject followed through several ages or lands. In this museum a story is a channel that a visitor
+- **For:** one subject followed through several periods or lands. In this museum a story is a channel that a visitor
   follows from its mouth to its last garden.
 - **Blocks:**
   1. the channel to this page: everything, "Stories to follow";
   2. title and one sentence;
   3. the opening;
-  4. the parts, one under another; each part has two fine parallel lines at its left edge, its heading, its place
-     and its age as links, one picture, its text, and "Go on from here" with its records;
-  5. in the margin of each part, one line: "The museum holds <n> records of <land> in this age.";
+  4. the parts, one under another; each part has a hairline at its left edge, its heading, its place and its period
+     as links, one picture, its text, and "Go on from here" with its records;
+  5. in the margin of each part, one line: "The museum holds <n> records of <land> in this period.";
   6. labelled accounts, where a part has them, in equal channels;
   7. who wrote it and when;
   8. sources;
-  9. "Follow the channel": the next story, and the land and the age of the last part.
+  9. "Follow the channel": the next story, and the land and the period of the last part.
 - **Data:** `store.stories` (`intro`, `parts`, `see`, `views`), `prose`, `Notes`, `figure`, `sourceRows`,
   `crossingView` for the count.
 - **Fields:** the story file in `content/en/story/`: title, kind, line, parts.
@@ -715,7 +721,7 @@ button that stays hidden until its script runs.
      with label and sources, and what is open;
   7. **"The words that people use"**: each word that the frame leaves to others, with who uses it;
   8. on the pages about the years 1992 to 2002, the sentence of section 4 of the frames, word for word (below);
-  9. "Cite this page", and "A second reader read this page on <date>";
+  9. "Cite this page", and "A second reader, an AI model, read this page on <date>";
   10. the way out: "A calmer page: <name>".
 - **On a page of accounts,** the lists of the class follow block 7: places, persons and things for a people, rulers
   and towns for a state. Its last block is "Follow the channel" and not the way out.
@@ -727,13 +733,17 @@ button that stays hidden until its script runs.
   label list of `schema/perspectives.json`, the review file of the page.
 - **Fields:** the frame of the record, the agreed core, the accounts with their labels, the words, the way out, the
   tension cards, the flags.
-- **When the page exists:** only after a second reader has read it. The pages on the years 1992 to 2002 also wait
-  for the founder.
+- **The order on the war of independence:** the finding of the UN General Assembly (its resolutions, dated); Academic
+  consensus or debate; the Official positions of Algeria and France, dated; then the accounts of the fighters, of the
+  families of the harkis, of the Europeans of Algeria, of the Jews, and of the Algerians in France.
+- **When the page exists:** only after a second reader has read it. The reader is an AI model with no part in
+  writing the page. The pages on the years 1992 to 2002 also wait for the founder.
 - **Pictures:** a map, a document, a memorial, a building, a list of names that is published. Never the dead, the
   wounded or the detained; never a severed head or a skull. Remains are told in words.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** the title in the frame's own words. **Description:** the first sentence of the agreed core, not the
-  plain line of the engine.
+- **Title:** the title in the frame's own words, for example "The killings at Raïs, Bentalha and Relizane in 1997
+  and 1998". No title holds a word that carries a judgment. **Description:** the first sentence of the agreed core,
+  not the plain line of the engine.
 - **Card:** always `/share.jpg`. The structured data of the page names no picture either. **Family:** `quiet`.
 
 ### 2.26 The full list of a group: `/<class>/<slug>/<group>/`
@@ -745,8 +755,8 @@ button that stays hidden until its script runs.
   3. the comb of the list;
   4. the list;
   5. the numbered pages;
-  6. "Follow the channel": back to the record, its land, its age.
-- **The comb of the list:** things by kind; places by district or province; everything else by age.
+  6. "Follow the channel": back to the record, its land, its period.
+- **The comb of the list:** things by kind; places by district or province; everything else by period.
 - **Data:** `connections` (`key`, `list`, `url`, `cert`), `listView`, `thumb`. **Fields:** `kind`, `chapter`,
   `within`.
 - **The list stands in the order of the channels.** A channel leads to the place in the list where its records
@@ -780,8 +790,8 @@ button that stays hidden until its script runs.
   5. the best known records;
   6. the kinds, each with its count;
   7. "Follow the channel".
-- **The comb of the class:** places, monuments and roads by land; persons, states, events and works by age; objects
-  and holders by "Kept in Algeria" and "Kept abroad"; the others by kind. A channel leads to the land, the age,
+- **The comb of the class:** places, monuments and roads by land; persons, states, events and works by period; objects
+  and holders by "Kept in Algeria" and "Kept abroad"; the others by kind. A channel leads to the land, the period,
   `/share/holder/` or the kind.
 - **Data:** `azView` (`letters`, `featured`, `total`). **Fields:** `sort`, `imp`, `kind`, `area`, `chapter`.
 - **Without scripts:** the same page. **Three states:** none.
@@ -839,8 +849,20 @@ button that stays hidden until its script runs.
 - **Data:** `search-keys.js` (`answer`, `scopeOf`, `statusOf`, `within`) and `search-text.js` of the engine, in a
   script of the museum; for block 7, `store.byClass`.
 - **Fields:** `label`, `names`, `kind`, `within`, `ext`.
-- **`in=place`** limits the answer to places. The page then says "Only places are given." and has the link "Look in
-  the whole museum for “<word>”".
+- **The field searches everything,** from the home page as from the header. Over the answers stands the link "Only
+  places", which adds `in=place`. The page then says "Only places are given." and has the link "Look in the whole
+  museum for “<word>”".
+- **Spellings that count as one.** This list is the content of `schema/search.json`:
+  - Arabic with and without vowel marks; the forms of hamza and alif; ta marbuta and ha; alif maqsura and ya;
+  - French letters with and without accents and cedilla;
+  - the Kabyle letters beside plain ones: ɛ and "a" or nothing, ɣ and "gh", č and "ch", ǧ and "dj", and ḍ, ṭ, ẓ, ḥ,
+    ṣ without their dots;
+  - Tifinagh beside its transliteration;
+  - the French and the English spellings of one sound: "ou" and "u" or "w", "dj" and "j", "ch" and "sh", "gh" and
+    "r" where a source writes it so; and a name with and without "el-" or "al-".
+
+  The list grows from the names in the data. The thin slice proves it with a list of questions, each with the record
+  that must answer it.
 - **Without scripts:** "The word was not looked up, because scripts are off in this browser. The lists from A to Z
   hold every name." Block 7 stands under it.
 - **Before a word is asked:** "Type a town, a village, a person, a thing or a museum number."
@@ -926,7 +948,7 @@ button that stays hidden until its script runs.
 - **The pages:**
   - `/about/`: what the museum is, whose family it belongs to, and links to the others;
   - `/about/method/`, "How the shares are counted": what a comb counts; the least width; what "not stated" means;
-    how a record gets its land and its age; how a page under a frame is made and read; the sentence on the names of
+    how a record gets its land and its period; how a page under a frame is made and read; the sentence on the names of
     armed groups, word for word as in 2.25; that private living people are not named; how many records the graph
     holds;
   - `/about/sources/`, "Sources and licences": the collections of data, each with its licence, and the way to the
@@ -937,10 +959,12 @@ button that stays hidden until its script runs.
   - `/about/accessibility/`: how to read with a keyboard, a screen reader or no scripts; what is not yet good; how
     to tell the museum;
   - `/about/privacy/`, "What we do not collect": no cookies, no accounts, no tracking; that a word typed in a field
-    stands in the address of the answers, and that no log is kept; the script that the host adds to each page, by
-    name;
-  - `/about/colophon/`: the source of the idea (the stone comb of the oases), the typefaces, who made the museum,
-    that AI agents wrote it, and how to report a mistake.
+    stands in the address of the answers; the sentences "This museum sets no cookie and keeps no record of its
+    visitors. Its host, Cloudflare, handles each request as its own policy says."; the script that the host adds to
+    each page, by name;
+  - `/about/colophon/`: the source of the idea (the stone comb of the oases), the typefaces, and how to
+    report a mistake. This is the page on how the museum was made. It says: "AI agents built this museum under the
+    direction of the founder of islam.museum." It also says that the second reader of a page is an AI model.
 - **Data:** `holdings`, `sourceRows`, `licenceOf`, `textLicence`, `dataTermsLine`, `editionDay`, `repositoryUrl`.
   **Fields:** `kind`, `facts` and `ext` of the sources.
 - **Without scripts:** the same page. **Three states:** none.
@@ -968,7 +992,7 @@ button that stays hidden until its script runs.
 |---|---|---|---|
 | 1 | The Share (the name) | `/` | first line, left |
 | 2 | Lands | `/share/land/` | second line |
-| 3 | Ages | `/share/age/` | second line |
+| 3 | Periods | `/share/period/` | second line |
 | 4 | Peoples | `/share/people/` | second line |
 | 5 | Things | `/share/kind/` | second line |
 | 6 | Holders | `/share/holder/` | second line |
@@ -976,7 +1000,7 @@ button that stays hidden until its script runs.
 
 - The five words stand in one line at every size. There is no menu button. If a large text size makes them wider
   than the screen, they go on in a new line.
-- The word of the page, or of the share that holds it, has `aria-current`, and the two fine parallel lines under it.
+- The word of the page, or of the share that holds it, has `aria-current`, and the 3 px band under it.
 - The header scrolls away with the page.
 - **The skip link** is the first thing in the page: "Go to the page". It leads to `main`.
 - **The switch of the theme** has the words "Light" and "Dark". It stands in the footer. It is hidden without
@@ -1014,10 +1038,10 @@ page: <name>".
 
 - It is one line above the title. It reads from the widest channel to the narrowest, and each part is a link with
   its count: "Everything <n>", "<land> <n>", "<province> <n>".
-- Between two parts stand the two fine parallel lines, shorter at each step. They are drawn by CSS and are not read
-  aloud.
+- Between two parts stands a hairline, shorter at each step. It is drawn by CSS and is not read aloud.
 - Its name for a screen reader is "The channel to this page".
-- A place, a monument and an event go by land. A person, a state and a work go by age. An object goes by holder. A
+- On the page of a people it reads "Everything", "Peoples", without counts.
+- A place, a monument and an event go by land. A person, a state and a work go by period. An object goes by holder. A
   source goes by language. A list goes by its share.
 - On a phone, a long line breaks between two parts and never inside one.
 - On a quiet page it is plain words without counts and without lines.
@@ -1028,7 +1052,8 @@ page: <name>".
 
 1. The title is the English form of the name, or the form in Latin letters that the sources use most.
 2. The name line stands under it: one name in each language that is not written in Latin letters, from `forms`. The
-   order is Arabic, Tamazight in Tifinagh, Tamazight in Arabic letters, Punic, Greek, Hebrew, then any other.
+   order is Arabic, Tamazight in Tifinagh, Tamazight in Arabic letters, Libyco-Berber, Punic, Greek, Hebrew, then
+   any other.
 3. Tamazight in Latin letters stands before them when a source gives it as the own name of the place or the people.
    The museum adds it, because `forms` holds only other scripts.
 4. Every form stands in the block "Written as": the form, its language, its kind, who used it, and its source. A
@@ -1036,7 +1061,9 @@ page: <name>".
 
 **The faces.** EB Garamond sets every name in Latin letters, also in the header, in a comb and in a list. Mada sets
 Arabic. Tifinagh, Punic and Hebrew have their Noto faces. Inter sets the museum's own words and its figures. Every
-script is text. `name` marks each one with its language and isolates it.
+script is text. Libyco-Berber and Tifinagh are text wherever Unicode has the letters, with a transliteration. A
+picture of the stone is the evidence beside the text, never in place of it. `name` marks each one with its language
+and isolates it.
 
 **Dates.**
 
@@ -1044,7 +1071,7 @@ script is text. `name` marks each one with its language and isolates it.
 - From 622 CE on, the Hijri year stands beside the date, with the word "computed". `hijri` writes it.
 - A year of a reign, or a date in another calendar, stands as the source gives it, with the year in CE beside it.
 - A date that is not exact says so in words: "about", "before", "the <n>th century".
-- An age has its years in words from `schema/periods.json`. No page takes a year from the working table of the
+- A period has its years in words from `schema/periods.json`. No page takes a year from the working table of the
   concept.
 
 **Titles.** `head()` writes `<page> · The Share`. Two records of one name are told apart by `fullTitle`: a place by
@@ -1057,14 +1084,14 @@ slug, and the other adds its province or its year.
 
 ## 5. Each screen
 
-| Screen | Home | A record page (a place) | Lands and Ages |
+| Screen | Home | A record page (a place) | Lands and Periods |
 |---|---|---|---|
 | Phone upright | field, then a pile | one column; comb is a pile | pile; the table is a list |
 | Phone on its side | name and field in one line; row | title and sentence come first | row or pile |
 | Tablet | field; row | one column; pictures in two | row or pile |
 | Laptop | row over the full width | text column; facts beside it | table under the comb |
 | Large TV | larger text; row; strong ring | same column, larger text | fewer bars in one view |
-| Projector | dark names, light theme | no text on a picture | counts beside the bars |
+| Projector | as a laptop, text one step larger; light theme | no text on a picture | counts beside the bars |
 
 - **The sizes:** phone upright, 360 to 430 wide; phone on its side, 740 × 360 and 844 × 390; large TV, 1920 × 1080
   from three metres; projector, 1280 × 720 with weak contrast.
@@ -1083,13 +1110,13 @@ Every figure is read from the data when the museum is built. None is typed. The 
 |---|---|---|
 | "<n> records" over a comb | every comb | `store.byClass`, the ten classes |
 | the count of a land | home, Lands, trails | `areaView().total` |
-| the count of an age | Ages, trails | `chapterView().total` |
-| the count of a land in an age | lands, ages, stories | `crossingView().total` |
-| the count of a people | Peoples | `connections` of its record |
+| the count of a period | Periods, trails | `chapterView().total` |
+| the count of a land in a period | lands, periods, stories | `crossingView().total` |
+| the count of a people | the people's own page, and nowhere else | `connections` of its record |
 | the count of a kind | Things, lists of kinds | `kind` of each record |
 | objects in Algeria, abroad, both, not named | Holders, Things | `held_by` and the holder's country |
 | "<n> objects" of a holder | Holders, a holder | `holdings().keepers` |
-| sources by language and by kind | Languages, an age | facts and `kind` of the sources |
+| sources by language and by kind | Languages, a period | facts and `kind` of the sources |
 | what rests on a source | a source | `src` of all records |
 | rows and letters | lists | `listView`, `azView` |
 | records in the graph | Between, the method page | `derived/graph-plan.json` |
@@ -1106,35 +1133,39 @@ The share of the country's area and people is not a figure of the museum. It is 
 |---|---|
 | The exact lands, and which province belongs to which: from the gazetteer | 1, 3, 10, 12, 13, 32 |
 | The first channels of the home comb: when the first import is counted | 1 |
-| The least width of a channel: when the counts are known | every page with a comb |
+| Which border lines there are, each with its date and source; until then the map draws none and shows its note | 32 |
+| How much the museum holds of each land, the Sahara included: when the import is counted | 1, 3, 10, 12 |
+| The least width of a channel: when the counts are known | every page with a comb except 5 |
+| Which Libyco-Berber inscriptions have a text that can be set in letters: from the first import | 16, 22 |
 | The slice has no harvested picture: requests are sent to the ground-work session | 1, 13, 20, 21 |
 
-- Until the first import is counted, the home comb is the comb by land. The concept speaks of the Sahara as a thin
-  channel, so land is the plainest first division.
+- Until the first import is counted, the home comb is the comb by land, because land is the plainest first
+  division. No text says beforehand which channel is wide or thin.
 - Until pictures are there, a channel and a record have words only. No picture stands in for a missing one.
 - The question to the founder in section 4 of the frames is open. It touches the quiet pages about the votes and
   about the years after them. No page names the party until he answers.
 
 ## 8. Choices made in this document
 
-1. The header words lead to pages under `/share/`: `land`, `age`, `people`, `kind` and `holder`.
+1. The header words lead to pages under `/share/`: `land`, `period`, `people`, `kind` and `holder`.
 2. `people` is a sixth way to divide. The concept names five; the header word Peoples needs a page.
 3. `/share/` itself is a page: the list of the six ways.
-4. One land in one age has the address `/land/<slug>/<age>/`. The age links to it there.
+4. One land in one period has the address `/land/<slug>/<period>/`. The period links to it there.
 5. The lists from A to Z stand under `/ledger/`.
 6. The page of the graph is `/channel/`.
-7. The header field says "Find in the museum". "Find in the museum" is the field of the home page, as the
-   concept says, and it is limited to places.
+7. The field says "Find in the museum" in the header and on the home page, and it searches everything. A visitor can
+   limit the answers to places.
 8. Until the import is counted, the first comb is by land.
 9. A comb counts the ten classes of `STORY_CLASSES`. Holders and sources have combs of their own.
-10. A comb has twelve channels at most, and then "All others". Lands, ages and peoples always have all.
+10. A comb has twelve channels at most, and then "All others". Lands, periods and peoples always have all.
 11. A comb of nine channels or more is a pile of bars on every screen, so that each name can be read.
-12. Peoples stand in the order of the alphabet, and not by width.
+12. Peoples stand in the order of the alphabet, in channels of one width and without counts. A people is not
+    measured.
 13. "Things" means objects, monuments and works, with one comb for each.
 14. The class word "story" stays. A story is one page, and not a row of slides.
 15. A page under a frame has the order of the quiet page. Only the kinds A, B, C and the page on the returned
     remains have the quiet tone.
-16. The ages "French rule" and "The war of independence" have the quiet tone.
+16. The periods "French rule" and "The war of independence" have the quiet tone.
 17. Human remains get no picture at all, also not behind a notice, because the concept forbids it.
 18. An event under a frame, or of a kind whose word carries a judgment, has the kind "Event" on the page. The
     engine's list of kinds has words that the method leaves to those who use them, and the kit would print them as
@@ -1148,20 +1179,16 @@ The share of the country's area and people is not a figure of the museum. It is 
 
 ### Where the inputs differ, and what is followed
 
-- **The order of voices.** Section 9 of the concept puts the official accounts first and the UN last. The frames put
-  the academic work or the UN findings first. The frames are followed, as the brief says.
-- **Human remains.** The concept says that they are told in words. `04-design-system.md` allows a notice with a
-  blurred preview. The concept is followed.
 - **Names of armed organisations.** The frames rest on a naming test. The copy of the method in the engine clone
   does not have it and keeps the stricter rule; the newer copy has it. This document names none, so it holds under
   both.
-- **The own addresses.** `design.json` gives only `/share/` and `/land/` as own addresses, and lets only the land
-  stand for a class. The concept also gives `/age/<slug>/`. The concept is followed.
+- **The own addresses.** Only the land stands for a class, `area`. A period has its page at the class address,
+  `/period/<slug>/`, so it needs no redirect.
 
 ### Known gaps of the engine
 
-- Redirects from a class address to an own address (`standsFor`) are being added. Pages 10 and 11 need them.
+- Redirects from a class address to an own address (`standsFor`) are being added. Page 10 needs them.
 - `tensionView`, `schema/perspectives.json` and the check `reviewed` come later. Page 25 needs them, and so does the
   page of the Rustamids in the thin slice.
-- A year that falls in two overlapping ages goes to the shorter one. A record states its age itself.
+- A year that falls in two overlapping periods goes to the shorter one. A record states its period itself.
 - `cardOf` gives a record with the flag `contested` a picture card. The museum passes no card for it.

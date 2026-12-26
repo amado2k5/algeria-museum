@@ -34,6 +34,7 @@ choice is kept on the visitor's device and sent nowhere.
 | `accent` | `#9E6113` | `#8FA0FF` |
 | `onAccent` | `#FFFFFF` | `#14161F` |
 | `focus` | `#1F4E8C` | `#8FA0FF` |
+| `focus_on_accent` | `#FDFCFA` | `#1D2019` |
 
 ### 1.1 Contrast
 
@@ -58,6 +59,7 @@ in a style sheet that no surface lists.
 | light | ground2 | focus | `#1F4E8C` | `#EDE2CC` | 6.47 | 3 |
 | light | ground2 | band | `#9E6113` | `#EDE2CC` | 3.92 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#9E6113` | 5.03 | 4.5 |
+| light | accent | focus | `#FDFCFA` | `#9E6113` | 4.91 | 3 |
 | dark | ground | ink | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
 | dark | ground | ink2 | `#BDB7A8` | `#1D2019` | 8.25 | 4.5 |
 | dark | ground | link | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
@@ -73,6 +75,7 @@ in a style sheet that no surface lists.
 | dark | ground2 | focus | `#8FA0FF` | `#1F2230` | 6.50 | 3 |
 | dark | ground2 | band | `#8FA0FF` | `#1F2230` | 6.50 | 3 |
 | dark | accent | onAccent | `#14161F` | `#8FA0FF` | 7.42 | 4.5 |
+| dark | accent | focus | `#1D2019` | `#8FA0FF` | 6.79 | 3 |
 
 ## 2. Type
 
@@ -115,39 +118,71 @@ characters that the records use. No page fetches a font from another host.
 | Tamazight in Latin letters | EB Garamond in text, Inter in the interface |
 | Tifinagh | Noto Sans Tifinagh |
 | Tamazight in Arabic letters, and Arabic | Mada |
-| Libyco-Berber | as a picture with its reading, unless the edition prints it in Tifinagh letters |
+| Libyco-Berber | Noto Sans Tifinagh, as text wherever Unicode has the letters, with a transliteration. A picture of the stone stands beside the text as evidence, never in its place |
 | Punic | Noto Sans Phoenician |
 | Greek | EB Garamond |
 | Ottoman Turkish | Mada if `check fonts` passes it |
 | Hebrew | Noto Serif Hebrew |
 | Names in Latin letters | EB Garamond |
 
-These are the faces proposed for each script. The thin slice proves each one in a browser, with a real name from the
-records, and the check `fonts` then holds it for every built page. A script that Unicode does not hold is shown as a
-picture of the object, with its reading as text. Search finds a name with and without its marks; the folds for this
-museum are in `schema/search.json`.
+These faces are chosen from measured coverage of their character maps; joining and shaping are tested in the thin
+slice's browser check. That check uses a real name from the records for each script, and the check `fonts` then
+holds the face for every built page. A script that Unicode does not hold is shown as a picture of the object, with
+its reading as text. Search finds a name with and without its marks; the folds for this museum are in
+`schema/search.json`.
+
+### 2.2 Large screens
+
+Running text (step 0) grows with the width of the screen, and every other size grows with it. The numbers are
+`type.steps` in `site/design.json`.
+
+| Step | Up to 1599 px | From 1600 px | From 1920 px | From 2560 px | From 3840 px |
+|---|---|---|---|---|---|
+| -1 | 16 px | 17 px | 18 px | 25.5 px | 37 px |
+| 0 | 20 px | 21 px | 22.5 px | 32 px | 46 px |
+| 1 | 25 px | 26.5 px | 28 px | 40 px | 57.5 px |
+| 2 | 31.5 px | 33 px | 35 px | 50 px | 72 px |
+| 3 | 39 px | 41 px | 44 px | 62.5 px | 90 px |
+| 4 | 49 px | 51.5 px | 55 px | 78 px | 112.5 px |
+| 5 | 61 px | 64 px | 68.5 px | 97.5 px | 140.5 px |
+| interface, at the least | 14 px | 14.5 px | 16 px | 22.5 px | 32 px |
+
+- A projector that shows 1280 × 720 gets the same layout as a laptop, with the body size one step up: 21 px, the
+  size from 1600 px. The style sheet knows it by a page area of exactly 1280 by 720 px, so a window of exactly that
+  size gets it too.
+- The columns are set in `rem` and grow with the text, so a line keeps its number of letters.
 
 ## 3. Shape and space
 
 - A comb is a row of bars whose widths are shares. Each bar is a link with its name and its count. A share below 6
   % is drawn at 6 % and says its true figure, so that its name can be read.
-- Rules are two fine parallel lines: 1 px, a 2 px gap, 1 px.
+- A people is not measured. In the comb of the peoples every channel has the same width, the order is that of the
+  alphabet, and no count stands on the comb. The count of records is on each people's own page.
+- There are two rules: the band of 3 px that lies under a link stands at the head of a part, and a hairline of 1
+  px divides two blocks.
 - Panels and controls have a 2 px corner.
 - No lozenge, no star, no tile pattern.
 
 - Corners: controls 2 px, panels 2 px, figures 0 px.
 - Space is counted in steps of 4 px: 4, 8, 12, 16, 24, 32, 48, 64, 96.
-- Texture: a band 3 px high under every link; rules of two fine parallel lines, 1 px each with a 2 px gap.
+- Texture: a band 3 px high under every link and at the head of a part; a hairline of 1 px between two blocks.
   Textures are drawn in CSS or SVG by the build. No texture is a photograph, and none lies behind text.
 - Layout: comb. Text column 44 rem at most. Margin: none; the comb is a row of channels on wide screens and a pile
   of bars on phones.
 
 ### 3.1 Addresses and words that are this museum's own
 
-- The museum's own structures: `/share/<facet>/`, `/land/<slug>/`, `/land/<slug>/<age>/`, `/age/<slug>/`.
-- A class whose page stands at an own address: `area` at `/land/<slug>/`; `period` at `/age/<slug>/`. The class address redirects to it (engine decision E16).
+- The museum's own structures: `/share/<facet>/`, `/land/<slug>/`, `/land/<slug>/<period>/`.
+- A class whose page stands at an own address: `area` at `/land/<slug>/`. The class address redirects to it (engine decision E16).
+- Periods stand at the class address `/period/<slug>/`, without an address of their own.
 - Lists by name stand under `/ledger/`, and the page that ties two records is `/channel/`.
-- The header: Lands, Ages, Peoples, Things, Holders. The field in it says "Find in the museum". The move words: Follow the channel.
+- The header: Lands, Periods, Peoples, Things, Holders. The field in it says "Find in the museum". The move words:
+  Follow the channel.
+- The caption that says where a thing is kept: "Holder: <holder>, <city>". It never has "From here." before it.
+- The footer has this museum's own words: "How the shares are counted", "Sources and licences", "Open data".
+- The page on how this museum was made has the title "Who made this museum" and stands at `/about/colophon/`.
+- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
+  shows its note.
 
 ## 4. Motion
 
@@ -164,23 +199,27 @@ museum are in `schema/search.json`.
 
 | Screen | What changes |
 |---|---|
-| Phone, upright (320 to 430 wide) | The comb is a pile of bars, each as wide as its share of the screen, with its name and count on the bar or beside it where the bar is short. |
+| Phone, upright (320 to 430 wide) | The comb is a pile of bars, each as wide as its share of the screen, with its name and count on the bar or beside it where the bar is short. In the comb of the peoples all bars are equal and have no count. |
 | Phone, on its side (740 × 360, 844 × 390) | The comb is a row again; names stand under the bars. |
 | Tablet (768 to 1024) | The comb is a row. Text column 44 rem at most. |
 | Laptop (1280 to 1440) | The comb spans the page; the text column stands under the chosen channel where its width allows, otherwise centred. |
-| Large screen (1920) | As the laptop, base size 22 px. |
-| TV and projector (2560, 3840) | Base size 30 px and 44 px. The bars of the comb take the focus from the start of the line, with the left and right keys of a remote. |
+| Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 21 px. |
+| Wide screen (1600) | As the laptop, base size 21 px. |
+| Large screen (1920) | As the laptop, base size 22.5 px. |
+| TV and projector (2560, 3840) | Base size 32 px and 46 px. The bars of the comb take the focus from the start of the line, with the left and right keys of a remote. |
 
-- Checked sizes: 320 × 568, 360 × 740, 390 × 844, 430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768,
-  1280 × 720, 1366 × 768, 1440 × 900, 1920 × 1080, 2560 × 1440, 3840 × 2160.
-- From 2560 px up the base size grows, because such a screen is read from across a room. Nothing depends on a
-  pointer: every control can be reached and used with the keys of a keyboard or a remote, in the order of the page.
+- This design is drawn for these sizes, and the thin slice tests it at them: 320 × 568, 360 × 740, 390 × 844,
+  430 × 932, 740 × 360, 844 × 390, 768 × 1024, 1024 × 768, 1280 × 720, 1366 × 768, 1440 × 900, 1600 × 900,
+  1920 × 1080, 2560 × 1440, 3840 × 2160.
+- From 1600 px up the base size grows by the steps of section 2.2, because a large screen is read from further away.
+- Nothing depends on a pointer: every control can be reached and used with the keys of a keyboard or a remote,
+  in the order of the page.
 - A phone on its side has little height. No bar stays fixed that takes more than 48 px of it.
 
 ## 6. Controls and states
 
 - The focus ring is 3 px in the `focus` colour, 2 px away from the control, on every control and link. It is never
-  removed.
+  removed. On a block of the `accent` colour it takes `focus_on_accent`. It has 3 to 1 on every ground (section 1.1).
 - A control is at least 44 by 44 px. A link in running text is exempt, as WCAG allows.
 - A part that a script fills has three designed states: an answer, an empty answer, and the service away. The words
   of each are in `03-information-architecture.md`. In the third state the page gives a plain link that does the
@@ -203,7 +242,7 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 - No ochre, no indigo, no comb: links have a 1 px line under them in the text colour.
 - No picture as decoration.
-- The accounts stand in blocks of equal type, divided by the double rule.
+- The accounts stand in blocks of equal type, divided by a hairline.
 
 - It never has a preview card with a picture. It uses the museum's text card.
 

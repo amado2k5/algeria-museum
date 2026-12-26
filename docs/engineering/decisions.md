@@ -9,20 +9,22 @@ All decisions below are of 26 December 2026.
 ## D1 · The idea: The Share
 
 **Decided.** Water shared by a comb: a page is cut into channels whose widths are shares. The colour lies under the
-word, as water lies in its channel. The header says Lands, Ages, Peoples, Things, Holders. The move words are Follow
-the channel.
+word, as water lies in its channel. The header says Lands, Periods, Peoples, Things, Holders. The move words are
+Follow the channel.
 
 **Why.** In the oases the water of a foggara is divided by a stone comb into shares. The museum divides what it
-holds in the same way, and a visitor follows one channel. Egypt's museum is entered through a timeline and a room,
-and Morocco's through its own; a third museum of the same build would be one site in another colour.
+holds in the same way, and a visitor follows one channel. A people is not measured: in the comb of the peoples all
+channels are equal. Egypt's museum is entered through a timeline and a room, and Morocco's through its own; a third
+museum of the same build would be one site in another colour.
 
 **To reverse.** The idea cannot be changed without a new concept, journeys and architecture. Change `01-concept.md`
 first.
 
 ## D2 · One page for each thing
 
-**Decided.** The classes that stand at this museum's own addresses: `area` at `/land/<slug>/`; `period` at
-`/age/<slug>/`. The class address answers with a permanent redirect. Every other class keeps `/<class>/<slug>/`.
+**Decided.** The classes that stand at this museum's own addresses: `area` at `/land/<slug>/`. The class address
+answers with a permanent redirect. Periods stand at the class address `/period/<slug>/`. Every other class keeps
+`/<class>/<slug>/`.
 
 **Why.** Engine decision E16. Two pages for one age or one land would drift apart, and links from sister museums use
 the class address.
@@ -33,9 +35,11 @@ writes the redirects the other way.
 ## D3 · Words and addresses that are this museum's own
 
 **Decided.** Lists by name stand under `/ledger/`, the page that ties two records is `/channel/`, and the field in
-the header says "Find in the museum". After the comparison the lists moved from `/names/` to `/ledger/` and the page
-that ties two records from `/between/` to `/channel/`, because sisters chose the first words too. The field says
-"Find in the museum".
+the header says "Find in the museum". The caption that says where a thing is kept: "Holder: <holder>, <city>". After
+the comparison the lists moved from `/names/` to `/ledger/` and the page that ties two records from `/between/` to
+`/channel/`, because sisters chose the first words too. The field says "Find in the museum", and it searches
+everything. After the review the ages became "Periods" at the class address `/period/<slug>/`, because Pakistan has
+"Ages" and `/age/`.
 
 **Why.** The eight museums were compared pair by pair (`09-eight-designs-compared.md` in the engine). A word that
 two museums share makes them one site.
@@ -79,7 +83,7 @@ visitors on slow devices.
 ## D7 · The quiet page
 
 **Decided.** No ochre, no indigo, no comb: links have a 1 px line under them in the text colour. No picture as
-decoration. The accounts stand in blocks of equal type, divided by the double rule. What the sources agree on comes
+decoration. The accounts stand in blocks of equal type, divided by a hairline. What the sources agree on comes
 first, then the accounts in the order of the frames.
 
 **Why.** Painful history is not a place for the museum's ornament. The order with the agreed facts first is the
@@ -100,8 +104,9 @@ put to the founder stays out until he answers.
 
 ## D9 · Plain words in titles
 
-**Decided.** The ages are titled "The coming of Islam and the first Muslim century" and "French rule". The frames
-say "the French army took Algiers in 1830 and fought for the rest of the country until 1871".
+**Decided.** Two of the periods are titled "The coming of Islam and the first Muslim century" and "French rule". The
+frames say "the French army took Algiers in 1830 and fought for the rest of the country until 1871". A page on the
+1990s is titled "The killings at Raïs, Bentalha and Relizane in 1997 and 1998".
 
 **Why.** The editorial method (section 5) leaves words that carry a judgment to those who use them, also in the
 title of an age or of a page.
@@ -112,7 +117,18 @@ title of an age or of a page.
 
 **Decided.** This museum shows no picture of human remains. They are told in words.
 
-**Why.** The concept says so: the remains this museum must speak of are those of people whose communities are
-present today.
+**Why.** The remains this museum must speak of are those of people whose communities are present today.
 
 **To reverse.** Not to be reversed without the founder.
+
+## D11 · What the review of 26 December 2026 changed
+
+**Decided.** The comb of the peoples has channels of one width, in the order of the alphabet, without counts. The
+rule of two fine lines went, because it is Pakistan's; the band of 3 px and a hairline took its place. Libyco-Berber
+is text wherever Unicode has the letters.
+
+**Why.** Two readers with no stake read the eight designs, and the lead ruled on each finding. The changes that
+touch what two museums shared are in `09-eight-designs-compared.md` in the engine.
+
+**To reverse.** Each point is reversed like the decision it belongs to. A change that parted two museums needs the
+comparison to pass again.

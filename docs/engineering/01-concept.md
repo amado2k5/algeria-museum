@@ -18,46 +18,49 @@ who receives how much. The shares are measured, written down and public.
 
 **This museum shows its shares.** Its first page is one comb. It divides everything the museum holds into its first
 channels, and each channel is as wide as its share, read from the data. Every list begins with its own comb: by land,
-by age, by kind of thing, by holder. A visitor follows a channel.
+by period, by kind of thing, by holder. A visitor follows a channel.
 
-A museum of a whole country is never even. It holds much about some places and ages and little about others. Most
-museums hide that. This one shows it: the Sahara is most of Algeria's land, and at the start it will be a thin
-channel. A visitor sees what is known, how much, and what is still missing.
+A museum of a whole country is never even. It holds much about some places and periods and little about others. Most
+museums hide that. This one shows it: the comb shows what each land and each period has when the data is there, the
+Sahara as every other land. A visitor sees what is known, how much, and what is still missing.
+
+**A people is not measured.** In the comb of the peoples every channel has the same width. The order is the alphabet,
+and no count stands on it.
 
 ## 2. Who comes, and what the first minute gives them
 
 | Visitor | First minute |
 |---|---|
-| Someone looking for their own town or village | Types its name. Its page opens with its land, its ages, and the comb of what the museum holds about it. |
+| Someone looking for their own town or village | Types its name. Its page opens with its land, its periods, and the comb of what the museum holds about it. |
 | A child | The first comb with one picture at each channel. Tapping a channel pours into the next comb. |
-| A student or a teacher | An age: its states and peoples, with sources numbered for citing, and how much rests on which kind of source. |
+| A student or a teacher | A period: its states and peoples, with sources numbered for citing, and how much rests on which kind of source. |
 | A scholar | An object with its find-spot, its holder, its identifiers and its licence, and the comb of holders for its kind. |
-| A traveller | A place: what stands there, by age, and what is near. |
+| A traveller | A place: what stands there, by period, and what is near. |
 | Families on both sides of the sea, and the peoples of the mountains and the desert | Their place and their own strand, told with its label and its own sources. |
 
 ## 3. The parts
 
 | Part | Address | What it is |
 |---|---|---|
-| The comb (home) | `/` | One comb with the first channels, each as wide as its share, and the field "Find a town or a village". |
-| A share | `/share/<facet>/` | One way to divide what the museum holds: by land, by age, by kind, by holder, by language of the sources. |
-| A land | `/land/<slug>/` | One land of the country: its places, its ages, its peoples and languages. |
-| An age | `/age/<slug>/` | One age: states, peoples, places. |
+| The comb (home) | `/` | One comb with the first channels, each as wide as its share, and the field "Find in the museum", which searches everything. |
+| A share | `/share/<facet>/` | One way to divide what the museum holds: by land, by period, by kind, by holder, by language of the sources. |
+| A land | `/land/<slug>/` | One land of the country: its places, its periods, its peoples and languages. |
+| A period | `/period/<slug>/` | One period: states, peoples, places. |
 | A place | `/place/<slug>/` | A city, a town, a village, an oasis, a site. |
 | An object | `/object/<slug>/` | The thing, where it was made or found, and who holds it. |
 | A holder | `/holder/<slug>/` | A museum, a library or an archive, in Algeria or abroad, and what of this country it keeps. |
 | A person, a state, a monument, an event, a work, a group | `/<class>/<slug>/` | Record pages. |
 
-Header words: **Lands**, **Ages**, **Peoples**, **Things**, **Holders**, and the search field. The footer has this
+Header words: **Lands**, **Periods**, **Peoples**, **Things**, **Holders**, and the search field. The footer has this
 museum's own words: "How the shares are counted", "Sources and licences", "Open data".
 
-## 4. Time: the channels of the ages
+## 4. Time: the channels of the periods
 
-On the page of the ages, each age is a channel. Its width is its share of the museum's records; its length in years
-stands beside it in words. These are working entries for the design. The binding list, with years and sources, is set
-in `schema/periods.json` by work order; no page states a date from this table.
+On the page of the periods, each period is a channel. Its width is its share of the museum's records; its length in
+years stands beside it in words. These are working entries for the design. The binding list, with years and sources,
+is set in `schema/periods.json` by work order; no page states a date from this table.
 
-| Age | Working span |
+| Period | Working span |
 |---|---|
 | The first people | to about 10,000 BCE |
 | The painted and engraved Sahara | about 10,000 BCE to the first centuries CE |
@@ -83,25 +86,28 @@ in `schema/periods.json` by work order; no page states a date from this table.
   decision).
 - The comb of the lands shows each land as wide as its share of the records. Beside it, in words, stands each land's
   share of the country's area and of its people today, from cited sources, so that a visitor can compare.
-- Neighbouring lands appear where an age reaches over today's border: Tunisia and Tripolitania, Morocco, al-Andalus,
+- Neighbouring lands appear where a period reaches over today's border: Tunisia and Tripolitania, Morocco, al-Andalus,
   the Sahel, Marseille and Paris. A subject whose home is a sister museum gets the link there.
-- **Who holds this?** Every object says where it is kept, with the provenance the holder states, including
-  restitutions. The comb of holders shows how much of what this museum records is kept in Algeria and how much
-  abroad. The museum does not call a taken object a gift.
+- **Who holds this?** Every object says where it is kept, in the line "Holder: <holder>, <city>", with the
+  provenance the holder states, including restitutions. The comb of holders shows how much of what this museum
+  records is kept in Algeria and how much abroad. The museum does not call a taken object a gift.
 
 ## 6. Many scripts on one page
 
 Tamazight is written here in the Latin letters that Kabyle writers use (ɛ, ɣ, č, ǧ, ḍ, ṭ, ẓ), in Tifinagh where a
 source uses it, above all for Tuareg, and in Arabic letters where a source uses those. Arabic stands in the text,
-isolated and marked. Libyco-Berber, Punic, Latin and Greek inscriptions stand as text with their reading. Ottoman
-Turkish and French appear where the sources are in them. A name is given once in each form that a source uses, on the
-record's own page, under the heading "Written as".
+isolated and marked. Punic, Latin and Greek inscriptions stand as text with their reading. Libyco-Berber and
+Tifinagh are text too, wherever Unicode has the letters, with a transliteration. A picture of the stone is the
+evidence beside the text and never stands in its place. Ottoman Turkish and French appear where the sources are in
+them. A name is given once in each form that a source uses, on the record's own page, under the heading "Written
+as".
 
 ## 7. Shape, colour, type and motion
 
 - **Shape.** Parallel channels and the teeth of a comb. A comb is a row of bars whose widths are shares; each bar is
-  a link with its name and its count. No lozenge, no star and no tile pattern: those belong to Morocco's museum.
-  Panels have a small corner. Rules are two fine parallel lines, as water runs in two channels.
+  a link with its name and its count. In the comb of the peoples all bars are equal and have no count. No lozenge,
+  no star and no tile pattern: those belong to Morocco's museum. Panels have a small corner. A rule is one hairline,
+  and the band under a link is 3 px high.
 - **Colour.** White plaster and sand. **A link is dark text with a band of ochre under it; in the dark theme, light
   text with a band of indigo.** The colour lies under the word. Ochre is the ochre of the painted rock of the
   Tassili; indigo is the indigo of Saharan cloth.
@@ -117,17 +123,19 @@ record's own page, under the heading "Written as".
    screen reader and without CSS it is a list with names and counts. Every count is read from the data at build time.
 2. **Follow the channel.** Each list page has its comb first and the list under it. Choosing a bar filters by a
    plain link to another page, so it works without scripts.
-3. **Who holds this?** The holder line on every object and the comb of holders. The search field has three designed
-   and tested states: results, no result, and search not loaded (a link to the list of places A to Z).
+3. **Who holds this?** The holder line on every object and the comb of holders. The search field has three
+   states: results, no result, and search not loaded (a link to the list of places A to Z). They are designed; the
+   thin slice tests them.
 
 ## 9. The quiet page
 
-Pages on the French taking of the country, on May 1945, on the war of independence and on the 1990s are quiet pages: no ochre, no indigo,
-no comb, no picture as decoration. They give dated facts and counted figures, each with its source, and say when the
-sources disagree on a number. The labelled perspectives stand in equal blocks, in the order the frame states:
-Algerian official and national accounts, French official accounts, the accounts of the communities concerned,
-academic work, and UN sources. For the 1990s, a group that took part is "an armed group"; no listed organisation is
-named, quoted, pictured or linked. The frames are in `05-editorial-frames.md`.
+Pages on the French taking of the country, on May 1945, on the war of independence and on the 1990s are quiet pages:
+no ochre, no indigo, no comb, no picture as decoration. They give dated facts and counted figures, each with its
+source, and say when the sources disagree on a number. The labelled perspectives stand in equal blocks, in the order
+the frame states: findings of UN bodies and of courts; academic work; the official positions of the states, such as
+Algeria and France; and the accounts of the communities concerned. A subject has only those that its frame gives.
+For the 1990s, a group that took part is "an armed group"; no listed organisation is named, quoted, pictured or
+linked. The frames are in `05-editorial-frames.md`.
 
 ## 10. What this museum never does
 
@@ -140,8 +148,11 @@ Tifinagh name plate as a mark.
 ## 11. Choices that wait for the material
 
 - The exact lands and which province belongs to which: fixed from the gazetteer.
+- How much the museum holds of each land, the Sahara included: shown by the comb when the first import is counted.
 - The first channels of the home comb: fixed when the first import is counted.
+- Which border lines the map can draw, each with its date and source: decided from the first import.
 - The least width of a channel: set when the counts are known.
+- Which Libyco-Berber inscriptions have a text that can be set in letters: decided from the first import.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
 
 ## 12. The thin slice
