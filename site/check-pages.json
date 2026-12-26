@@ -1,0 +1,25 @@
+{
+ "about": "One address of every page family of The Share, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2.31 to 2.33). The page of the family `quiet` waits for its second reader and is looked at when it is there. The families `group`, `route` and `connections` have no page yet, because no record of the slice asks for one. The family `method` is the page that says who made the museum.",
+ "families": {
+  "home": "/", "shares": "/share/", "share-land": "/share/region/", "share-period": "/share/period/", "share-people": "/share/people/", "share-kind": "/share/kind/", "share-holder": "/share/holder/", "share-language": "/share/language/", "language": "/share/language/french/",
+  "land": "/region/high-plateaux/", "land-period": "/region/high-plateaux/rustamids-of-tahert-and-their-neighbours/", "period": "/period/rustamids-of-tahert-and-their-neighbours/",
+  "place": "/place/tahert/", "monument": "/monument/mosque-of-tahert/", "object": "/object/niche-from-sedrata/", "holder": "/holder/louvre/", "person": "/person/abd-al-rahman-ibn-rustam/", "event": "/event/founding-of-tahert/", "work": "/work/chronicle-of-ibn-al-saghir/", "source": "/source/ibn-al-saghir-motylinski-1907/",
+  "story": "/story/from-tahert-to-sedrata/", "quiet": "/state/rustamids/", "names": "/ledger/", "names-class": "/ledger/place/", "letter": "/ledger/place/t/", "kind": "/ledger/person/kind/ruler/",
+  "search": "/search/", "map": "/map/", "between": "/channel/", "about": "/about/", "method": "/about/colophon/"
+ },
+ "also": ["/region/kabylia/", "/ledger/group/", "/about/method/", "/about/privacy/"],
+ "scripted": [
+  { "fills": "names-found", "page": "/search/#q=Tahert", "service": "search", "ready": "[data-answered]", "region": "#names-found", "empty": "/search/#q=zzzz+qqqq" },
+  { "fills": "texts-found", "page": "/search/#q=manuscript", "service": "texts", "ready": "[data-answered]", "region": "#texts-found", "empty": "/search/#q=zzzz+qqqq" },
+  { "fills": "map", "page": "/map/?at=place/tahert", "service": "search", "ready": "[data-map-ready]", "region": "#map", "empty": "/map/#box=20,40,21,41" },
+  { "fills": "between-names", "page": "/channel/#to=Tahert", "service": "search", "ready": "[data-between-ready]", "region": "#between-names", "empty": "/channel/#to=zzzzqqqq" },
+  { "fills": "between", "page": "/channel/?from=place/tahert&to=person/abd-al-rahman-ibn-rustam", "service": "graph", "ready": "[data-between-ready]", "region": "#between",
+   "reply": {
+    "answer": { "from": { "id": "place/tahert", "cls": "place", "label": "Tahert" }, "to": { "id": "person/abd-al-rahman-ibn-rustam", "cls": "person", "label": "Abd al-Rahman ibn Rustam" }, "found": true, "length": 2,
+     "paths": [{ "length": 2, "nodes": [{ "id": "place/tahert", "cls": "place", "label": "Tahert" }, { "id": "event/founding-of-tahert", "cls": "event", "label": "The founding of Tahert" }, { "id": "person/abd-al-rahman-ibn-rustam", "cls": "person", "label": "Abd al-Rahman ibn Rustam" }],
+      "steps": [{ "predicate": "occurred_at", "a": "event/founding-of-tahert", "b": "place/tahert", "forward": false }, { "predicate": "had_participant", "a": "event/founding-of-tahert", "b": "person/abd-al-rahman-ibn-rustam", "forward": true }] }],
+     "limits": { "steps": 6, "paths": 5 } },
+    "empty": { "from": { "id": "place/tahert", "cls": "place", "label": "Tahert" }, "to": { "id": "person/abd-al-rahman-ibn-rustam", "cls": "person", "label": "Abd al-Rahman ibn Rustam" }, "found": false, "paths": [], "limits": { "steps": 6, "paths": 5 } }
+   } }
+ ]
+}

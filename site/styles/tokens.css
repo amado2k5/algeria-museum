@@ -1,0 +1,56 @@
+/* The values of the design: site/design.json, docs/engineering/04-design-system.md. */
+:root {
+  --ground: #fefefe;
+  --ground2: #eed7b6;
+  --ink: #1f1b16;
+  --ink2: #554e44;
+  --rule: #857b68;
+  --link: #1f1b16;
+  --band: #9e6113;
+  --visited: #554e44;
+  --accent: #9e6113;
+  --on-accent: #ffffff;
+  --focus: #1f4e8c;
+  --focus-on-accent: #fefefe;
+  color-scheme: light;
+  --face: "EB Garamond", "EB Garamond fallback", Georgia, serif;
+  --face-ui: "Inter", "Inter fallback", Arial, sans-serif;
+  --ui: .7rem;
+  --size-1: .8rem; --size-2: 1rem; --size-3: 1.25rem; --size-4: 1.575rem; --size-5: 1.95rem; --size-6: 2.45rem; --size-7: 3.05rem;
+  --edge: clamp(.8rem, 4vw, 4.8rem);
+  --column: 44rem;
+  --measure: 64ch;
+  --follow: 280ms cubic-bezier(.2,.6,.2,1);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --ground: #1d2019;
+    --ground2: #262540;
+    --ink: #f3eee2;
+    --ink2: #bdb7a8;
+    --rule: #7c8094;
+    --link: #f3eee2;
+    --band: #8fa0ff;
+    --visited: #bdb7a8;
+    --accent: #8fa0ff;
+    --on-accent: #14161f;
+    --focus: #8fa0ff;
+    --focus-on-accent: #1d2019;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --ground: #1d2019;
+  --ground2: #262540;
+  --ink: #f3eee2;
+  --ink2: #bdb7a8;
+  --rule: #7c8094;
+  --link: #f3eee2;
+  --band: #8fa0ff;
+  --visited: #bdb7a8;
+  --accent: #8fa0ff;
+  --on-accent: #14161f;
+  --focus: #8fa0ff;
+  --focus-on-accent: #1d2019;
+  color-scheme: dark;
+}
