@@ -1,0 +1,175 @@
+{
+  "museum": "algeria",
+  "name": "The Share",
+  "title": "<page> · The Share",
+  "header": [
+    "Lands",
+    "Ages",
+    "Peoples",
+    "Things",
+    "Holders"
+  ],
+  "moves": [
+    "Follow the channel"
+  ],
+  "own": [
+    "/share/<facet>/",
+    "/land/<land>/"
+  ],
+  "standsFor": {
+    "area": "/land/<slug>/"
+  },
+  "faces": {
+    "reading": "EB Garamond",
+    "interface": "Inter",
+    "arabic": [
+      "Mada"
+    ]
+  },
+  "type": {
+    "base": 20,
+    "scale": 1.25,
+    "measure": 64,
+    "leading": 1.5,
+    "interfaceSize": 14,
+    "headingWeight": 600
+  },
+  "radius": {
+    "control": 2,
+    "panel": 2,
+    "figure": 0
+  },
+  "layout": {
+    "kind": "comb",
+    "column": 44,
+    "margin": "none; the comb is a row of channels on wide screens and a pile of bars on phones"
+  },
+  "texture": [
+    "a band 3 px high under every link",
+    "rules of two fine parallel lines, 1 px each with a 2 px gap"
+  ],
+  "motion": {
+    "follow": {
+      "ms": 280,
+      "easing": "cubic-bezier(.2,.6,.2,1)",
+      "what": "the chosen channel widens to the full width while the others narrow"
+    }
+  },
+  "reducedMotion": "every movement is replaced by an immediate change",
+  "themes": {
+    "light": {
+      "ground": "#FCFBF8",
+      "link": "#1F1B16",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#FCFBF8",
+          "text": [
+            "#1F1B16",
+            "#554E44",
+            "#1F1B16",
+            "#554E44"
+          ],
+          "ui": [
+            "#857B68",
+            "#1F4E8C",
+            "#9E6113",
+            "#9E6113"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#EDE2CC",
+          "text": [
+            "#1F1B16",
+            "#554E44",
+            "#1F1B16",
+            "#554E44"
+          ],
+          "ui": [
+            "#1F4E8C",
+            "#9E6113"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#9E6113",
+          "text": [
+            "#FFFFFF"
+          ],
+          "ui": []
+        }
+      ],
+      "tokens": {
+        "ground": "#FCFBF8",
+        "ground2": "#EDE2CC",
+        "ink": "#1F1B16",
+        "ink2": "#554E44",
+        "rule": "#857B68",
+        "link": "#1F1B16",
+        "band": "#9E6113",
+        "visited": "#554E44",
+        "accent": "#9E6113",
+        "onAccent": "#FFFFFF",
+        "focus": "#1F4E8C"
+      }
+    },
+    "dark": {
+      "ground": "#14161F",
+      "link": "#F3EEE2",
+      "surfaces": [
+        {
+          "name": "ground",
+          "ground": "#14161F",
+          "text": [
+            "#F3EEE2",
+            "#BDB7A8",
+            "#F3EEE2",
+            "#BDB7A8"
+          ],
+          "ui": [
+            "#7C8094",
+            "#8FA0FF",
+            "#8FA0FF",
+            "#8FA0FF"
+          ]
+        },
+        {
+          "name": "ground2",
+          "ground": "#1F2230",
+          "text": [
+            "#F3EEE2",
+            "#BDB7A8",
+            "#F3EEE2",
+            "#BDB7A8"
+          ],
+          "ui": [
+            "#8FA0FF",
+            "#8FA0FF"
+          ]
+        },
+        {
+          "name": "accent",
+          "ground": "#8FA0FF",
+          "text": [
+            "#14161F"
+          ],
+          "ui": []
+        }
+      ],
+      "tokens": {
+        "ground": "#14161F",
+        "ground2": "#1F2230",
+        "ink": "#F3EEE2",
+        "ink2": "#BDB7A8",
+        "rule": "#7C8094",
+        "link": "#F3EEE2",
+        "band": "#8FA0FF",
+        "visited": "#BDB7A8",
+        "accent": "#8FA0FF",
+        "onAccent": "#14161F",
+        "focus": "#8FA0FF"
+      }
+    }
+  }
+}
