@@ -64,12 +64,12 @@
   "reducedMotion": "every movement is replaced by an immediate change",
   "themes": {
     "light": {
-      "ground": "#FCFBF8",
+      "ground": "#FDFCFA",
       "link": "#1F1B16",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#FCFBF8",
+          "ground": "#FDFCFA",
           "text": [
             "#1F1B16",
             "#554E44",
@@ -107,7 +107,7 @@
         }
       ],
       "tokens": {
-        "ground": "#FCFBF8",
+        "ground": "#FDFCFA",
         "ground2": "#EDE2CC",
         "ink": "#1F1B16",
         "ink2": "#554E44",
@@ -121,12 +121,12 @@
       }
     },
     "dark": {
-      "ground": "#14161F",
+      "ground": "#1D2019",
       "link": "#F3EEE2",
       "surfaces": [
         {
           "name": "ground",
-          "ground": "#14161F",
+          "ground": "#1D2019",
           "text": [
             "#F3EEE2",
             "#BDB7A8",
@@ -164,7 +164,7 @@
         }
       ],
       "tokens": {
-        "ground": "#14161F",
+        "ground": "#1D2019",
         "ground2": "#1F2230",
         "ink": "#F3EEE2",
         "ink2": "#BDB7A8",

@@ -23,7 +23,7 @@ choice is kept on the visitor's device and sent nowhere.
 
 | Token | Light | Dark |
 |---|---|---|
-| `ground` | `#FCFBF8` | `#14161F` |
+| `ground` | `#FDFCFA` | `#1D2019` |
 | `ground2` | `#EDE2CC` | `#1F2230` |
 | `ink` | `#1F1B16` | `#F3EEE2` |
 | `ink2` | `#554E44` | `#BDB7A8` |
@@ -43,14 +43,14 @@ in a style sheet that no surface lists.
 
 | Theme | Surface | Colour | Value | On | Ratio | Needs |
 |---|---|---|---|---|---|---|
-| light | ground | ink | `#1F1B16` | `#FCFBF8` | 16.54 | 4.5 |
-| light | ground | ink2 | `#554E44` | `#FCFBF8` | 7.93 | 4.5 |
-| light | ground | link | `#1F1B16` | `#FCFBF8` | 16.54 | 4.5 |
-| light | ground | visited | `#554E44` | `#FCFBF8` | 7.93 | 4.5 |
-| light | ground | rule | `#857B68` | `#FCFBF8` | 4.03 | 3 |
-| light | ground | focus | `#1F4E8C` | `#FCFBF8` | 8.03 | 3 |
-| light | ground | band | `#9E6113` | `#FCFBF8` | 4.86 | 3 |
-| light | ground | accent | `#9E6113` | `#FCFBF8` | 4.86 | 3 |
+| light | ground | ink | `#1F1B16` | `#FDFCFA` | 16.70 | 4.5 |
+| light | ground | ink2 | `#554E44` | `#FDFCFA` | 8.00 | 4.5 |
+| light | ground | link | `#1F1B16` | `#FDFCFA` | 16.70 | 4.5 |
+| light | ground | visited | `#554E44` | `#FDFCFA` | 8.00 | 4.5 |
+| light | ground | rule | `#857B68` | `#FDFCFA` | 4.07 | 3 |
+| light | ground | focus | `#1F4E8C` | `#FDFCFA` | 8.11 | 3 |
+| light | ground | band | `#9E6113` | `#FDFCFA` | 4.91 | 3 |
+| light | ground | accent | `#9E6113` | `#FDFCFA` | 4.91 | 3 |
 | light | ground2 | ink | `#1F1B16` | `#EDE2CC` | 13.33 | 4.5 |
 | light | ground2 | ink2 | `#554E44` | `#EDE2CC` | 6.39 | 4.5 |
 | light | ground2 | link | `#1F1B16` | `#EDE2CC` | 13.33 | 4.5 |
@@ -58,14 +58,14 @@ in a style sheet that no surface lists.
 | light | ground2 | focus | `#1F4E8C` | `#EDE2CC` | 6.47 | 3 |
 | light | ground2 | band | `#9E6113` | `#EDE2CC` | 3.92 | 3 |
 | light | accent | onAccent | `#FFFFFF` | `#9E6113` | 5.03 | 4.5 |
-| dark | ground | ink | `#F3EEE2` | `#14161F` | 15.58 | 4.5 |
-| dark | ground | ink2 | `#BDB7A8` | `#14161F` | 9.02 | 4.5 |
-| dark | ground | link | `#F3EEE2` | `#14161F` | 15.58 | 4.5 |
-| dark | ground | visited | `#BDB7A8` | `#14161F` | 9.02 | 4.5 |
-| dark | ground | rule | `#7C8094` | `#14161F` | 4.61 | 3 |
-| dark | ground | focus | `#8FA0FF` | `#14161F` | 7.42 | 3 |
-| dark | ground | band | `#8FA0FF` | `#14161F` | 7.42 | 3 |
-| dark | ground | accent | `#8FA0FF` | `#14161F` | 7.42 | 3 |
+| dark | ground | ink | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
+| dark | ground | ink2 | `#BDB7A8` | `#1D2019` | 8.25 | 4.5 |
+| dark | ground | link | `#F3EEE2` | `#1D2019` | 14.25 | 4.5 |
+| dark | ground | visited | `#BDB7A8` | `#1D2019` | 8.25 | 4.5 |
+| dark | ground | rule | `#7C8094` | `#1D2019` | 4.22 | 3 |
+| dark | ground | focus | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
+| dark | ground | band | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
+| dark | ground | accent | `#8FA0FF` | `#1D2019` | 6.79 | 3 |
 | dark | ground2 | ink | `#F3EEE2` | `#1F2230` | 13.64 | 4.5 |
 | dark | ground2 | ink2 | `#BDB7A8` | `#1F2230` | 7.90 | 4.5 |
 | dark | ground2 | link | `#F3EEE2` | `#1F2230` | 13.64 | 4.5 |
