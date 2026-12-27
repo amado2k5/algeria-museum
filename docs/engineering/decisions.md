@@ -4,7 +4,7 @@ The decisions of the museum of Algeria, each with what was decided, why, and how
 decisions (E1 and following) are in `docs/decisions.md` of `amado2k5/museum-engine`. Phase B adds its own decisions
 below these, with the next number.
 
-All decisions below are of 26 December 2026.
+The decisions below are of 26 December 2026, unless one names another day.
 
 ## D1 · The idea: The Share
 
@@ -146,3 +146,19 @@ AA.
 
 **To reverse.** Change `ground2` in `site/design.json`, run the contrast check, and run the fingerprint check in the
 engine against the other seven.
+
+## D13 · An emblem, an address for letters, and parts to take
+
+**Decided.** On 27 December 2026 the founder asked for an emblem of the museum's own, an address for letters, a page
+for volunteers and a page of the ways to give. The emblem stands before the name in the header, in the footer, in the
+browser tab, on the preview card, and large on About, Volunteer and Donate. Volunteer, Shop and Donate are a second
+list in the header and the first group of the footer. The address is `algeria@islam.museum`.
+
+**Why.** The five words of the header are ways to divide the museum, and these three are not. So they are a list of
+their own, and the words that the museums are compared by stay as they are. This museum has no menu button, so on a
+phone the three take a third line in equal parts. The Volunteer page uses the comb for what it is good at: a thin
+channel shows where help is wanted. The ways to give have channels of one width, because no way is preferred.
+
+**To reverse.** Take `PART` and the emblem out of `site/templates/shell.ts`, and `volunteer` and `donate` out of
+`PAGES` in `site/templates/about.ts`. The two addresses were published, so give each a row in the redirect table that
+leads to `/about/`, and write `site/addresses.lock` anew. The former icons and card are in git, at the commit before.

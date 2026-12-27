@@ -48,21 +48,34 @@ button:hover { background: var(--accent); color: var(--on-accent); border-color:
 
 /* The header: the name, five words, the field. It goes away with the page. */
 .site-head { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.2rem; padding: .4rem var(--edge); border-block-end: 1px solid var(--rule); }
-.site-head .home { font-size: var(--size-3); font-weight: 600; text-decoration: none; color: var(--ink); min-height: 2.2rem; display: flex; align-items: center; }
+.site-head .home { font-size: var(--size-3); font-weight: 600; text-decoration: none; color: var(--ink); min-height: 2.2rem; display: flex; align-items: center; gap: .5rem; }
+.emblem { flex: none; }
+.site-head .emblem { width: 1.8rem; height: 1.8rem; }
 .site-head a:hover { color: var(--on-accent); }
 .words { order: 3; flex: 1 0 100%; }
-.words ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1rem; margin: 0 0 0 -.2rem; padding: 0; max-width: none; }
-.words li { margin: 0; }
-.words a { display: flex; align-items: center; min-height: 2.2rem; padding: 0 .2rem; text-decoration: none; color: var(--ink); border-block: 3px solid transparent; }
-.words a[aria-current] { border-block-end-color: var(--band); font-weight: 600; }
+.part-ways { order: 4; flex: 1 0 100%; border-block-start: 1px solid var(--rule); }
+.words ul, .part-ways ul { list-style: none; display: flex; flex-wrap: wrap; gap: 0 1rem; margin: 0 0 0 -.2rem; padding: 0; max-width: none; }
+.words li, .part-ways li { margin: 0; }
+.words a, .part-ways a { display: flex; align-items: center; min-height: 2.2rem; padding: 0 .2rem; text-decoration: none; color: var(--ink); border-block: 3px solid transparent; }
+.words a[aria-current], .part-ways a[aria-current] { border-block-end-color: var(--band); font-weight: 600; }
 .ask-top { margin-inline-start: auto; }
 .ask-top .find { display: none; }
 .find-link { display: flex; align-items: center; min-height: 2.2rem; padding-inline: .2rem; }
 .find label { display: block; margin-block-end: .2rem; }
 .ask { display: flex; gap: .4rem; }
 .ask input { flex: 1 1 8rem; min-width: 0; }
+/* The three ways to take a part have three equal parts of the line on a phone, and stand at the end of the line of the words on a wider screen. */
+.part-ways ul { display: grid; grid-template-columns: repeat(3, 1fr); }
+.part-ways li + li { border-inline-start: 1px solid var(--rule); }
+.part-ways a { justify-content: center; }
+@media (min-width: 640px) {
+  .site-head { display: grid; grid-template-columns: 1fr auto; }
+  .part-ways { border-block-start: 0; justify-self: end; }
+  .part-ways ul { display: flex; }
+  .part-ways li + li { border: 0; }
+}
+@media (min-width: 1440px) { .site-head { grid-template-columns: auto 1fr auto auto; } .words, .part-ways { order: 0; } }
 @media (min-width: 1000px) {
-  .words { order: 0; flex: 1 1 auto; }
   .ask-top .find { display: flex; align-items: center; gap: .4rem; }
   .ask-top .find label { margin: 0; }
   .find-link { display: none; }
@@ -122,6 +135,8 @@ a.channel:hover::before, a.channel:active::before { border-block-end-width: 8px;
 @container (min-width: 29rem) {
   .comb.row, .comb.equal { display: flex; gap: 4px; }
   .comb.equal { flex-wrap: wrap; }
+  /* The ways to give keep one width, also in a second row. */
+  .comb.equal.same { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); }
   .comb.row li, .comb.equal li { flex: var(--w, 1) 1 0; min-width: 6rem; margin: 0; }
   .comb.row .channel, .comb.equal .channel { flex-direction: column; flex-wrap: nowrap; align-items: start; align-content: start; gap: .2rem; height: 100%; min-height: 6rem; padding: .6rem .4rem 1rem; }
   .comb.row .channel::before, .comb.equal .channel::before { width: 100%; }
@@ -230,12 +245,22 @@ img, svg, video { display: block; max-width: 100%; height: auto; }
 [data-asked] .answers { min-height: 60vh; }
 .steps li { margin-block: .3rem; }
 
+/* A heading inside a text has room above it. */
+.prose > * + h2 { margin-block-start: 1.6rem; }
+/* The emblem stands large above the first sentence of the pages on the museum itself. */
+.lead > .emblem { width: 6rem; height: 6rem; margin-block: 1rem; }
+@media (min-width: 640px) { .lead:has(> .emblem) { display: grid; grid-template-columns: 1fr auto; column-gap: 1.6rem; } .lead > .trail { grid-column: 1 / -1; } .lead > .emblem { grid-column: 2; grid-row: 2 / span 2; width: 8rem; height: 8rem; margin-block: 0; } .lead:has(> .emblem) > h1 { align-self: end; } }
+.write { font-size: var(--size-3); }
+.mail { overflow-wrap: anywhere; }
+
 /* The footer. */
 .site-foot { border-block-start: 1px solid var(--rule); padding: 1.6rem var(--edge); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: 1.2rem; }
 .site-foot h2 { font: 600 var(--ui)/1.5 var(--face-ui); margin: 0 0 .4rem; }
+.site-foot h2 .emblem { width: 2rem; height: 2rem; margin-block-end: .4rem; }
+.site-foot .foot-part p { margin: 0; }
 .site-foot ul { list-style: none; padding: 0; margin: 0; }
 .site-foot li { margin: 0; }
-.site-foot li a { display: inline-flex; align-items: center; min-height: 1.8rem; text-decoration-thickness: 1px; }
+.site-foot li a, .site-foot .mail { display: inline-flex; align-items: center; min-height: 1.8rem; text-decoration-thickness: 1px; }
 .site-foot .terms { grid-column: 1 / -1; margin: 0; max-width: 90ch; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }

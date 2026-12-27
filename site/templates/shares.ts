@@ -25,7 +25,7 @@ export function byKind(store: Store, cls: string, list: readonly R[]): (Channel 
 export const languageOf = (r: R): string => String(factOf(r, 'language')?.v ?? '');
 const slugWord = (s: string): string => s.toLowerCase().replace(/[^a-z]+/g, '-');
 export const languageUrl = (language: string): string => `${shareUrl('language')}${slugWord(language)}/`;
-function byLanguage(store: Store): Channel[] {
+export function byLanguage(store: Store): Channel[] {
   const groups = Map.groupBy(store.byClass.get('source') ?? [], languageOf);
   return [...groups].filter(([l]) => l).map(([l, list]) => ({ name: l, n: list.length, href: languageUrl(l) })).sort((a, b) => b.n - a.n || (a.name < b.name ? -1 : 1))
     .concat(groups.has('') ? [{ name: t('comb.noLanguage'), n: groups.get('')!.length, href: listUrl('source') }] : []);
