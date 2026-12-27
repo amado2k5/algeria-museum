@@ -30,7 +30,7 @@
    "src": [
     {
      "id": "source/border-convention-1972",
-     "loc": "pages 547 and 548"
+     "loc": "pages 546 to 548"
     },
     {
      "id": "source/untc-38587",
@@ -38,7 +38,7 @@
     },
     {
      "id": "source/lan-maghrebi-brothers-2025",
-     "loc": "the abstract"
+     "loc": "the abstract and the parts on the border and the war"
     },
     {
      "id": "source/saddiki-border-walls",
@@ -46,15 +46,23 @@
     },
     {
      "id": "source/cascon-algeria-morocco",
-     "loc": "phase 5 and the settlement"
+     "loc": "phases 1 and 3"
     },
     {
      "id": "source/lamrani-sand-war-2026",
-     "loc": "paragraphs 11 to 24"
+     "loc": "paragraphs 11 to 15"
     },
     {
      "id": "source/africa-eye-expelled-2025",
      "loc": "the report"
+    },
+    {
+     "id": "source/barona-sahara-memories-2015",
+     "loc": "the summary and paragraphs 8 to 18"
+    },
+    {
+     "id": "source/un-non-self-governing",
+     "loc": "the list"
     }
    ]
   }

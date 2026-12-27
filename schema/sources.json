@@ -620,9 +620,9 @@
    "id": "source/saddiki-border-walls",
    "kind": "article",
    "label": "Said Saddiki, “Border walls in a regional context: The case of Morocco and Algeria”",
-   "desc": "A chapter of the volume Borders and Border Walls; its introduction, pages 106 and 107, was read for its facts on the site ebrary.net, and the number of the chapter is linked",
+   "desc": "A chapter of the volume Borders and Border Walls; its introduction, pages 106 and 107, was read for its facts on the site ebrary.net, which is linked, because the address of the publisher did not open",
    "lic": "read-only",
-   "url": "https://doi.org/10.4324/9780429352508-8",
+   "url": "https://ebrary.net/244600/geography/border_walls_regional_context_case_morocco_algeria",
    "publisher": "Routledge",
    "facts": [
     [
@@ -682,6 +682,26 @@
    "lic": "read-only",
    "url": "https://africa-eye.com/fr/2025/12/08/50-ans-apres-lexpulsion-de-1975-des-familles-marocaines-reclament-justice-et-restitution-des-biens/",
    "publisher": "Africa Eye",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/barona-sahara-memories-2015",
+   "kind": "article",
+   "label": "Claudia Barona Castañeda, “Mémoires d’une résistance, l’autre histoire du Sahara occidental” (2015)",
+   "desc": "A study made of talks with Sahrawis in Western Sahara, in the camps near Tindouf and in exile, in the journal Les Cahiers d’EMAM; its text is under a Creative Commons licence, and it was read and is cited, not copied",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/emam/852",
+   "publisher": "Les Cahiers d’EMAM",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/un-non-self-governing",
+   "kind": "web-page",
+   "label": "United Nations, Non-Self-Governing Territories",
+   "desc": "The list of the United Nations of the territories whose people do not yet govern themselves",
+   "lic": "read-only",
+   "url": "https://www.un.org/dppa/decolonization/en/nsgt",
+   "publisher": "United Nations",
    "terms": "All rights reserved. Read and cited, not copied."
   }
  ]

@@ -17,7 +17,8 @@
   "As Ibadi tradition tells it",
   "As Sufi tradition tells it",
   "As Jewish tradition tells it",
-  "As Christian tradition tells it"
+  "As Christian tradition tells it",
+  "The Sahrawis' own account"
  ],
  "frames": {
   "state/rustamids": {
@@ -74,7 +75,8 @@
    "labels": [
     "Academic debate",
     "Official position of Algeria",
-    "Official position of Morocco"
+    "Official position of Morocco",
+    "The Sahrawis' own account"
    ],
    "left_to_others": [
     "Moroccan Sahara",

@@ -54,7 +54,7 @@
    "kind": "event",
    "label": "The killings of May and June 1945 in the region of Sétif and Guelma",
    "imp": 2,
-   "desc": "After a march at Sétif on 8 May 1945 Europeans were killed, and the French army, police and armed civilians killed Algerians for weeks.",
+   "desc": "After a march at Sétif on 8 May 1945 Algerians and Europeans were killed, and for weeks the French army, police and armed civilians killed Algerians.",
    "tie": "The marches and killings were at Sétif, Guelma and Kherrata.",
    "start": {
     "y": 1945,
@@ -93,11 +93,11 @@
     },
     {
      "id": "source/texier-planche-review-2007",
-     "loc": "paragraphs 1 and 2"
+     "loc": "paragraph 1"
     },
     {
      "id": "source/remaoun-insaniyat-2020",
-     "loc": "paragraphs 1 and 3"
+     "loc": "paragraphs 1 and 5"
     },
     {
      "id": "source/tebboune-message-2026",
@@ -109,7 +109,7 @@
     },
     {
      "id": "source/peyroulou-martyrologe",
-     "loc": "paragraphs 2 to 8"
+     "loc": "paragraphs 5 to 7 and 10"
     }
    ]
   }
