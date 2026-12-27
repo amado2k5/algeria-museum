@@ -44,7 +44,7 @@ A visitor who opens the page of a province sees at each of the fourteen periods 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
 - No “best known”, no “important”, no “only”. The line does not say that a province was empty or without history where the museum holds nothing.
-- The eleven provinces of November 2025 were part of others in every period before: their lines tell the ground and not the office.
+- The eleven provinces of the law of April 2026 were part of others in every period before: their lines tell the ground and not the office.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
 

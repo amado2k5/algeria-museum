@@ -40,12 +40,12 @@ The founder gets one message with everything that is needed to open the museum: 
    | `places-complete` | each province: page, name in a script of the country, position, a line for each period | A-01a, A-02, A-65 |
    | `ready` | stories; guides, people, typed queries; the packs of pictures; the graph; the card of the first page | A-40 to A-40c; A-61; A-06; A-62; A-63 |
    | `second-reader` | the line of each framed page and card | A-30a to A-30c, A-50a to A-55 |
-   | `verified`, `own-voice` | no open note of a writer, no word of judgment | the order of the text |
+   | `verified`, `own-voice` | no open note of a writer, no word of judgment; a settled name stands in `schema/own-voice.json` | the order of the text; A-04 for labels and names |
    | `registry` | the 21 shared subjects | A-04, A-07, A-31 |
    | `flags-lock`, `protected-folder` | the lock of the flags; the folder on the protected list | A-09; the founder |
 6. The fresh reader walks the eight journeys on the built site as the person that each describes. Repair, and let the reader walk the failed ones again.
 7. Look that the folder `algeria` is on the protected list (`SEPARATE`): `gh api repos/amado2k5/islam-museum/contents/scripts/r2-cleanup.mjs -H 'Accept: application/vnd.github.raw'` piped to `grep -n algeria`. If it is not there, write the line for the founder; do not edit.
-8. Write `docs/work-orders/launch.md`: first the message “To the founder”, at most 300 words; then the steps of the runbook in their order for this museum; the table of the fields with every field that is known, and “the founder reads it from the plan-only run” where the runbook asks for one; the pictures to delete; the two tile archives of A-60 with their folder and hash, which go into the release `media-packs`; the estimate of writes against the budget that the museums share; the secrets **by name only**; the open rows of `docs/work-orders/QUESTIONS.md` with what the site does until each is answered.
+8. Write `docs/work-orders/launch.md`: first the message “To the founder”, at most 300 words; then the steps of the runbook in their order for this museum; the table of the fields with every field that is known, and “the founder reads it from the plan-only run” where the runbook asks for one; the pictures to delete; the two tile archives of A-60 in `/Volumes/country-build/work/maps/algeria/tiles/`, with their hashes and the commands that `release-tiles.mjs` printed for the founder; the estimate of writes against the budget that the museums share; the secrets **by name only**; the open rows of `docs/work-orders/QUESTIONS.md` with what the site does until each is answered.
 
 ## Rules of this order
 

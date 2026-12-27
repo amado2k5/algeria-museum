@@ -40,7 +40,7 @@ The page “The war of independence” at `/period/war-of-independence/` tells t
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- The quiet tone, as in A-19b. No count of the dead stands here: it stands on the card. The words “events”, “terrorists”, “martyr”, “traitor” stand only with the one who uses them. A person who may be living is told by public acts alone.
+- The quiet tone, as in A-19b. No count of the dead stands here: it stands on the card. The words “events”, “terrorists”, “martyr”, “traitor” stand only with the one who uses them. A person who may be living is told by public acts alone. The front and its army are named by their full settled names, which stand in `schema/own-voice.json` (“Settled names that hold a refused word” of the README).
 - The text never begins with “The era”: the line of the period stands behind a year. No year comes from the working spans of the concept.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:

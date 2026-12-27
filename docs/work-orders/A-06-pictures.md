@@ -23,7 +23,7 @@ Pages have pictures with their maker, licence and a description for people who c
 
 - Manifest sources, by rule: the `image` lines of the holders of A-05; `wikimedia-commons` when it has lines. **If Commons has no line, do the holders' pictures and send the request; the sets come with A-80.**
 - Record class: `media`. The slice has none: see the engine's `fixture/data/media/test-00.jsonl`.
-- Files that this order writes: `ingest/commons.json`; `ingest/alt.json`; steps in `ingest/order.json`; `content/reviews/media.json`; `schema/picture-links.json`; `docs/work-orders/pictures-to-delete.md`; `docs/work-orders/proof/A-06-reader.md`. No picture goes into git.
+- Files that this order writes: `ingest/commons.json`; `ingest/alt.json`; steps in `ingest/order.json`; `content/reviews/media.json`; `schema/picture-links.json`; `site/promises.json`; `docs/work-orders/pictures-to-delete.md`; `docs/work-orders/proof/A-06-reader.md`. No picture goes into git.
 
 ## Steps
 
@@ -36,7 +36,8 @@ Pages have pictures with their maker, licence and a description for people who c
 7. The alt text of each picture that is the first of a record of importance 1 or 2: rows `["media/<id>","<title of the file>","<20 to 160 signs: what is seen>"]` in `ingest/alt.json`, never in `data/`.
 8. Import again. `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `node .engine/tools/media/share.ts`, `node .engine/tools/media/pack.ts --family cards`. Then `flags:lock`.
 9. Take away each row of `none` in `schema/picture-links.json` whose record has a picture now. Write `docs/work-orders/pictures-to-delete.md`: files that must not be in the bucket, by file name and reason, or “none” with the day. It names no person.
-10. Second reader, repair, and step 8 again.
+10. `site/promises.json`: `"media": false` becomes `"media": ["picture"]`, and `about` says no longer that there is no media yet. If no picture passed, the line stays.
+11. Second reader, repair, and step 8 again.
 
 ## Rules of this order
 
@@ -55,6 +56,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `node .engine/bin/museum.ts check depiction` and `check licences` | both pass |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | names no file that is missing |
 | `python3 -I docs/work-orders/proof.py pictures` | 0 waiting pictures without a row in `docs/work-orders/QUESTIONS.md`; 0 rows of `ingest/alt.json` without their three parts or outside 20 to 160 signs; 0 first pictures of importance 1 and 2 without a row |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/A-06-reader.md 300` | 300 rows or more (all pictures that passed when there are fewer), and every removed flag; 0 open |
 | `grep -c '20[0-9][0-9]-[01][0-9]-[0-3][0-9]' docs/work-orders/pictures-to-delete.md` | 1 or more: the day |

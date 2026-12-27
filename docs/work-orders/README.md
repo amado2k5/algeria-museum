@@ -1,6 +1,6 @@
 # Work orders of The Share, the museum of Algeria
 
-These 62 orders turn the thin slice into the whole museum: 10 for its foundation (A), 47 for its content (B)
+These 63 orders turn the thin slice into the whole museum: 11 for its foundation (A), 47 for its content (B)
 and 5 for the opening and after it (C). Whoever takes an order needs that order, this file, and the documents that the order names, and nothing else.
 
 The rules of `docs/work-orders/README.md` of the engine apply to every order. `docs/engineering/05-editorial-frames.md` stands above every order:
@@ -27,6 +27,7 @@ where to look; they stand on a page only after they were read in the paper.
 | A-06 | [Pictures](A-06-pictures.md) | A-05; E-14 | A-07 and A-08; all three write `ingest/order.json` (“Files that several orders write”) | Sonnet for the import; Opus for every look | yes | not measured: the number of pictures is what the manifest holds for the holders of A-05 and for … |
 | A-07 | [Roads across the Sahara and along the coast](A-07-routes.md) | A-02; E-12 | A-03 to A-06 and A-08; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | no | 10 roads by hand |
 | A-08 | [The library and the inscriptions](A-08-library-and-inscriptions.md) | A-01; E-10; E-11 | A-01a to A-07; all write `ingest/order.json` (“Files that several orders write”) | Sonnet | yes | 48 old books |
+| A-08a | [Open sources for the framed pages](A-08a-open-sources-for-the-framed-pages.md) | A-01 | every other order of group A; it changes no record | Opus | yes | 52 pages, 150 needed accounts |
 | A-09 | [Flags, gaps, and who writes what](A-09-flags-and-gaps.md) | A-02, A-03, A-04, A-05, A-06, A-07, A-08 | nothing: nobody writes an account before it is merged | Opus | yes | every flagged record and 200 others; one table of accounts for the orders of texts |
 
 ### Content (B)
@@ -54,27 +55,27 @@ where to look; they stand on a page only after they were read in the paper.
 | A-24 | [The High Plateaux](A-24-high-plateaux.md) | A-09 | group B, where no “Needs” stands between; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` … | Opus | no | one text; 9 names; its accounts |
 | A-25 | [The Saharan Atlas and the northern oases](A-25-saharan-atlas-and-northern-oases.md) | A-09 | group B, where no “Needs” stands between; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` … | Opus | no | one text; 16 names; its accounts |
 | A-26 | [The deep Sahara](A-26-deep-sahara.md) | A-09 | group B, where no “Needs” stands between; it shares `ingest/own-manifest.jsonl` and `site/addresses.lock` … | Opus | no | one text; 17 names; its accounts |
-| A-30a | [Mozabites, Kabyles, Chaouis, Tuareg](A-30a-mozabites-kabyles-chaouis-tuareg.md) | A-09; A-04 | group B, where no “Needs” stands between, but not A-30b, A-30c and A-54b: these four run one after the other, … | Opus; both readers Opus or one Sonnet | yes | 4 pages |
-| A-30b | [Chaamba, Black Algerians of the oases, Algerians in France, Sahrawi refugees](A-30b-chaamba-oases-france-sahrawi.md) | A-30a | group B, where no “Needs” stands between, but not A-30a, A-30c and A-54b | Opus; both readers Opus or one Sonnet | yes | 4 pages |
-| A-30c | [Jews of Algeria, Europeans of Algeria, harkis, and the leaving of 1962](A-30c-jews-europeans-harkis.md) | A-30b; A-19c | group B, where no “Needs” stands between, but not A-30a, A-30b and A-54b | Opus; both readers Opus or one Sonnet | yes | 4 pages, 1 card |
+| A-30a | [Mozabites, Kabyles, Chaouis, Tuareg](A-30a-mozabites-kabyles-chaouis-tuareg.md) | A-09; A-04; A-08a | group B, where no “Needs” stands between, but not A-30b, A-30c and A-54b: these four run one after the other, … | Opus; both readers Opus or one Sonnet | yes | 4 pages |
+| A-30b | [Chaamba, Black Algerians of the oases, Algerians in France, Sahrawi refugees](A-30b-chaamba-oases-france-sahrawi.md) | A-30a; A-08a | group B, where no “Needs” stands between, but not A-30a, A-30c and A-54b | Opus; both readers Opus or one Sonnet | yes | 4 pages |
+| A-30c | [Jews of Algeria, Europeans of Algeria, harkis, and the leaving of 1962](A-30c-jews-europeans-harkis.md) | A-30b; A-19c; A-08a | group B, where no “Needs” stands between, but not A-30a, A-30b and A-54b | Opus; both readers Opus or one Sonnet | yes | 4 pages, 1 card |
 | A-31 | [Scripts and languages](A-31-scripts-and-languages.md) | A-09; A-08 | group B, where no “Needs” stands between; it shares `ingest/order.json` and `site/addresses.lock` (“Files … | Opus; the second comparison of strings Sonnet | yes | 12 languages and 4 scripts, counted in the table of step 2 |
 | A-40 | [The first story, and the choice of nineteen](A-40-stories.md) | A-09; A-07 for the roads | group B, where no “Needs” stands between; it shares `site/addresses.lock` (“Files that several orders write”) | Opus | no | 1 story and a list of 30 candidates; the floor of `museum.json` is 20 stories, so 19 are chosen |
 | A-40a | [The stories 1 to 6](A-40a-stories-1-to-6.md) | A-40 | group B, where no “Needs” stands between, the other two orders of stories among them; it shares … | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | A-40b | [The stories 7 to 12](A-40b-stories-7-to-12.md) | A-40 | group B, where no “Needs” stands between, the other two orders of stories among them; it shares … | Opus | no | Six stories of 600 to 1,200 words, each with five to eight parts |
 | A-40c | [The stories 13 to 19](A-40c-stories-13-to-19.md) | A-40 | group B, where no “Needs” stands between, the other two orders of stories among them; it shares … | Opus | no | Seven stories of 600 to 1,200 words, each with five to eight parts |
-| A-50a | [The French taking of the country; land, law and status](A-50a-the-taking-of-the-country.md) | A-09; A-19b | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages |
-| A-50b | [May and June 1945; the nuclear tests in the Sahara](A-50b-1945-and-the-nuclear-tests.md) | A-50a; A-19b | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 2 pages, 1 card |
-| A-50c | [The war of independence; torture and executions; the camps](A-50c-the-war-of-independence.md) | A-50b; A-19c | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages, 2 cards |
-| A-50d | [Algiers, Philippeville, Melouza, Paris, Oran, and the armed settlers and officers](A-50d-acts-that-each-side-tells-differently.md) | A-50c | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 6 pages |
-| A-50e | [October 1988, Kabylia, the M'zab, and the movement of 2019](A-50e-1988-kabylia-mzab-2019.md) | A-09; A-19d; A-30a; A-30b | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 6 pages |
-| A-50f | [Corsairs and captives; the slave trade across the Sahara](A-50f-corsairs-and-the-slave-trade.md) | A-19a; A-26; A-30b | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 2 pages |
-| A-51 | [The border with Morocco, and Western Sahara](A-51-border-and-western-sahara.md) | A-09; A-19d | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 4 pages |
-| A-52 | [The vote of December 1991 and the years after it](A-52-the-years-1992-to-2002.md) | A-50e | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages, 1 card |
-| A-53 | [Peoples that the frames do not name](A-53-peoples-without-a-label.md) | A-30a, A-30b, A-30c, A-54b, A-31 | group B, where no “Needs” stands between, but not A-30a, A-30b, A-30c and A-54b, whose list it writes too | Opus; both readers Opus or one Sonnet | yes | at most 6 pages |
-| A-54a | [The queen of the Aurès, Augustine, two saints, and the kings as ancestors](A-54a-queen-augustine-saints-kings.md) | A-09; A-12, A-13, A-15, A-19; A-30a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 5 pages, 2 cards |
-| A-54b | [The Ibadis today, and the paintings of the Tassili](A-54b-ibadis-and-the-tassili.md) | A-30c; A-11; A-16 | group B, where no “Needs” stands between, but not A-30a, A-30b, A-30c and A-53, which write … | Opus; both readers Opus or one Sonnet | yes | 2 pages, 1 card |
-| A-55 | [What was taken: skulls, a cannon, archives, objects](A-55-what-was-taken.md) | A-05; A-19b; A-19d | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 4 pages, 1 card |
-| A-60 | [The moving map](A-60-maps.md) | A-02; A-07; E-09; E-15; lines for the terrain, the ground cover and the waters in the harvest | every order of groups A and B after A-07; it changes no record | Sonnet; the reader Opus | yes | frame `[-9, 18.5, 12.5, 37.8]` of `museum.json`, zooms 4 to 12, two archives (light and dark); 7 … |
+| A-50a | [The French taking of the country; land, law and status](A-50a-the-taking-of-the-country.md) | A-09; A-19b; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages |
+| A-50b | [May and June 1945; the nuclear tests in the Sahara](A-50b-1945-and-the-nuclear-tests.md) | A-50a; A-19b; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 2 pages, 1 card |
+| A-50c | [The war of independence; torture and executions; the camps](A-50c-the-war-of-independence.md) | A-50b; A-19c; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages, 2 cards |
+| A-50d | [Algiers, Philippeville, Melouza, Paris, Oran, and the armed settlers and officers](A-50d-acts-that-each-side-tells-differently.md) | A-50c; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 6 pages |
+| A-50e | [October 1988, Kabylia, the M'zab, and the movement of 2019](A-50e-1988-kabylia-mzab-2019.md) | A-09; A-19d; A-30a; A-30b; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 6 pages |
+| A-50f | [Corsairs and captives; the slave trade across the Sahara](A-50f-corsairs-and-the-slave-trade.md) | A-19a; A-26; A-30b; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 2 pages |
+| A-51 | [The border with Morocco, and Western Sahara](A-51-border-and-western-sahara.md) | A-09; A-19d; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 4 pages |
+| A-52 | [The vote of December 1991 and the years after it](A-52-the-years-1992-to-2002.md) | A-50e; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 3 pages, 1 card |
+| A-53 | [Peoples that the frames do not name](A-53-peoples-without-a-label.md) | A-30a, A-30b, A-30c, A-54b, A-31, A-08a | group B, where no “Needs” stands between, but not A-30a, A-30b, A-30c and A-54b, whose list it writes too | Opus; both readers Opus or one Sonnet | yes | at most 6 pages |
+| A-54a | [The queen of the Aurès, Augustine, two saints, and the kings as ancestors](A-54a-queen-augustine-saints-kings.md) | A-09; A-12, A-13, A-15, A-19; A-30a; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 5 pages, 2 cards |
+| A-54b | [The Ibadis today, and the paintings of the Tassili](A-54b-ibadis-and-the-tassili.md) | A-30c; A-11; A-16; A-08a | group B, where no “Needs” stands between, but not A-30a, A-30b, A-30c and A-53, which write … | Opus; both readers Opus or one Sonnet | yes | 2 pages, 1 card |
+| A-55 | [What was taken: skulls, a cannon, archives, objects](A-55-what-was-taken.md) | A-05; A-19b; A-19d; A-08a | group B, where no “Needs” stands between; with the framed orders it shares `schema/perspectives.json`, … | Opus; both readers Opus or one Sonnet | yes | 4 pages, 1 card |
+| A-60 | [The moving map](A-60-maps.md) | A-02; A-07; E-09; E-15; the pull request `design-repairs` of this museum, which brings `site/map-styles.json`; lines for the terrain, the ground … | every order of groups A and B after A-07; it changes no record | Sonnet; the reader Opus | yes | frame `[-9, 18.5, 12.5, 37.8]` of `museum.json`, two archives (light and dark). By the engine's way … |
 | A-61 | [Search in every script](A-61-search.md) | A-09; A-31 for the names of languages | group B, where no “Needs” stands between; no other order touches `schema/search.json` and … | Sonnet | no | 50 guides, 12 typed queries and 40 known people (`floors` of `museum.json`), and a list of 200 … |
 | A-62 | [The graph, and the channels between two records](A-62-graph.md) | A-09 | group B, where no “Needs” stands between | Haiku | no | the number of records after A-09; limits 170,000 nodes and 340,000 relations (85% is 144,500 and … |
 | A-63 | [The comb of the first page and the shares](A-63-combs-and-home.md) | A-10, A-11, A-12, A-13, A-14, A-15, A-16, A-17, A-18, A-19, A-19a, A-19b, A-19c, A-19d; A-20, A-21, A-22, A-23, A-24, A-25, A-26; A-30a, A-30b, … | A-40 to A-40c, A-50a to A-50f, A-51, A-52, A-54a, A-55, A-60, A-61, A-62 | Opus for the words; Sonnet for the templates | no | the 9 pages of `docs/engineering/03-information-architecture.md`, sections 2.1 to 2.9, the lists of … |
@@ -93,7 +94,7 @@ where to look; they stand on a page only after they were read in the paper.
 
 ## What can run at the same time
 
-- **First A-01, alone:** it needs no harvest. **A-08** may follow at once, once E-10 and E-11 are merged, with the books that are read by their pages.
+- **First A-01, alone:** it needs no harvest. **A-08** may follow at once, once E-10 and E-11 are merged, with the books that are read by their pages. **A-08a** needs only A-01, runs beside every other order of the group, and comes before every framed page.
 - **A-01a waits for the shapes of the country,** and A-02 to A-06 run one after the other behind it, because each reads the records of the one before. A-07 follows A-02. All of them write `ingest/order.json`: whoever merges second runs the import again on the new `main`.
 - **A-09 stands alone.** Nobody writes an account before it is merged.
 - **After A-09 the orders of periods, lands, languages and frames run beside each other.** Each touches its own texts; “Files that several orders write” says who waits.
@@ -112,6 +113,29 @@ among them, are decided, and so is it that no map draws a border (decision E30).
 |---|---|---|---|---|
 | 1 | Which language comes first after English? The concept names none. | (a) Arabic: our advice, because most visitors from the country read it. (b) Kabyle or Tamazight. (c) French. (d) None before the museum has been open for some months. | A-81 | English alone; every name in its own scripts. |
 | 2 | May somebody write to institutions and communities for their own published words (a society of the M'zab, a Tuareg association, families' associations, the national museums in Algiers)? Any contact is the founder's. | (a) The founder writes. (b) Nobody writes; only what is public is read. | nothing; the pages of A-30a to A-30c and A-54b go on with what is public | Links only. Nobody writes to anybody. A page on a community without its own account waits. |
+
+## What is missing today
+
+Counted from the tables of the framed orders by `python3 -I docs/work-orders/proof.py documents`: **52 framed pages, 6 could be written with what is in hand, 46 wait.**
+They need 150 accounts. 40 are in hand: their text can be opened today. For 30 no document is known at all, 16 of them official positions of a state. The rest is known by its title and has to come.
+
+This is a warning and no decision. A-08a looks for open texts for all of them, and step 2 of each order looks again (“An account that has no source”). Even if every document that is known today came,
+12 pages would still wait for one that nobody knows yet:
+
+| Order | Page | No document is known for |
+|---|---|---|
+| A-30a | `group/chaouis` | The Chaouis' own account |
+| A-30b | `group/chaamba` | The Chaamba's own account |
+| A-30b | `group/black-algerians-of-the-oases` | The Black Algerians of the oases' own account |
+| A-50a | `event/caves-of-the-dahra` | Official position of France; The people of the Dahra's own account |
+| A-50d | `event/killings-at-philippeville-1955` | Official position of France; The Europeans of Algeria's own account |
+| A-50e | `event/m-zab-2013-to-2015` | Official position of Algeria; The Chaamba's own account; The Mozabites' own account |
+| A-50f | `topic/slave-trade-across-the-sahara` | The Black Algerians of the oases' own account |
+| A-51 | `event/border-war-of-1963` | Official position of Algeria; Official position of Morocco |
+| A-51 | `event/expulsions-of-1975` | Academic consensus; Official position of Algeria; Official position of Morocco |
+| A-54a | `topic/kings-of-numidia-as-ancestors` | As Amazigh tradition tells it |
+| A-54b | `group/ibadis` | The Ibadis' own account |
+| A-54b | `topic/paintings-of-the-tassili` | The Tuareg's own account |
 
 ## The shared subjects
 
@@ -149,17 +173,17 @@ The accounts of the states at home here belong to the order of their period.
 A-01 sends this list to `ground-work`, word for word. Nobody starts, plans or edits a harvest here.
 
 1. Wikidata: every item with country Algeria (Q262) and every item that these orders name, in `entities` files, and the lists of `index/` (gazetteer, must-not-miss) with a manifest line for each file.
-2. Shapes of Algeria and its provinces under an open licence (geoBoundaries with the licence of each file, Natural Earth); the law on the 69 provinces of 2025 from the Official Journal (joradp.dz).
+2. Shapes of Algeria and its provinces under an open licence (geoBoundaries with the licence of each file, Natural Earth); Law no. 26-06 of 4 April 2026 on the 69 provinces, Official Journal of Algeria no. 25 of 5 April 2026 (joradp.dz).
 3. Pleiades and al-Thurayya; Copernicus DEM, ESA WorldCover and the OpenStreetMap extract for the frame -9 to 12.5 east, 18.5 to 37.8 north; the lines of Itiner-e in Algeria.
 4. Museum records whose place is in Algeria: the Met, Cleveland, Walters, Chicago, Minneapolis, the National Gallery of Art, the Smithsonian, Wellcome, the Rijksmuseum (data only), the coin cabinet of Berlin (coins of Numidia, Mauretania, Tahert, the Hammadids, the Zayyanids, Algiers); the terms of Princeton in writing.
 5. Wikimedia Commons, by sets: Tassili, Timgad, Djémila, Tipasa, Tlemcen, the Qal'a of the Banu Hammad, the M'zab, the Casbah, the jedars, Medracen.
 6. Whole scans with title page and page index of the 48 old books in the table of A-08, first those that several orders name: Ibn Khaldun volumes 2 to 4, Yahya Ibn Khaldun 1904, Marçais 1903, Beylié 1909, Ballu 1894, Duveyrier 1864, Barth 1857, Hanoteau and Letourneux 1872, Masqueray 1886.
 7. Free editions that were not found: Victor of Vita in translation; Gsell, Monuments antiques and Atlas archéologique; Haedo; Boulifa; Beaussier's dictionary; de Foucauld's Touareg poems; Ibn Battuta in French; Flamand, Les pierres écrites; the reports of the commissions of 1833 and 1834.
-8. The Official Journal of Algeria: the constitutions of 1963, 1976, 1989, 1996, 2016 and 2020; the laws of 1999 and the Charter of 2005; the treaty of 15 June 1972 with Morocco; the decrees of 1992.
-9. French laws and reports, which refused our programs (legifrance): the laws of 18 October 1999, 23 February 2005, 5 January 2010 and 23 February 2022; the report on 17 October 1961 of 1998; the report of Benjamin Stora of January 2021; statements of the French presidency on Algeria since 2018.
-10. Papers of the United Nations, for the founder's list, each checked on its first page: General Assembly resolutions 1573 (XV), 1724 (XVI), 3458 (XXX) and 34/37; the latest resolution of the Security Council and the last report of the Secretary-General on Western Sahara; CCPR/C/79/Add.95, CCPR/C/DZA/CO/3 and CCPR/C/DZA/CO/4; the last report of the Working Group on Enforced or Involuntary Disappearances with its part on Algeria.
-11. Published sources of the communities themselves: Mozabites and Ibadis of today, Kabyles, Chaouis, Tuareg of the Hoggar, Chaamba, Black Algerians of the oases, Jews and Europeans of Algeria, harkis and their families, Algerians in France, Sahrawi refugees, families of the victims and of the disappeared, the people of Reggane and of the Dahra.
-12. Open studies (CC BY or CC BY-SA) on: Aïn Boucherit and Aïn Hanech; the dating of the Tassili paintings; the jedars; May 1945; the camps and torture; the counts of the dead of 1954 to 1962; 17 October 1961; the nuclear tests; the slave trade across the Sahara; captives on both shores; the archives.
+8. The Official Journal of Algeria: the constitutions of 1963, 1976, 1989, 1996, 2016 and 2020; the decrees of 1992 and the law of 1999; Law no. 02-03 of 10 April 2002; the Charter of 2005 (no. 55 of 2005) and Ordinance no. 06-01 (no. 11 of 2006); the treaty of 15 June 1972 with Morocco (no. 48 of 1973); Law no. 26-10 of 12 May 2026 on French rule (no. 37 of 2026). Beside it, from any open host: the preliminary report of the commission led by Mohand Issad on Kabylia, July 2001; President Bendjedid's address of 10 October 1988; the president's words of July 2020 on the return of the skulls; any statement of Algeria on Oran 1962, Melouza 1957, the war of 1963, the expulsions of 1975 and the M'zab of 2013 to 2015.
+9. French laws and reports, which refused our programs (legifrance): the laws of 18 October 1999, 23 February 2005, 5 January 2010 and 23 February 2022; the report on 17 October 1961 of 1998; the report of Benjamin Stora of January 2021; the judgments of the High Military Tribunal of 13 April and 23 May 1962; the order of the French judges on Tibhirine; any statement of the French state on the taking of the country from 1830, the camps of the war and Philippeville. Morocco: the publication of the border treaty in its official bulletin of 1992, and its statements on 1963 and 1975.
+10. Papers of the United Nations, for the founder's list, each checked on its first page: General Assembly resolutions 1573 (XV), 1724 (XVI), 3458 (XXX) and 34/37; the latest resolution of the Security Council and the last report of the Secretary-General on Western Sahara; the Moroccan initiative of 11 April 2007 (S/2007/206); CCPR/C/79/Add.95, CCPR/C/DZA/CO/3 and CCPR/C/DZA/CO/4; the last report of the Working Group on Enforced or Involuntary Disappearances with its part on Algeria.
+11. Published sources of the communities themselves: Mozabites and Ibadis of today, Kabyles, Chaouis, Tuareg of the Hoggar, Chaamba, Black Algerians of the oases, Jews and Europeans of Algeria, harkis and their families, Algerians in France, Sahrawi refugees, families of the victims and of the disappeared, the people of Reggane and of the Dahra. By name: the pages of the Tourath Association of Ghardaïa on the Ibadis of Algeria; the platform of El Kseur of 11 June 2001; the testament of Christian de Chergé and the statement of the bishops of Algeria of 27 January 2018; the texts of the associations of harki families on their history; the calls of the associations of Algerians in France for 17 October.
+12. Open studies (CC BY or CC BY-SA) on: Aïn Boucherit and Aïn Hanech; the dating of the Tassili paintings; the jedars; May 1945; the camps and torture; the counts of the dead of 1954 to 1962; 17 October 1961; the nuclear tests; the slave trade across the Sahara; captives on both shores; the archives. By name, where a free or a readable copy exists: the articles on the M'zab and the Mozabites in the Encyclopédie berbère, journals.openedition.org; the articles on Kabylia and the Kabyles in the Encyclopédie berbère; the articles on the Aurès and the Chaouis in the Encyclopédie berbère; Jeremy Keenan, The Tuareg: People of Ahaggar, 1977; the article on the Chaamba in the Encyclopédie berbère, if it has one; Judith Scheele, Smugglers and Saints of the Sahara, 2012; Abdelmalek Sayad, La double absence, 1999; Elena Fiddian-Qasmiyeh, The Ideal Refugees, 2014; Joshua Schreier, Arabs of the Jewish Faith, 2010, and Sarah Abrevaya Stein, Saharan Jews and the Fate of French Algeria, 2014; Jean-Jacques Jordi, 1962: l'arrivée des Pieds-Noirs, 1995; François-Xavier Hautreux, La guerre d'Algérie des harkis, 2013, and Charles-Robert Ageron, “Le drame des harkis”, Vingtième Siècle, 2000; Yann Scioldo-Zürcher, Devenir métropolitain, 2010, and Benjamin Stora, Les trois exils: Juifs d'Algérie, 2006; William Gallois, A History of Violence in the Early Algerian Colony, 2013; Benjamin Claude Brower, A Desert Named Peace, 2009, and Kamel Kateb, Européens, « indigènes » et juifs en Algérie, 2001; Didier Guignard, L'abus de pouvoir dans l'Algérie coloniale, 2010, and Laure Blévis on citizenship in colonial Algeria, Droit et société 48, 2001; Jean-Pierre Peyroulou, the article on Sétif and Guelma in the online encyclopedia of mass violence of Sciences Po, 2008; also, when it can be read, the author's book Guelma, 1945, 2009; Roxanne Panchasi, “No Hiroshima in Africa”, History of the Present, 2019; Sylvie Thénault, Histoire de la guerre d'indépendance algérienne, 2005; Raphaëlle Branche, La torture et l'armée pendant la guerre d'Algérie, 2001; Michel Cornaton, Les camps de regroupement de la guerre d'Algérie, 1967, and Fabien Sacriste, Les camps de regroupement en Algérie, 2022; Claire Mauss-Copeaux, Algérie, 20 août 1955, 2011; Gilbert Meynier, Histoire intérieure du FLN, 2002; Jim House and Neil MacMaster, Paris 1961, 2006; Jean-Jacques Jordi, Un silence d'État, 2011, and Guy Pervillé, Oran, 5 juillet 1962, 2014; James McDougall, A History of Algeria, 2017; Jane Goodman, Berber Culture on the World Stage, 2005; International Crisis Group, Algeria's South: Trouble's Bellwether, 2016 (a report of an organisation: say so); Thomas Serres, The Suspended Disaster, 2023; Daniel Hershenzon, The Captive Sea, 2018; Benjamin Claude Brower, “Rethinking Abolition in Algeria”, Cahiers d'études africaines 195, 2009; Alf Andrew Heggoy, “Colonial Origins of the Algerian-Moroccan Border Conflict of October 1963”, African Studies Review, 1970; Karen Farsoun and Jim Paul, “War in the Sahara: 1963”, MERIP Reports 45, 1976; Stephen Zunes and Jacob Mundy, Western Sahara, 2010; Luis Martinez, La guerre civile en Algérie, 1998, and James McDougall, A History of Algeria, 2017; Jacob Mundy, Imaginative Geographies of Algerian Violence, 2015; John Kiser, The Monks of Tibhirine, 2002; Abdelmajid Hannoum, Colonial Histories, Post-Colonial Memories: The Legend of the Kahina, 2001; Peter Brown, Augustine of Hippo, 1967; Vincent Cornell, The Way of Abu Madyan, 1996; the article on al-Tha'alibi in the Encyclopaedia of Islam; James McDougall, History and the Culture of Nationalism in Algeria, 2006; Mercier and others on the dating of the deposits beside the paintings of the Tassili, Quaternary Geochronology, 2012; Ali Farid Belkadi, Boubaghla, 2014, by the historian who found the remains in Paris; and the report no. 239 (2020-2021) of the French Senate, at senat.fr, for the core; Todd Shepard, “Of Sovereignty”: Disputed Archives, American Historical Review, 2015; Nabila Oulebsir, Les usages du patrimoine, 2004.
 13. Typefaces with their licence files (all SIL OFL): Noto Sans Tifinagh (also for Libyco-Berber), Noto Sans Phoenician for Punic, Noto Serif Hebrew. The museum has files for Latin and Arabic letters only.
 14. Free word lists and dictionaries of Kabyle, Chaoui, Mozabite, Tamahaq and Algerian Arabic; census tables by province from the national office of statistics.
 
@@ -217,7 +241,7 @@ print(len(last),"paths")' /Volumes/LaCie/algeria-museum-raw
 grep -n -i algeria /Volumes/LaCie/country-museums/HARVEST-STATUS.md
 ```
 
-- **NOT STARTED:** only A-01 and A-08 run.
+- **NOT STARTED:** only A-01, A-08 and A-08a run.
 - **GROWING:** an order of group A runs with the sources that have lines. It lists the others under “Not here yet” in the pull request and sends the request. When lines come later, the same order is run again for that source alone: count, set the settings, plan, import, prove.
 - **FINAL or HANDED OVER:** the same, and A-80 runs the whole folder of group A once more.
 
@@ -263,9 +287,10 @@ An order names a book by its number at archive.org, from the table of A-08.
 One message for one order, with everything that it lacks, by the script of the mailbox:
 
 ```sh
-python3 /Volumes/LaCie/country-museums/messages/mail.py send eight-countries ground-work "Algeria, <id>: <what>" < request.md
+python3 /Volumes/LaCie/country-museums/messages/mail.py send <your session's name> ground-work "Algeria, <id>: <what>" < request.md
 ```
 
+Your session's name is the one that the session which leads this folder gave you; without one, hand the request to that session in the pull request.
 The message names the exact file, set, item or paper, why the museum needs it, and the order that waits. Never start, stop or edit a job of the ground work.
 
 ### Run an import
@@ -319,9 +344,13 @@ The engine's README has a part with this name; it binds. In this museum these fi
 |---|---|---|
 | `ingest/order.json`, `ingest/stamps.json`, `ingest/state.json`, `schema/flags.lock.json` | A-01a to A-09, A-30a to A-31, A-50a to A-55, A-65, A-80, and an order that repairs a record | the later one merges `main`, keeps every step, and runs the import and `flags:lock` again; generated files are never merged by hand |
 | `ingest/reports/private-lists.json` | every order that changes `data/`, `content/`, `schema/`, `ingest/` or `site/` | never merged by hand: merge `main`, then `private:check --on <today>` again |
-| `ingest/frames.json` | A-54a, and any later order with a frame on a record of an importer | add rows |
+| `ingest/frames.json` | A-52, A-54a, and any later order with a frame on a record of an importer | add rows |
 | `ingest/own-manifest.jsonl` | every order that opens a page outside the harvest | add your lines at the end; change no other line |
-| `schema/record-fixes.json` | A-02, A-54a, and an order that repairs a record | add rows, change no other row |
+| `schema/own-voice.json` | A-04 writes it; A-19c, A-19d, A-30a to A-31, A-50a to A-55, and any order that needs a settled name | add rows, sorted by name; when two orders changed it, merge row by row and keep both |
+| `site/promises.json` | A-06, A-07, A-30a, A-31, A-60, A-62, and the first order that makes a page of a new family | change only your own key; `families` in the order of the file; after the build `node .engine/tools/deploy/smoke.mjs --files-only` names nothing that is missing |
+| `docs/engineering/05-editorial-frames.md` | A-30b, A-50a, A-50b, A-50e, A-50f, A-52, A-53, A-54b | add the line of a new label to section 1; change nothing else |
+| `site/templates/tools.ts`, `site/museum.ts` | A-60, A-62, A-63 | A-60 takes the old map out; A-62 changes `examples` alone; the later one merges `main` first |
+| `schema/record-fixes.json` | A-02, A-04, A-52, A-54a, and an order that repairs a record | add rows, change no other row |
 | `schema/former.json` | A-05, A-80 | add rows after the import; no row is ever taken out |
 | `ingest/selected/communities.json`, `data/group/` | A-30a, A-30b, A-30c, A-54b, A-53 | one after the other, in this order |
 | `ingest/selected/violence.json` | A-50a, A-50b, A-50c, A-50d, A-50f | one after the other |
@@ -329,12 +358,12 @@ The engine's README has a part with this name; it binds. In this museum these fi
 | `schema/admin.json`, `schema/areas.json` | A-01a, A-02 | one after the other |
 | `ingest/places.json`, `ingest/wikidata.json` | A-02, A-04, A-09, A-31, then any repair | add rows, change no other row |
 | `schema/sources.json`, `data/source/`, `ingest/stamps.json`, `ingest/state.json` | A-01, A-08, and every content order that cites a new source | add complete rows to the first; after `main` is merged in, `node .engine/bin/museum.ts ingest base` runs again and settles the others |
-| `site/templates/record.ts` | A-30c, A-50b, A-50c, A-52, A-54a, A-54b, A-55 (rows of `CARDS`), A-65 | add rows; A-65 changes the page of a place alone |
+| `site/templates/record.ts` | A-60 (the link from a place to the map); A-30c, A-50b, A-50c, A-52, A-54a, A-54b, A-55 (rows of `CARDS`), A-65 | add rows; A-65 changes the page of a place alone |
 | `schema/first-rank.json`, `schema/picture-links.json` | A-01, A-04, A-06 | one after the other |
 | `schema/perspectives.json`, `content/reviews/pages.json` | A-30a to A-30c, A-50a to A-55 | add rows, change no other row |
 | `site/addresses.lock` | every order that makes a page | never merged by hand: merge `main`, build, `addresses:lock` |
 | `site/strings/en.json` | A-01, A-60, A-63, A-64, A-70 | add lines |
-| `site/check-pages.json` | the first order that makes a page of the family `group`, `route` or `connections` (A-30a, A-07, A-62), A-70 | add rows |
+| `site/check-pages.json` | the first order that makes a page of the family `group`, `route` or `connections` (A-30a, A-07, A-62), A-60 (the map), A-70 | add rows |
 | `docs/work-orders/STATE.md`, `docs/work-orders/QUESTIONS.md` | every order | its own line or row |
 
 ### The proofs that no command of the engine gives
@@ -359,6 +388,10 @@ node docs/work-orders/waiting.mjs met            # the pictures of one source
 - The look is written into `content/reviews/media.json`: the picture's id, `reader`, `date`, the answer (one of the rule's closed list), `saw` (the hash of the file that was looked at), and in at least 30 letters and five words what the picture shows; then `second`.
 - After the looks: import again, `node .engine/tools/media/derive.ts`, `node .engine/tools/media/pack.ts`, `flags:lock`.
 - Refused in this museum, always: a figure of a prophet or a Companion in the art of any tradition; a photograph of the dead, the wounded or the detained; the skulls; studio pictures of the colonial years that show a person as a “type”; weapons and explosions as decoration.
+
+### Settled names that hold a refused word
+
+The engine refuses sixteen words in the museum's own voice (its `schema/own-voice.json`: liberation, occupation, conquest, revolution, invasion and others), also in the label of a record. (a) An official name of a state, a party, an army, a treaty, a holiday or an institution that holds such a word goes into this museum's `schema/own-voice.json`, `{"names": [{"name": "<letter for letter>", "why": "<whose official name it is>"}]}`; A-04 writes the file, and a later order adds its row. (b) The label of an event that merely needs the word gets plain words by a row in `labels` of `schema/record-fixes.json`: who did what, where, when. (c) A name that a side gives to an event is no settled name: it stands inside that side's labelled account. (d) Such a word is not repeated in `left_to_others` of a page on which a settled name holds it.
 
 ### Records by hand
 
@@ -433,11 +466,11 @@ Every order A-20 to A-26 makes these, for one land, at `/region/<slug>/`. The pa
 The orders A-30a to A-30c and A-50a to A-55 make quiet pages (`docs/engineering/03-information-architecture.md`, section 2.25). The finished pattern is `content/en/state/rustamids.md`, its frame in `schema/perspectives.json`, its card
 `content/tensions/were-the-ibadis-kharijites.json` and its lines in `content/reviews/pages.json`.
 
-1. **Write the record and the frame** as the two tables of the order give them. A record by hand writes `x.frame` itself; a record of an importer gets it from `ingest/frames.json`, `{ "<id>": "<frame>" }`. While the page waits for its readers it has no page: the record has the flag `below-floor`. The flag `contested` is never removed, neither here nor in `schema/flags.lock.json`. `order` stands only for the kinds A and E. The check asks for each label of the frame on the page, in the order of the row, so `labels` holds only the accounts that the page has.
+1. **Look first, then write the record and the frame.** The first table of the order names the document of each account; the two next give the record and the frame. If the page has to wait after the search, “A page that waits” holds, and nothing else of this list. A record by hand writes `x.frame` itself; a record of an importer gets it from `ingest/frames.json`, `{ "<id>": "<frame>" }`. While the page waits for its readers it has no page: the record has the flag `below-floor`. The flag `contested` is never removed, neither here nor in `schema/flags.lock.json`. `order` stands only for the kinds A and E. The check asks for each label of the frame on the page, in the order of the row, so `labels` holds only the accounts that the page has.
 2. **The agreed core:** dated facts and counted figures, each figure with who counted it and when, and the range where counts differ. Laws, findings and statements of a holder stand here, attributed. Its last paragraph says how the subject is remembered.
 3. “The order of these accounts is fixed and says nothing about their weight.”
 4. **The accounts,** each under `:: view <label>`, 100 to 200 words each. That the longest is at most one and a half times the shortest is an aim: an account may be shorter when its sources say no more, and the page then says so. `proof.py` warns and does not fail. Each has its own `{cite:…}`, from a source **of its holder**: a published statement of that state with its date, or a publication of that community.
-5. **A missing account** follows “An account that has no source”, below. It is never filled from another's words. After `:: end` stand the findings of the United Nations whose papers nobody could read, each by its label, and what else is not known.
+5. **A missing account** follows “An account that has no source”, below. It is never filled from another's words. After `:: end` stands one sentence for each wished account that the page lacks, by its label, and what else is not known.
 6. **The words that people use:** each word that the row leaves to others, with who uses it and a source.
 7. **A source is read to its outcome.** A judgment is cited with its appeal, a claim with its answer, a count with its correction. The writer notes the last page that was read.
 8. “The museum has read”, never “the page has read”. Wikipedia is cited at its `/wiki/` address with the revision, and is a way to the studies more than a source of its own.
@@ -458,9 +491,16 @@ The orders A-30a to A-30c and A-50a to A-55 make quiet pages (`docs/engineering/
 **What counts as a community's own account:** a text whose author or publisher belongs to it, named and dated in the first sentence; also when a scholar prints it, with that scholar named. An officer, an official or a traveller of the colonial years, or a novelist from outside, is
 never its voice. Each order says yes or no for every source that it lists.
 
-- **One account of a page may say openly that nothing was found.** It stands under its label with one sentence: “The museum has found no published text of <the holder> on this; it looked in <where> {cite:…}”, with the citation of the list or page where the museum looked. Both readers answer `gap-stated`.
-- **Two such gaps, or the missing own account on the page of a community itself (kind D): the page waits.** Its record keeps `below-floor`; no row in `frames` and no text are committed; one row in `docs/work-orders/QUESTIONS.md` names the record and the source that is wanted. The other pages of the order are merged without it.
-- A finding of the United Nations is no such gap: when its paper could not be read, its label is left out of `labels` and named after `:: end`.
+- **Needed are three kinds of account:** the academic view; the official position of the state whose act or claim the page tells; the own account of each people that suffered it. A finding of a court, a commission or a body of the United Nations is needed when it is the only source of the core. **Every other label is wished.** The table of step 2 of an order says which is which, and names the document.
+- **Look for real, before anything is written:** in the community's own associations, churches, foundations, newspapers and archives; at the ministry's site and in the official journal of the state; in open books and theses; each host after its `robots.txt`. The pull request says where you looked. An official position is a dated paper of that state that was opened and read.
+- **One needed account of a page may say openly that nothing was found.** It stands under its label with one sentence and **without a source**: “The museum has found no published text of <the holder> on this; it looked in <where>.” Both readers answer `gap-stated`. The engine's check `frames` takes such a sentence from point AE of its next pull request on; until that is merged, a page with a gap has its text ready and is not merged.
+- **An academic account never rests on a book in copyright alone.** The first document is one that anyone can open; the book stands after it as “also, when it can be read”.
+- **Two needed accounts without a source, or fewer than two accounts with one, or the missing own account on the page of a community itself (kind D): the page waits.**
+- **A wished account without a source** is no gap and never makes a page wait: its label is left out of `labels`, and one sentence after `:: end` says whose account the museum has not read, with the label letter for letter.
+
+### A page that waits
+
+It leaves nothing half done. Its record stands, with the flags `below-floor` and `contested`. **Nothing else is committed:** no `x.frame`, no `x.tensions`, no entry in `frames`, no row in `ingest/frames.json`, no text, no card and no row in `CARDS`. So the check `frames` stays green, and the record has no page and no link. One row in `docs/work-orders/QUESTIONS.md` names the record with its class (`topic/…`), the account and the document that is wanted, and where you looked. The commands of `proof.py` then pass over it. The other pages of the order are merged without it, and whoever finds the document later takes the page up by the same order.
 
 ### The readings of a tension card
 
@@ -506,6 +546,7 @@ A finding about the engine or another museum goes into the pull request and into
 | `npm run check` | passes |
 | `npm run build`, then `npm run check:built` | both pass |
 | `npm run check:browser` | passes |
+| `python3 -I /private/tmp/claude-501/s/999995619400/scratchpad/strip-held.py --check <the files of docs/work-orders and docs/engineering that you changed>`, before every commit | 0 places. It prints counts only |
 | `node .engine/bin/museum.ts check:launch --list` | names no page, card or account of this order |
 | `node .engine/bin/museum.ts check safety` | no hit |
 | `uv run python .engine/tools/cite/verify.py --check` | exit code 0 |

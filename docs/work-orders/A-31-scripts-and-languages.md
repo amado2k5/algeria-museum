@@ -22,7 +22,7 @@ A visitor who speaks Kabyle, Chaoui, Mozabite or Tamahaq finds the page of their
 
 - Record class: `topic`, kinds `language` and `script`. The slice has none: see the engine's `docs/engineering/02-architecture.md`, section 5, and `fixture/data/topic/`.
 - `topic/arabic-script` is at home in islam.museum and made by A-04: only a link here.
-- **Files that this order writes:** `ingest/selected/languages.json` and its step (stage `library`); `content/en/topic/<slug>.md`; `scripts` of `museum.json`; `docs/work-orders/proof/A-31-strings.md`; `ingest/own-manifest.jsonl`.
+- **Files that this order writes:** `ingest/selected/languages.json` and its step (stage `library`); `content/en/topic/<slug>.md`; `scripts` of `museum.json`; `docs/work-orders/proof/A-31-strings.md`; `site/promises.json` and `site/check-pages.json` (the family `topic`); `ingest/own-manifest.jsonl`.
 
 ## Steps
 
@@ -54,7 +54,8 @@ A visitor who speaks Kabyle, Chaoui, Mozabite or Tamahaq finds the page of their
 5. “Numidian” Q35761, Judeo-Berber Q35854, Gurara Q27926110, Tugurt Q3507211, Ouargli Q56586, Shenwa Q33276 and Hassaniya Q56231 get a line on the page of their neighbour and no page of their own, unless the harvest holds a free word list.
 6. **Typefaces: only files that are there.** `site/fonts/src/` has `eb-garamond` (Latin; section 2.1 of the design system gives it Greek too: look whether the file has the letters), `inter` (Latin), `mada` (Arabic) and `scheherazade-new` (Arabic). There is no file for Tifinagh, Libyco-Berber, Punic or Hebrew. **If the harvest or the engine has brought `noto-sans-tifinagh`, `noto-sans-phoenician` or `noto-serif-hebrew` with its licence file, add it, run `node .engine/bin/museum.ts fonts:subset`, and look at the budget of `museum.json`. If not, the page gives the signs in words and in Latin letters, with a picture of the stone as evidence where one passed its look,** and the pull request names the face that is missing. Kabyle in Tifinagh letters then waits too.
 7. Compare every string in a script with its source, letter by letter, and a second time by another agent: `docs/work-orders/proof/A-31-strings.md`: page, string, reading, source with page, first comparison, second comparison.
-8. Build; look at every page at 390 and 1440 pixels: no letter is cut, no box stands for a letter.
+8. **The new family,** if no order before this one brought it: `families` of `site/promises.json` gets `"topic": "/topic/"`, and `families` of `site/check-pages.json` `"topic": "/topic/tifinagh/"`.
+9. Build; look at every page at 390 and 1440 pixels: no letter is cut, no box stands for a letter.
 
 ## Rules of this order
 
@@ -77,6 +78,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | `for s in arabic algerian-arabic kabyle chaoui mozabite tamahaq punic latin-in-north-africa greek-in-north-africa judeo-arabic-of-algeria ottoman-turkish french-in-algeria libyco-berber tifinagh punic-script latin-script; do if ! test -f dist/topic/$s/index.html; then echo $s; fi; done`, after the build | prints nothing, or only pages with a row in `docs/work-orders/QUESTIONS.md` |
 | `python3 -I docs/work-orders/proof.py words 200-500 content/en/topic/{arabic,algerian-arabic,kabyle,chaoui,mozabite,tamahaq,punic,latin-in-north-africa,greek-in-north-africa,judeo-arabic-of-algeria,ottoman-turkish,french-in-algeria,libyco-berber,tifinagh,punic-script,latin-script}.md` | each 200 to 500 words; a language 250 or more, a script 400 or less; or fewer texts with a row for each |
 | `python3 -I docs/work-orders/proof.py table docs/work-orders/proof/A-31-strings.md 80` | 80 rows or more, 0 open |
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | names no file that is missing |
 | `node .engine/bin/museum.ts check:built fonts`, after the build | passes |
 | “The proof of a content order” of this folder's README | all rows |
 

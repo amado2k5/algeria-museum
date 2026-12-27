@@ -22,7 +22,7 @@ A visitor can follow a road stop by stop: the well, the oasis, the port. Each st
 
 - Record class: `route`. The slice has no example: see the engine's `fixture/data/route/test-00.jsonl`: `"stops":[{"id":"place/test-town-alpha","s":0},{"t":"Test Milestone","geo":[5,5.2],"s":0}]`.
 - Harvest: `itiner-e` when it has a line (CC BY 4.0). **If it has, its main roads in the outline come by the importer; if not, the two Roman roads are written by hand from the books, and A-80 looks again.**
-- Files that this order writes: `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`; `site/addresses.lock`.
+- Files that this order writes: `ingest/routes.json`; `ingest/selected/routes.json`; two steps in `ingest/order.json`; `ingest/own-manifest.jsonl`; `site/promises.json` and `site/check-pages.json` (the family `route`); `site/addresses.lock`.
 
 ## Steps
 
@@ -46,6 +46,7 @@ A visitor can follow a road stop by stop: the well, the oasis, the port. Each st
 4. The pages of the books are read one by one, as “A book that is queued” says. A road with fewer than three stops that a source names waits: name it in the pull request. `route/central-sahara-roads` must stand: the registry asks for it.
 5. A line on the map is drawn only where a source has the line. Else the stops are points.
 6. Add the importer `routes` and the list `routes`, both of the stage `routes`, behind the last step of an earlier stage and before `library`. Import, check, build, `addresses:lock`.
+7. **The new family.** `families` of `site/promises.json` gets `"route": "/route/"` and, because the slice has such a page and does not name it, `"state": "/state/"`; `families` of `site/check-pages.json` gets one built page, `"route": "/route/central-sahara-roads/"`; its `about` no longer says that the family has no page.
 
 ## Rules of this order
 
@@ -63,6 +64,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
+| `node .engine/tools/deploy/smoke.mjs --files-only`, after the build | names no file that is missing |
 | `python3 -I docs/work-orders/proof.py road ingest/selected/routes.json` | each road has three stops or more, each stop its `s` |
 | `for r in central-sahara-roads touat-road tlemcen-to-the-touat tahert-to-ouargla roman-coast-road theveste-to-lambaesis abd-al-mumin-to-bejaia barth-in-the-central-sahara railway-algiers-to-oran trans-sahara-highway; do if ! test -f dist/route/$r/index.html; then echo $r; fi; done`, after the build | prints only roads that wait for a book, each named in the pull request, and never `central-sahara-roads` |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass |

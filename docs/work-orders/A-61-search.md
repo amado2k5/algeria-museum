@@ -22,7 +22,7 @@ Whoever types a name finds it: “Béjaïa”, “Bejaia”, “Bougie”, “Bg
 - `schema/search.json` and `schema/search-guides.json` of the slice (`guides` is empty, `first` has the slice's rows, `start.people` is empty); shape in the engine's `fixture/schema/search-guides.json`.
 - The records of A-02 to A-09 and their names.
 - **Example** of a row of the 200: `| بجاية | Arabic | a town | place/bejaia | place/bejaia | came-first |`.
-- Files that this order writes: the two schema files, `docs/work-orders/search-200.md`, `docs/work-orders/proof/A-61-search.mjs`. Not to be touched: the engine's search and `site/scripts/find.js`, except by a repair that a check asks for.
+- Files that this order writes: the two schema files, `docs/work-orders/search-200.md`, `docs/work-orders/proof/A-61-search.mjs`. Not to be touched: the engine's search and `site/scripts/find.js`, except by a repair that a check asks for. If a repair adds or takes away a file under `/search/`, `search` of `site/promises.json` changes with it.
 
 ## Steps
 

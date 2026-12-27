@@ -40,7 +40,7 @@ The page “Independent Algeria” at `/period/independent-algeria/` tells this 
 
 The rules of `docs/work-orders/README.md` of the engine apply. Only what is special stands here.
 
-- Section 3 and the seven sentences of section 4 of the frames bind every line on 1988 to today. No armed group is named: sentence 7 is the rule. No link to a site of a party. Living persons: public office and published work only.
+- Section 3 and the seven sentences of section 4 of the frames bind every line on 1988 to today. No armed group is named: sentence 7 is the rule. No link to a site of a party. Living persons: public office and published work only. The memorial above Algiers and the council of 1965 have settled names in `schema/own-voice.json`; the taking of power of 1965 is told in plain words, with who did it and the day.
 - The text never begins with “The era”: the line of the period stands behind a year. No year comes from the working spans of the concept.
 
 **Stop and ask**, with the cases of “Stop and ask, in every order” of this folder's README (a subject of the frames that fits no kind; a class of record that the schema lacks; a check that fails and seems wrong; a source with an unclear licence), when:
