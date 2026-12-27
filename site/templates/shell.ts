@@ -1,6 +1,6 @@
 // What every page of The Share has (docs/engineering/03-information-architecture.md, sections 2.0 and 3): the header with its
 // five words, the channel to this page, the comb, "Follow the channel", the sources, the footer.
-import { config, family } from '#engine/tools/lib/config.mjs';
+import { config, country, family } from '#engine/tools/lib/config.mjs';
 import { head, type HeadOpts } from '#engine/site/kit/head.ts';
 import type { Ctx, PageInfo } from '#engine/site/kit/museum.ts';
 import { cites, name, sourceLine } from '#engine/site/kit/parts.ts';
@@ -141,9 +141,19 @@ export function sources(list: readonly SourceRow[], citeName: string, url: strin
 /** The field. It has no `name`: without scripts it leads to the lists on the page of the answers, and no word is sent to the host. */
 export const field = (id: string): Raw => h`<form class="find" action="/search/" role="search" data-find><label for="${id}">${t('find.field')}</label><span class="ask"><input id="${id}" type="search" autocomplete="off" spellcheck="false"><button type="submit">${t('find.button')}</button></span></form>`;
 
+/** What a visitor can do for the museum. The shop is a site of the family. */
+const SHOP = 'https://shop.islam.museum/';
+const PART = [['/about/volunteer/', 'part.volunteer'], [SHOP, 'part.shop'], ['/about/donate/', 'part.donate']] as const;
+const partLinks = (url: string): Raw => h`<ul>${PART.map(([href, key]) => h`<li><a href="${href}"${href === SHOP ? raw(' rel="external"') : ''}${url === href ? raw(' aria-current="page"') : ''}>${t(key)}</a></li>`)}</ul>`;
+/** The one address of the museum for letters. */
+export const mail = (): string => `${country().slug}@islam.museum`;
+export const mailLink = (): Raw => h`<a class="mail" href="mailto:${mail()}">${mail()}</a>`;
+/** The emblem of the museum. Beside the name it is decoration; where it stands alone it has a description. */
+export const emblem = (size: number, alt = ''): Raw => h`<img class="emblem" src="/emblem.svg" width="${size}" height="${size}" alt="${alt}">`;
+
 const FOOT = [
   ['foot.counts', [['about.method.title', '/about/method/'], ['about.sources.title', '/about/sources/'], ['about.data.title', '/about/data/'], ['names.title', '/ledger/'], ['map.title', '/map/']]],
-  ['foot.use', [['about.cite.title', '/about/cite/'], ['about.accessibility.title', '/about/accessibility/'], ['about.privacy.title', '/about/privacy/'], ['about.colophon.title', '/about/colophon/']]],
+  ['foot.use', [['about.title', '/about/'], ['about.cite.title', '/about/cite/'], ['about.accessibility.title', '/about/accessibility/'], ['about.privacy.title', '/about/privacy/'], ['about.colophon.title', '/about/colophon/']]],
 ] as const;
 
 /**
@@ -179,14 +189,16 @@ ${head(LOOK, { early: ['/assets/theme.js'], ...o })}
 </head>
 <body${o.page ? raw(` data-page="${o.page}"`) : ''}>
 <a class="skip" href="#main">${t('site.skip')}</a>
-<header class="site-head"><a class="home" href="/">${title}</a>
+<header class="site-head"><a class="home" href="/">${emblem(36)}${title}</a>
 <nav class="words" aria-label="${t('nav.label')}"><ul>${SHARES.slice(0, 5).map((s) => h`<li><a href="${shareUrl(s)}"${o.share === s ? raw(' aria-current="page"') : ''}>${t(`share.${s}`)}</a></li>`)}</ul></nav>
+<nav class="part-ways" aria-label="${t('part.label')}">${partLinks(o.url)}</nav>
 <div class="ask-top">${field('find-top')}<a class="find-link" href="/search/">${t('find.button')}</a></div></header>
 <main id="main" tabindex="-1"${o.tone ? raw(` data-tone="${o.tone}"`) : ''}${o.look ? raw(` data-look="${o.look}"`) : ''}>
 <div class="lead">${trail(o.trail ?? [])}${o.top}</div>
 ${body}
 </main>
-<footer class="site-foot">${FOOT.map(([key, list]) => h`<nav aria-labelledby="${key.replace('.', '-')}"><h2 id="${key.replace('.', '-')}">${t(key)}</h2><ul>${list.map(([word, href]) => h`<li><a href="${href}">${t(word)}</a></li>`)}</ul></nav>`)}
+<footer class="site-foot"><nav class="foot-part" aria-labelledby="foot-part"><h2 id="foot-part">${emblem(40)}${t('part.label')}</h2>${partLinks('')}<p>${mailLink()}</p></nav>
+${FOOT.map(([key, list]) => h`<nav aria-labelledby="${key.replace('.', '-')}"><h2 id="${key.replace('.', '-')}">${t(key)}</h2><ul>${list.map(([word, href]) => h`<li><a href="${href}">${t(word)}</a></li>`)}</ul></nav>`)}
 <div><h2>${t('foot.device')}</h2><p><button type="button" data-switch="theme" data-dark="${t('switch.theme.dark')}" data-light="${t('switch.theme.light')}" hidden>${t('switch.theme.dark')}</button> <span class="small">${t('foot.device.note')}</span></p></div>
 <nav aria-labelledby="foot-sisters"><h2 id="foot-sisters">${t('foot.sisters')}</h2><ul><li><a href="${parent.url}" rel="external">${parent.name}</a></li>${sisters.map((s: { url: string; name: string }) => h`<li><a href="${s.url}" rel="external">${s.name}</a></li>`)}</ul></nav>
 <p class="terms">${t('foot.line', textLicence(), dataTermsLine(store))}</p></footer>

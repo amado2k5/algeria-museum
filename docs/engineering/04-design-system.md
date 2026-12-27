@@ -177,6 +177,12 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - Layout: comb. Text column 44 rem at most. Margin: none; the comb is a row of channels on wide screens and a pile
   of bars on phones.
 
+- The emblem is `site/static/emblem.svg`. It stands on its own tile, so one drawing serves both themes. It has 1.8 rem
+  before the name in the header, 2 rem in the footer, and on About, Volunteer and Donate 6 rem on a phone and 8 rem on a
+  wider screen. `tools/emblem.mjs` makes the icons and the preview card from it.
+- What visitors can choose freely stands in equal parts: Volunteer, Shop and Donate in the header of a phone, and the
+  ways to give.
+
 ### 3.1 Addresses and words that are this museum's own
 
 - The museum's own structures: `/share/<facet>/`, `/region/<slug>/`, `/region/<slug>/<period>/`.
@@ -254,8 +260,8 @@ A page about painful history carries `data-tone="quiet"`. On it:
 
 ## 9. The preview card
 
-`/share.jpg`, a JPEG of 1200 by 630 px: Plaster ground, the name in EB Garamond with an ochre band under it, and a
-comb of five bars. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
+`/share.jpg`, a JPEG of 1200 by 630 px: Plaster ground, the name in EB Garamond with an ochre band under it, the
+emblem, and a comb of five bars. A record with a picture that may be shown uses that picture, cut by the engine. A record under a
 frame, or with a caution flag, uses `/share.jpg`.
 
 ## 10. What this design does not use

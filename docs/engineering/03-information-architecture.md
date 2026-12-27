@@ -44,6 +44,8 @@ build reads. `<slug>` is the last part of an address.
 /map/                                the map
 /channel/                            how two records are joined
 /about/                              the pages about the museum
+/about/volunteer/                    Volunteer
+/about/donate/                       Donate
 /about/method/                       How the shares are counted
 /about/sources/                      Sources and licences
 /about/licences/                     The licences, one by one
@@ -967,7 +969,15 @@ button that stays hidden until its script runs.
   3. the text;
   4. "Follow the channel": the next page about the museum.
 - **The pages:**
-  - `/about/`: what the museum is, whose family it belongs to, and links to the others;
+  - `/about/`: what the museum is, whose family it belongs to, the emblem, the address for letters
+    (`algeria@islam.museum`: questions, comments, concerns, outreach and volunteering), the parts that a visitor can
+    take, and links to the others;
+  - `/about/volunteer/`: the comb of the lands and the comb of the languages of the sources show where the museum is
+    thin. Under them stands what a visitor could add: a place, a source in Arabic or in Tamazight, a people's name for
+    itself, the words of the foggara, a careful reading. Then the address for letters;
+  - `/about/donate/`: the money goes to the whole family of islam.museum; no access is sold, and a gift buys no say;
+    the seven ways to give of `https://islam.museum/en/support/`, as channels of one width, because the museum prefers
+    none. `tests/take-a-part.test.ts` holds each address;
   - `/about/method/`, "How the shares are counted": what a comb counts; the least width; what "not stated" means;
     how a record gets its land and its period; how a page under a frame is made and read; the sentence on the names of
     armed groups, word for word as in 2.25; that private living people are not named; how many records the graph
@@ -982,7 +992,7 @@ button that stays hidden until its script runs.
   - `/about/privacy/`, "What we do not collect": no cookies, no accounts, no tracking; that a word typed in a field
     stands in the address of the answers; the sentences "This museum sets no cookie and keeps no record of its
     visitors. Its host, Cloudflare, handles each request as its own policy says."; the script that the host adds to
-    each page, by name;
+    each page, by name; what happens with a letter, and with a gift;
   - `/about/colophon/`: the source of the idea (the stone comb of the oases), the typefaces, and how to
     report a mistake. This is the page on how the museum was made. It says: "AI agents built this museum under the
     direction of the founder of islam.museum." It also says that the second reader of a page is an AI model.
@@ -1017,10 +1027,17 @@ button that stays hidden until its script runs.
 | 4 | Peoples | `/share/people/` | second line |
 | 5 | Things | `/share/kind/` | second line |
 | 6 | Holders | `/share/holder/` | second line |
-| 7 | the field "Find in the museum" | `/search/` | the link "Find", first line, right |
+| 7 | Volunteer | `/about/volunteer/` | third line |
+| 8 | Shop | `https://shop.islam.museum/` | third line |
+| 9 | Donate | `/about/donate/` | third line |
+| 10 | the field "Find in the museum" | `/search/` | the link "Find", first line, right |
 
 - The five words stand in one line at every size. There is no menu button. If a large text size makes them wider
   than the screen, they go on in a new line.
+- Volunteer, Shop and Donate are a second list, "Take a part". On a phone they have three equal parts of the third line,
+  with a hairline between them. From 640 px they stand at the end of the line of the five words, and from 1440 px the
+  whole header is one line.
+- The emblem stands before the name. It is decoration there: the name is the text of the link.
 - The word of the page, or of the share that holds it, has `aria-current`, and the 3 px band under it.
 - The header scrolls away with the page.
 - **The skip link** is the first thing in the page: "Go to the page". It leads to `main`.
@@ -1033,12 +1050,17 @@ button that stays hidden until its script runs.
 
 | Group | Words | Address |
 |---|---|---|
+| Take a part | the emblem, Volunteer | `/about/volunteer/` |
+| | Shop | `https://shop.islam.museum/` |
+| | Donate | `/about/donate/` |
+| | `algeria@islam.museum` | the address for letters |
 | The counts | How the shares are counted | `/about/method/` |
 | | Sources and licences | `/about/sources/` |
 | | Open data | `/about/data/` |
 | | Every list from A to Z | `/ledger/` |
 | | The map | `/map/` |
-| Use it | Cite a page | `/about/cite/` |
+| Use it | About this museum | `/about/` |
+| | Cite a page | `/about/cite/` |
 | | Ways to read this museum | `/about/accessibility/` |
 | | What we do not collect | `/about/privacy/` |
 | | Who made this museum | `/about/colophon/` |
