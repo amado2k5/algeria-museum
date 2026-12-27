@@ -5,6 +5,6 @@
  "search": ["/search/index.json", "/search/guides.json", "/search/map.json"],
  "atlas": false,
  "media": false,
- "texts": { "index": "/search/text/index.json", "word": "manuscript" },
+ "texts": { "index": "/search/text/index.json", "word": "imam" },
  "graph": { "record": "place/tahert" }
 }
