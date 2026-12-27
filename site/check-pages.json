@@ -7,7 +7,7 @@
   "story": "/story/from-tahert-to-sedrata/", "quiet": "/state/rustamids/", "names": "/ledger/", "names-class": "/ledger/place/", "letter": "/ledger/place/t/", "kind": "/ledger/place/kind/city/",
   "search": "/search/", "map": "/map/", "between": "/channel/", "about": "/about/", "method": "/about/colophon/"
  },
- "also": ["/region/kabylia/", "/ledger/group/", "/about/method/", "/about/privacy/", "/about/volunteer/", "/about/donate/"],
+ "also": ["/region/kabylia/", "/ledger/group/", "/about/method/", "/about/api/", "/about/privacy/", "/about/volunteer/", "/about/donate/"],
  "scripted": [
   { "fills": "names-found", "page": "/search/#q=Tahert", "service": "search", "ready": "[data-answered]", "region": "#names-found", "empty": "/search/#q=zzzz+qqqq" },
   { "fills": "texts-found", "page": "/search/#q=winter", "service": "texts", "ready": "[data-answered]", "region": "#texts-found", "empty": "/search/#q=zzzz+qqqq" },

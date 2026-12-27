@@ -3,6 +3,7 @@ import { config, family } from '#engine/tools/lib/config.mjs';
 import { existsSync, readFileSync } from 'node:fs';
 import { join as path } from 'node:path';
 import { ROOT } from '#engine/tools/lib/paths.ts';
+import { apiPage } from '#engine/site/kit/api-page.ts';
 import type { Ctx } from '#engine/site/kit/museum.ts';
 import { repositoryUrl } from '#engine/site/kit/views.ts';
 import { editionDay } from '#engine/site/lib/edition.ts';
@@ -13,7 +14,7 @@ import { t } from '#engine/site/lib/strings.ts';
 import { byLanguage } from './shares.ts';
 import { areaUrl, block, byLand, comb, counted, emblem, everything, follow, lede, linked, mailLink, shareUrl, write } from './shell.ts';
 
-const PAGES = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'data', 'cite', 'accessibility', 'privacy', 'colophon'] as const;
+const PAGES = ['', 'volunteer', 'donate', 'method', 'sources', 'licences', 'data', 'api', 'cite', 'accessibility', 'privacy', 'colophon'] as const;
 type Key = (typeof PAGES)[number];
 const url = (key: Key): string => (key ? `/about/${key}/` : '/about/');
 /** The ways to give of islam.museum, as its own page names them (https://islam.museum/en/support/, read on 27 December 2026). They belong to the whole family. */
@@ -102,6 +103,10 @@ ${block('languages', 'Which language do you read?', comb(byLanguage(store), { la
 <p>Each class of records is one file. A line of the file is one record, as JSON, and the file is packed with gzip. The list of all files is <a href="/data/index.json">/data/index.json</a>; it gives the size of each.</p>
 <ul class="rows">${files.map((f) => h`<li><a href="/data/${f.name}">${f.name}</a> <span class="small">${f.licence}</span></li>`)}</ul>
 <p>${dataTermsLine(store)}</p>`);
+
+  // The engine writes the words of this page, and its headings keep their ids: the footer leads to #mcp.
+  const api = apiPage(store);
+  page('api', api.line, api.body);
 
   page('cite', 'Every page of this museum has an address that stays.', h`
 <p>To cite a page, give its title, the name of the museum, the address and the day on which you read it. Each page of a record has this line ready under “${t('rec.cite')}”:</p>
