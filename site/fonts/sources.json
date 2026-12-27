@@ -1,5 +1,5 @@
 {
- "about": "The typefaces of The Share: EB Garamond, Inter and Mada, from the packages @fontsource/eb-garamond, @fontsource/inter and @fontsource/mada, each version 6.0.0, and Share Sign, which is the sign U+FDFA alone, cut from Scheherazade New 400 of the package @fontsource/scheherazade-new; all of them under the SIL Open Font License 1.1. The licence stands beside the files in site/fonts/src/.",
+ "about": "The typefaces of The Share: EB Garamond, Inter and Mada, from the packages @fontsource/eb-garamond, @fontsource/inter and @fontsource/mada, each version 6.0.0, and Share Sign, which is the sign U+FDFA alone, cut from Scheherazade New 400 of the package @fontsource/scheherazade-new; all of them under the SIL Open Font License 1.1. The licence stands beside the files in site/fonts/src/. The files are not served as they stand: `museum fonts:subset` cuts them to the characters of the pages.",
  "faces": [
   {
    "family": "EB Garamond",
@@ -19,7 +19,11 @@
    "subsets": [
     "latin"
    ],
-   "licence": "eb-garamond/LICENSE"
+   "licence": "eb-garamond/LICENSE",
+   "fallback": [
+    "Georgia",
+    "/System/Library/Fonts/Supplemental/Georgia.ttf"
+   ]
   },
   {
    "family": "EB Garamond",
@@ -69,7 +73,11 @@
    "subsets": [
     "latin"
    ],
-   "licence": "inter/LICENSE"
+   "licence": "inter/LICENSE",
+   "fallback": [
+    "Arial",
+    "/System/Library/Fonts/Supplemental/Arial.ttf"
+   ]
   },
   {
    "family": "Inter",

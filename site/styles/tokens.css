@@ -13,8 +13,8 @@
   --focus: #1f4e8c;
   --focus-on-accent: #fefefe;
   color-scheme: light;
-  --face: "EB Garamond", "EB Garamond fallback", Georgia, serif;
-  --face-ui: "Inter", "Inter fallback", Arial, sans-serif;
+  --face: "EB Garamond", "EB Garamond Fallback", Georgia, serif;
+  --face-ui: "Inter", "Inter Fallback", Arial, sans-serif;
   --ui: .7rem;
   --size-1: .8rem; --size-2: 1rem; --size-3: 1.25rem; --size-4: 1.575rem; --size-5: 1.95rem; --size-6: 2.45rem; --size-7: 3.05rem;
   --edge: clamp(.8rem, 4vw, 4.8rem);

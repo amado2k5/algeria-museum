@@ -4,28 +4,13 @@
  "steps": [
   {
    "name": "base",
-   "inputs": "7595217285d759ef1641f36466e3ce1f618a9e4b3a3a58facd640dadb5a984b5",
+   "inputs": "f86fe0ddeb9cb8e114b2c440a42d1496a5ab00ac89a9bc6a5c16f0cffc92f22b",
    "after": ""
   },
   {
    "name": "first-records",
-   "inputs": "5d49100a25f51e1341cd440146041fa1a8fa85d281da77cee0cee1ca493873c4",
-   "after": "0062770f9f32907adce021c18e1e354f0dd6af7b9fd9d2d98a729c449fd956b8"
-  },
-  {
-   "name": "violence",
-   "inputs": "750f190f05ebb7b43e8be3e117aaea068d38036e97db5c6cdd73a191780e170a",
-   "after": "8c738f8dedb37c7255622ca95ec5eca328e141389ecec55a3c0080711cb5050f"
-  },
-  {
-   "name": "taken",
-   "inputs": "bcad7d0427f3273decc26cf6eeb61f1e11b8dbcaaacbc0f4c54343957fa5358a",
-   "after": "f1c8223a9af7fc7ac55cc49708232e7629bf0d0afd9e03f6c9988b95699ec67a"
-  },
-  {
-   "name": "border",
-   "inputs": "f969503100bacf0456a2e8ff267ed5544259bf6ad05020a9113aacc7e1ef05a1",
-   "after": "4eef38120957bf11926f92ccb32597ab38bdc4b2e24920bee35688796b45189c"
+   "inputs": "6a71188d7d41a3a5a930a645421752f7fa0eb6a82763a30f1023080a57e891a7",
+   "after": "0e81d3823fcef6538d42b57aa6355ce49221879f54b2e75310b5fa0e0dbc6773"
   }
  ]
 }

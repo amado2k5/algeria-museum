@@ -4,17 +4,20 @@
   [
    "persee.fr",
    "The robots.txt disallows every agent but named search engines",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ],
   [
    "hal.science",
    "The robots.txt names ClaudeBot and disallows it",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ],
   [
    "shs.hal.science",
    "The robots.txt names ClaudeBot and disallows it",
-   "2026-12-26"
+   "2026-12-26",
+   "programs"
   ]
  ]
 }
