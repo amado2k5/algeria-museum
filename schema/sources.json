@@ -653,6 +653,36 @@
      "English"
     ]
    ]
+  },
+  {
+   "id": "source/peyroulou-martyrologe",
+   "kind": "article",
+   "label": "Jean-Pierre Peyroulou, “Les métamorphoses du martyrologe algérien du 8 mai 1945”",
+   "desc": "A chapter on what became of the names of the dead of Guelma and of the claims of their families, in the volume Autour des morts de guerre",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/psorbonne/850",
+   "publisher": "Éditions de la Sorbonne",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/lamrani-sand-war-2026",
+   "kind": "article",
+   "label": "Salim Lamrani, “La Guerre des sables de 1963” (2026)",
+   "desc": "A study of the war of 1963 between Morocco and Algeria and of the help of Cuba, in the journal Études caribéennes",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/etudescaribeennes/38115",
+   "publisher": "Études caribéennes",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/africa-eye-expelled-2025",
+   "kind": "web-page",
+   "label": "Africa Eye, report on the families expelled from Algeria in 1975 (2025)",
+   "desc": "A report of 8 December 2025 on the statement of an association of families of Moroccan origin who were expelled from Algeria",
+   "lic": "read-only",
+   "url": "https://africa-eye.com/fr/2025/12/08/50-ans-apres-lexpulsion-de-1975-des-familles-marocaines-reclament-justice-et-restitution-des-biens/",
+   "publisher": "Africa Eye",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }
