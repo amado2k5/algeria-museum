@@ -158,6 +158,11 @@ Running text (step 0) grows with the width of the screen, and every other size g
 
 - A comb is a row of bars whose widths are shares. Each bar is a link with its name and its count. A share below 6
   % is drawn at 6 % and says its true figure, so that its name can be read.
+- In a pile, a bar of half the width or more bears its name and count, and they keep inside it. A shorter bar has them
+  beside it. No name stands half on a bar and half beside it.
+- A row becomes a pile when it has less than 29 rem of room, and one of five channels or more when it has less than
+  44 rem, so that no word breaks. So enlarged text makes a pile again. Below 14 rem (a phone with text at 200 %)
+  each bar is a strip 0.6 rem high, and its name and count stand under it with the whole line.
 - A people is not measured. In the comb of the peoples every channel has the same width, the order is that of the
   alphabet, and no count stands on the comb. The count of records is on each people's own page.
 - There are two rules: the band of 3 px that lies under a link stands at the head of a part, and a hairline of 1
@@ -202,7 +207,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 |---|---|
 | Phone, upright (320 to 430 wide) | The comb is a pile of bars, each as wide as its share of the screen, with its name and count on the bar or beside it where the bar is short. In the comb of the peoples all bars are equal and have no count. |
 | Phone, on its side (740 × 360, 844 × 390) | The comb is a row again; names stand under the bars. |
-| Tablet (768 to 1024) | The comb is a row. Text column 44 rem at most. |
+| Tablet (768 to 1024) | The comb is a row; one of five channels or more only where it has 44 rem of room. Text column 44 rem at most. |
 | Laptop (1280 to 1440) | The comb spans the page; the text column stands under the chosen channel where its width allows, otherwise centred. |
 | Projector (1280 × 720) | The same layout as the laptop, with the body size one step up: 21 px. |
 | Wide screen (1600) | As the laptop, base size 21 px. |

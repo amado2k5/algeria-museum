@@ -100,6 +100,7 @@ main { padding: 1.2rem var(--edge) 3.2rem; }
 
 /* The comb. The channel with the focus lies above its neighbours, so that its ring is whole. */
 .comb li:focus-within { position: relative; z-index: 1; }
+.comb-box { container-type: inline-size; }
 .comb-line { margin-block-end: .6rem; }
 .comb { list-style: none; margin: 0; padding: 0; max-width: none; }
 .comb li { margin: 0 0 4px; min-width: 0; }
@@ -111,12 +112,18 @@ a.channel::before { border-block-end: 3px solid var(--band); }
 .channel .note { flex-basis: 100%; }
 a.channel:hover, a.channel:active { background: none; color: var(--ink); }
 a.channel:hover::before, a.channel:active::before { border-block-end-width: 8px; }
+/* A pile: a channel of half the width or more bears its words, and they keep inside it. A shorter one has them beside it, never half on each:
+   --short is 1 for a share below 50 and else 0. So the words have at least half the line, however long the name and short the channel. */
+.channel { --short: clamp(0, 50 - var(--w, 100), 1); padding-inline: calc(.6rem + var(--short) * var(--w, 100) * 1%) calc(.6rem + (1 - var(--short)) * (100 - var(--w, 100)) * 1%); transition: color var(--follow); }
+.channel .name { min-width: 0; max-width: 100%; }
 .none { margin-block: .6rem 0; }
 .none a { text-decoration-thickness: 1px; }
-@media (min-width: 640px) {
+/* A row from 640 px on. The room is counted in the size of the text, so that enlarged text makes a pile again and no channel leaves the page. */
+@container (min-width: 29rem) {
   .comb.row, .comb.equal { display: flex; gap: 4px; }
-  .comb.row li, .comb.equal li { flex: var(--w, 1) 1 0; min-width: 4rem; margin: 0; }
-  .comb.row .channel, .comb.equal .channel { flex-direction: column; flex-wrap: nowrap; align-items: start; align-content: start; gap: .2rem; height: 100%; min-height: 6rem; padding: .6rem .5rem 1rem; }
+  .comb.equal { flex-wrap: wrap; }
+  .comb.row li, .comb.equal li { flex: var(--w, 1) 1 0; min-width: 6rem; margin: 0; }
+  .comb.row .channel, .comb.equal .channel { flex-direction: column; flex-wrap: nowrap; align-items: start; align-content: start; gap: .2rem; height: 100%; min-height: 6rem; padding: .6rem .4rem 1rem; }
   .comb.row .channel::before, .comb.equal .channel::before { width: 100%; }
   .comb.row .name { max-width: 100%; line-height: 1.2; }
   .comb .channel .note { flex-basis: auto; }
@@ -130,7 +137,20 @@ a.channel:hover::before, a.channel:active::before { border-block-end-width: 8px;
 [data-chosen] .channel .note { color: var(--on-accent); }
 .pile .channel::before, .row .channel::before { transition: width var(--follow); }
 [data-following] [data-chosen] .channel::before { width: 100%; }
-@media (max-height: 500px) and (min-width: 640px) { .comb.row .channel, .comb.equal .channel { min-height: 4.4rem; } }
+/* Five channels or more need 44rem, or a word such as "Monuments" breaks. With less they are a pile. */
+@container (min-width: 29rem) and (max-width: 43.9rem) {
+  .comb.row:has(> li:nth-child(5)) { display: block; }
+  .comb.row:has(> li:nth-child(5)) li { margin: 0 0 4px; }
+  .comb.row:has(> li:nth-child(5)) .channel { flex-flow: wrap; align-items: baseline; align-content: center; gap: 0 .5rem; height: auto; min-height: 2.6rem; padding: .4rem calc(.6rem + (1 - var(--short)) * (100 - var(--w, 100)) * 1%) .4rem calc(.6rem + var(--short) * var(--w, 100) * 1%); }
+  .comb.row:has(> li:nth-child(5)) li:not([data-chosen]) .channel::before { width: calc(var(--w, 100) * 1%); }
+}
+/* Enlarged text on a phone: half a line is too little for a word. The channel is then a strip, and the words stand under it with the whole line. */
+@container (max-width: 13.9rem) {
+  .channel { padding: 1rem 0 .4rem; }
+  .channel::before { inset-block: 0 auto; height: .6rem; }
+  [data-chosen] .channel, [data-chosen] .channel:hover, [data-chosen] .channel .note { color: var(--ink); }
+}
+@media (max-height: 500px) { @container (min-width: 29rem) { .comb.row .channel, .comb.equal .channel { min-height: 4.4rem; } } }
 
 /* Lists. */
 .rows { list-style: none; padding: 0; }

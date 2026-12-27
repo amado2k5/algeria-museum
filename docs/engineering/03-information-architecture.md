@@ -141,7 +141,7 @@ the build writes its share into the link as a number that CSS turns into a width
 - A comb of lands and a comb of periods always have all their channels. Any other comb has twelve at most, and then
   "All others", which leads to the full list.
 - On a phone held upright, every comb is a pile of bars. On every other screen, a comb of eight channels or fewer is
-  a row, and a longer one is a pile.
+  a row, and a longer one is a pile. With enlarged text a row becomes a pile when it no longer has room.
 - Without CSS and for a screen reader it is a list: "<name>, <n> records, <n> in every hundred".
 - A record is counted once in a comb. Two combs differ, and each says so in one line: holders, and what a record is
   joined to.
