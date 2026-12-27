@@ -1,0 +1,605 @@
+{
+"note": "Internet Archive items for Algeria: the 48 old books of work order A-08 and their missing volumes, with books that other orders ask for; every record checked on 27 December 2026 (sources-raw/ia-candidates-checked.jsonl). pd = published before 1931 (US public domain); the museum's own rule also asks that author and translator died in 1955 or earlier. read-only = edition or rights not established (W. Marçais died in 1956 and G. Marçais in 1962): read and cite, never republished. The Dewing Procopius stands for the Project Gutenberg text that A-08 names, which has no scan; the Butler Apuleius has no open scan (Project Gutenberg text only). The title page wins over the words here: volume numbers of the Ibn Khaldun and Hanoteau volumes are to be read there.",
+"items": [
+[
+"cu31924026546790",
+"Sallust, The War with Jugurtha, in Latin and English",
+"pd",
+"0-work-orders"
+],
+[
+"Tunisie-HistoireAncienneDeLAfriqueDuNord",
+"Gsell, Histoire ancienne de l'Afrique du Nord",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_e2pgRI0fGVoC",
+"Faidherbe, Collection complète des inscriptions numidiques, 1870",
+"pd",
+"0-work-orders"
+],
+[
+"annalsoftacitusb00tacirich",
+"Tacitus, Annals, books I to VI, 1906",
+"pd",
+"0-work-orders"
+],
+[
+"confessionsofsta00augu",
+"Augustine, Confessions, translated by Pilkington, 1900",
+"pd",
+"0-work-orders"
+],
+[
+"ruinesdetimgad00balliala",
+"Ballu, Les ruines de Timgad, 1897",
+"pd",
+"0-work-orders"
+],
+[
+"tebessalambeseti00balliala",
+"Ballu, Tébessa, Lambèse, Timgad, 1894",
+"pd",
+"0-work-orders"
+],
+[
+"carthagetimgadt00cagnuoft",
+"Cagnat, Carthage, Timgad, Tébessa, 1909",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_3dYOAAAAQAAJ",
+"Ibn Khaldun, Histoire des Berbères, volume 2, 1854",
+"pd",
+"0-work-orders"
+],
+[
+"procopiuswitheng02procuoft",
+"Procopius, History of the Wars, books III and IV, Dewing, volume 2, 1916",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_ANcOAAAAQAAJ",
+"Ibn Khaldun, Histoire des Berbères, a later volume, 1856",
+"pd",
+"0-work-orders"
+],
+[
+"lakalaadesbeniha00beyl",
+"Beylié, La Kalaa des Beni-Hammad, 1909",
+"pd",
+"0-work-orders"
+],
+[
+"histoiredesbeni00goog",
+"Yahya Ibn Khaldun, Histoire des Beni Abd el-Wad, 1904",
+"pd",
+"0-work-orders"
+],
+[
+"lesmonumentsarab00maruoft",
+"W. and G. Marçais, Les monuments arabes de Tlemcen, 1903",
+"read-only",
+"0-work-orders"
+],
+[
+"historyanddescr03porygoog",
+"Leo Africanus, The History and Description of Africa, volume 1",
+"pd",
+"0-work-orders"
+],
+[
+"historydescripti93leoa",
+"Leo Africanus, The History and Description of Africa, volume 2",
+"pd",
+"0-work-orders"
+],
+[
+"corpusdesinscrip01coliuoft",
+"Colin, Corpus des inscriptions arabes et turques de l'Algérie, Alger, 1901",
+"pd",
+"0-work-orders"
+],
+[
+"corpusdesinscrip02coliuoft",
+"Mercier, Corpus des inscriptions arabes et turques de l'Algérie, Constantine, 1901",
+"pd",
+"0-work-orders"
+],
+[
+"histoiredebarbar00danp",
+"Dan, Histoire de Barbarie et de ses corsaires, 1649",
+"pd",
+"0-work-orders"
+],
+[
+"travelsorobserva00shaw",
+"Shaw, Travels, 1738",
+"pd",
+"0-work-orders"
+],
+[
+"sketchesofalgier00shalrich",
+"Shaler, Sketches of Algiers, 1826",
+"pd",
+"0-work-orders"
+],
+[
+"histoiredalgerso00gramuoft",
+"Grammont, Histoire d'Alger sous la domination turque, 1887",
+"pd",
+"0-work-orders"
+],
+[
+"MemoireRemisParSidiHamdanBenOthmanKhodjaALaCommissionDafriqueEn1833",
+"Hamdan Khodja, Mémoire to the Commission of Africa, 1833",
+"pd",
+"0-work-orders"
+],
+[
+"annalesalgrienn00unkngoog",
+"Pellissier de Reynaud, Annales algériennes, 1836, volume 1",
+"pd",
+"0-work-orders"
+],
+[
+"annalesalgrienn01unkngoog",
+"Pellissier de Reynaud, Annales algériennes, 1836, volume 2",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_PwQOAQAAMAAJ",
+"Pellissier de Reynaud, Annales algériennes, 1854",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_7eBBAAAAcAAJ",
+"Tableau de la situation des établissements français, 1845",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_RfCdHYSAP-kC",
+"Tableau de la situation des établissements français, 1855",
+"pd",
+"0-work-orders"
+],
+[
+"lafriquefranaise00chri",
+"Christian, L'Afrique française, 1846",
+"pd",
+"0-work-orders"
+],
+[
+"lifeofabdelkader00churuoft",
+"Churchill, The Life of Abdel Kader, 1867",
+"pd",
+"0-work-orders"
+],
+[
+"bub_gb_8jgbAAAAYAAJ",
+"Hanoteau and Letourneux, La Kabylie et les coutumes kabyles, volume 1",
+"pd",
+"0-work-orders"
+],
+[
+"posiespopulaire00hanogoog",
+"Hanoteau, Poésies populaires de la Kabylie du Jurjura, 1867",
+"pd",
+"0-work-orders"
+],
+[
+"formationdescit00masquoft",
+"Masqueray, Formation des cités, 1886",
+"pd",
+"0-work-orders"
+],
+[
+"lestouaregdunor00duvegoog",
+"Duveyrier, Les Touareg du Nord, 1864",
+"pd",
+"0-work-orders"
+],
+[
+"Travelsdiscoverv118Bart",
+"Barth, Travels and Discoveries, volume 1, 1857",
+"pd",
+"0-work-orders"
+],
+[
+"lesaharaalgrie00daumuoft",
+"Daumas, Le Sahara algérien, 1845",
+"pd",
+"0-work-orders"
+],
+[
+"lesaharapremierv00larg",
+"Largeau, Le Sahara: premier voyage d'exploration, 1877",
+"pd",
+"0-work-orders"
+],
+[
+"lesoasissaharien00mart",
+"Martin, Les oasis sahariennes, 1908",
+"pd",
+"0-work-orders"
+],
+[
+"laconqutedesoa00till",
+"Tillion, La conquête des oasis sahariennes, 1903",
+"pd",
+"0-work-orders"
+],
+[
+"maraboutsetkhoua00rinn",
+"Rinn, Marabouts et khouan, 1884",
+"pd",
+"0-work-orders"
+],
+[
+"manueldelanguek00bassgoog",
+"Basset, Manuel de langue kabyle, 1887",
+"pd",
+"0-work-orders"
+],
+[
+"dictionnairefran00oliv",
+"Olivier, Dictionnaire français-kabyle, 1878",
+"pd",
+"0-work-orders"
+],
+[
+"essaidegrammaire00hanouoft",
+"Hanoteau, Essai de grammaire kabyle, second edition, 1906",
+"pd",
+"0-work-orders"
+],
+[
+"essaidegrammair00unkngoog",
+"Hanoteau, Essai de grammaire de la langue tamachek', 1860",
+"pd",
+"0-work-orders"
+],
+[
+"tudesurlazen00bassuoft",
+"Basset, Étude sur la Zenatia du Mzab, de Ouargla et de l'Oued-Rir', 1892",
+"pd",
+"0-work-orders"
+],
+[
+"GustaveMercierLeChaouiaDeLAuresEtudeGrammaticale1896",
+"G. Mercier, Le Chaouia de l'Aurès, 1896",
+"pd",
+"0-work-orders"
+],
+[
+"hbrophnicienset00slougoog",
+"Slouschz, Hébraeo-Phéniciens et Judéo-Berbères, 1908",
+"pd",
+"0-work-orders"
+],
+[
+"histoiredesberb00khalgoog",
+"Ibn Khaldun, Histoire des Berberes, de Slane",
+"pd",
+"2-islamic"
+],
+[
+"bub_gb_TXVBAAAAIAAJ",
+"Ibn Khaldun, Histoire des Berberes, de Slane",
+"pd",
+"2-islamic"
+],
+[
+"bub_gb_LwEoAAAAYAAJ",
+"Ibn Khaldun, Histoire des Berberes, de Slane",
+"pd",
+"2-islamic"
+],
+[
+"bub_gb_T9IOAAAAQAAJ",
+"Ibn Khaldun, Histoire des Berberes, de Slane",
+"pd",
+"2-islamic"
+],
+[
+"ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-3",
+"Ibn Khaldun, Histoire des Berberes, volume 3",
+"pd",
+"2-islamic"
+],
+[
+"ibn-khaldun-histoire-des-berberes-et-des-dynasties-musulmanes-de-l-afrique-septentrionale-v-4",
+"Ibn Khaldun, Histoire des Berberes, volume 4",
+"pd",
+"2-islamic"
+],
+[
+"histoiredesberb01abda",
+"Ibn Khaldun, Arabic text, volume 1, 1847",
+"pd",
+"2-islamic"
+],
+[
+"histoiredesberb00abda",
+"Ibn Khaldun, Arabic text, volume 2, 1851",
+"pd",
+"2-islamic"
+],
+[
+"lakabylieetlesc02letogoog",
+"Hanoteau and Letourneux, La Kabylie",
+"pd",
+"5-peoples"
+],
+[
+"lakabylieetlesc01letogoog",
+"Hanoteau and Letourneux, La Kabylie, 2nd edition",
+"pd",
+"5-peoples"
+],
+[
+"lakabylieetlesc00letogoog",
+"Hanoteau and Letourneux, La Kabylie, 2nd edition",
+"pd",
+"5-peoples"
+],
+[
+"lakabylieetlesc00unkngoog",
+"Hanoteau and Letourneux, La Kabylie, 2nd edition",
+"pd",
+"5-peoples"
+],
+[
+"histoireancienn01gsel",
+"Gsell, Histoire ancienne, volume 1",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienne02gsel",
+"Gsell, Histoire ancienne, volume 2",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienne03gsel",
+"Gsell, Histoire ancienne, volume 3",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienne04gsel",
+"Gsell, Histoire ancienne, volume 4",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienn05gsel",
+"Gsell, Histoire ancienne, volume 5",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienn06gsel",
+"Gsell, Histoire ancienne, volume 6",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienn07gsel",
+"Gsell, Histoire ancienne, volume 7",
+"pd",
+"1-ancient"
+],
+[
+"histoireancienn08gsel",
+"Gsell, Histoire ancienne, volume 8",
+"pd",
+"1-ancient"
+],
+[
+"lesmonumentsanti01gsel",
+"Gsell, Les monuments antiques de l'Algerie, volume 1, 1901",
+"pd",
+"1-ancient"
+],
+[
+"lesmonumentsanti02gsel",
+"Gsell, Les monuments antiques de l'Algerie, volume 2, 1901",
+"pd",
+"1-ancient"
+],
+[
+"atlas-archeologique-de-l-algerie",
+"Gsell, Atlas archeologique de l'Algerie, 1911",
+"pd",
+"1-ancient"
+],
+[
+"topographiaehist00ha",
+"Haedo, Topographia e historia general de Argel, 1612",
+"pd",
+"3-ottoman"
+],
+[
+"unepremirean00bouluoft",
+"Boulifa, Une premiere annee de langue kabyle, 1897",
+"pd",
+"5-peoples"
+],
+[
+"bub_gb_n4UT9q7qdCoC",
+"Tableau de la situation des etablissements francais, 1857",
+"pd",
+"4-french"
+],
+[
+"bub_gb_BjL_mjHIMagC",
+"Tableau de la situation des etablissements francais, 1855",
+"pd",
+"4-french"
+],
+[
+"annalesalgrienn00reyngoog",
+"Pellissier de Reynaud, Annales algeriennes, 1854",
+"pd",
+"4-french"
+],
+[
+"lesruinesdetimga00balliala",
+"Ballu, Les ruines de Timgad, nouvelles decouvertes, 1903",
+"pd",
+"1-ancient"
+],
+[
+"timgadunecitaf01bswi",
+"Boeswillwald, Cagnat and Ballu, Timgad, part 1",
+"pd",
+"1-ancient"
+],
+[
+"timgadunecitaf08bswi",
+"Boeswillwald, Cagnat and Ballu, Timgad, part 8",
+"pd",
+"1-ancient"
+],
+[
+"revueafricaine1862soci",
+"Revue africaine, volumes 6 and 7, 1862",
+"pd",
+"4-french"
+],
+[
+"340unkngoog",
+"Revue africaine",
+"pd",
+"4-french"
+],
+[
+"revueafricainei00alggoog",
+"Revue africaine, issues 109 to 120",
+"pd",
+"4-french"
+],
+[
+"bub_gb_GdEOAAAAQAAJ",
+"Revue africaine",
+"pd",
+"4-french"
+],
+[
+"lesbeniisguenmza00mouluoft",
+"Moulieras, Les Beni-Isguen (Mzab), 1895",
+"pd",
+"5-peoples"
+],
+[
+"leskanounsdumza00moragoog",
+"Morand, Les kanouns du Mzab, 1903",
+"pd",
+"5-peoples"
+],
+[
+"IA41536515_0046",
+"Marcel Mercier, La civilisation urbaine au Mzab, 1922",
+"pd",
+"5-peoples"
+],
+[
+"IA41522128_0004",
+"Marcel Mercier, Etude sur le waqf abadhite, 1927",
+"pd",
+"5-peoples"
+],
+[
+"cityofgodtransla01auguuoft",
+"Augustine, The City of God, Dods, volume 1",
+"pd",
+"1-ancient"
+],
+[
+"cityofgodtransla02auguuoft",
+"Augustine, The City of God, Dods, volume 2",
+"pd",
+"1-ancient"
+],
+[
+"missionsausahara01gaut",
+"Gautier and Chudeau, Missions au Sahara, volume 1, 1908",
+"pd",
+"5-peoples"
+],
+[
+"untdanslesah00from",
+"Fromentin, Un ete dans le Sahara, 1857",
+"pd",
+"4-french"
+],
+[
+"elbostanoujardin00ibnmuoft",
+"Ibn Maryam, El Bostan, Provenzali, 1910",
+"pd",
+"2-islamic"
+],
+[
+"complmentdelhis00barggoog",
+"al-Tanasi, Complement de l'histoire des Beni-Zeiyan, Barges, 1887",
+"pd",
+"2-islamic"
+],
+[
+"tlemcenancienne00barggoog",
+"Barges, Tlemcen, ancienne capitale, 1859",
+"pd",
+"2-islamic"
+],
+[
+"handbookfortrav01playgoog",
+"Playfair, Handbook for Travellers in Algeria and Tunis, 1891",
+"pd",
+"4-french"
+],
+[
+"accountofalgiers00stevrich",
+"Stevens, An Historical and Geographical Account of Algiers, 1797",
+"pd",
+"3-ottoman"
+],
+[
+"bim_eighteenth-century_a-journal-of-the-captiv_foss-john_1798",
+"Foss, A Journal of the Captivity and Sufferings, 1798",
+"pd",
+"3-ottoman"
+],
+[
+"McGillLibrary-113476-492",
+"Okeley, Eben-Ezer, 1764",
+"pd",
+"3-ottoman"
+],
+[
+"explorationscien00gseluoft",
+"Delamare and Gsell, Exploration scientifique, Archeologie, 1912",
+"pd",
+"1-ancient"
+],
+[
+"aboutalgeriaalgi00thomuoft",
+"Thomas-Stanford, About Algeria, 1912",
+"pd",
+"4-french"
+],
+[
+"Tarikh-Jazair",
+"Mubarak al-Mili, Tarikh al-Jaza'ir (edition not established)",
+"read-only",
+"2-islamic"
+]
+]
+}

@@ -1,0 +1,93 @@
+[
+[
+"geoboundaries",
+"DZA-ADM0",
+"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DZA/ADM0/geoBoundaries-DZA-ADM0.geojson",
+"places/admin-divisions/geoBoundaries-DZA-ADM0.geojson",
+"ODbL 1.0 (geoBoundaries metadata, boundaryLicense); source: OpenStreetMap, Wambacher, 2017"
+],
+[
+"geoboundaries",
+"DZA-ADM1",
+"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DZA/ADM1/geoBoundaries-DZA-ADM1.geojson",
+"places/admin-divisions/geoBoundaries-DZA-ADM1.geojson",
+"ODbL 1.0 (geoBoundaries metadata, boundaryLicense); source: OpenStreetMap, Wambacher, 2017; the 48 provinces before the law of 2019"
+],
+[
+"geoboundaries",
+"DZA-ADM2",
+"https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/DZA/ADM2/geoBoundaries-DZA-ADM2.geojson",
+"places/admin-divisions/geoBoundaries-DZA-ADM2.geojson",
+"Public Domain (geoBoundaries metadata, boundaryLicense); source: geoBoundaries, Wikimedia Commons, 2012"
+],
+[
+"world-bank",
+"wdi-dza",
+"https://api.worldbank.org/v2/en/country/DZA?downloadformat=csv",
+"modern/world-bank/wdi-algeria-all-indicators.zip",
+"CC BY 4.0 (World Bank)"
+],
+[
+"unicode",
+"U2D30",
+"https://www.unicode.org/charts/PDF/U2D30.pdf",
+"scripts-and-languages/unicode/U2D30-tifinagh.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U10900",
+"https://www.unicode.org/charts/PDF/U10900.pdf",
+"scripts-and-languages/unicode/U10900-phoenician.pdf",
+"Unicode License v3"
+],
+[
+"unicode",
+"U0590",
+"https://www.unicode.org/charts/PDF/U0590.pdf",
+"scripts-and-languages/unicode/U0590-hebrew.pdf",
+"Unicode License v3"
+],
+[
+"google-fonts",
+"NotoSansTifinagh-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosanstifinagh/NotoSansTifinagh-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansTifinagh-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosanstifinagh",
+"https://github.com/google/fonts/raw/main/ofl/notosanstifinagh/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosanstifinagh.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSansPhoenician-Regular.ttf",
+"https://github.com/google/fonts/raw/main/ofl/notosansphoenician/NotoSansPhoenician-Regular.ttf",
+"scripts-and-languages/fonts/NotoSansPhoenician-Regular.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notosansphoenician",
+"https://github.com/google/fonts/raw/main/ofl/notosansphoenician/OFL.txt",
+"scripts-and-languages/fonts/OFL-notosansphoenician.txt",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"NotoSerifHebrew[wdth,wght].ttf",
+"https://github.com/google/fonts/raw/main/ofl/notoserifhebrew/NotoSerifHebrew%5Bwdth%2Cwght%5D.ttf",
+"scripts-and-languages/fonts/NotoSerifHebrew-wdth-wght.ttf",
+"OFL 1.1"
+],
+[
+"google-fonts",
+"OFL-notoserifhebrew",
+"https://github.com/google/fonts/raw/main/ofl/notoserifhebrew/OFL.txt",
+"scripts-and-languages/fonts/OFL-notoserifhebrew.txt",
+"OFL 1.1"
+]
+]

@@ -1,0 +1,487 @@
+{
+ "country": "algeria",
+ "note": "Settings for the Algeria harvest (27 December 2026). Scope (founder, 26 Dec 2026): today's Algeria in every era. Frame 9 W to 12.5 E, 18.5 to 37.8 N. Painful modern history as labelled perspectives from UN, academic and official sources, no verdict, under the hard block (listed organisations never named, no picture of the wars). English prose first. Every number was looked up on Wikidata on 27 December 2026 and its description read.",
+ "wikidata": {
+  "country": "Q262",
+  "civilisations": [
+   "Q102679",
+   "Q309272",
+   "Q734505",
+   "Q9030702",
+   "Q12901244",
+   "Q22948839",
+   "Q25080783",
+   "Q56376888",
+   "Q104827876",
+   "Q135798523",
+   "Q940123",
+   "Q3446273",
+   "Q588672",
+   "Q307697",
+   "Q17030701",
+   "Q3045696",
+   "Q3446186",
+   "Q18415401",
+   "Q12195985",
+   "Q3529638",
+   "Q3591817",
+   "Q218272",
+   "Q3100531",
+   "Q1738137",
+   "Q106390822"
+  ],
+  "extra_areas": [],
+  "religions": [],
+  "states_query": "states (subclass of Q3024240 historical country) whose capital lies in Q262",
+  "states_exclude": [],
+  "positions": [
+   "Q2914452",
+   "Q182762",
+   "Q104033103",
+   "Q118793034",
+   "Q2738140"
+  ],
+  "subjects": [
+   "Q603588",
+   "Q1288728",
+   "Q672740",
+   "Q1642579",
+   "Q766150",
+   "Q1470903",
+   "Q204134",
+   "Q839034",
+   "Q200790",
+   "Q593024",
+   "Q200472",
+   "Q2629782",
+   "Q3458306",
+   "Q142529",
+   "Q1071266",
+   "Q1891008",
+   "Q1471139",
+   "Q4859497",
+   "Q975058",
+   "Q190048",
+   "Q14629434",
+   "Q662102",
+   "Q459629",
+   "Q457362",
+   "Q214843",
+   "Q3032861",
+   "Q1538575",
+   "Q858024",
+   "Q3192287",
+   "Q500367",
+   "Q724484",
+   "Q1093156",
+   "Q1396850",
+   "Q1309744",
+   "Q3513903",
+   "Q565568",
+   "Q622841",
+   "Q26399",
+   "Q62624",
+   "Q46178",
+   "Q35853",
+   "Q33274",
+   "Q36149",
+   "Q56703",
+   "Q34065",
+   "Q56499",
+   "Q208503",
+   "Q1823174",
+   "Q35761",
+   "Q648255",
+   "Q402515",
+   "Q1932580",
+   "Q243551",
+   "Q203204",
+   "Q179825",
+   "Q8018",
+   "Q466237",
+   "Q942985",
+   "Q2076740",
+   "Q839029",
+   "Q2961766",
+   "Q2916074",
+   "Q2973130",
+   "Q3006881",
+   "Q2876290",
+   "Q2251537",
+   "Q1760132",
+   "Q1152210",
+   "Q58843",
+   "Q3359974",
+   "Q4724100",
+   "Q1761043",
+   "Q473761",
+   "Q3136859",
+   "Q65122091",
+   "Q2992061",
+   "Q3123530",
+   "Q61283865",
+   "Q45315",
+   "Q131818",
+   "Q185134",
+   "Q59975",
+   "Q3561",
+   "Q909981",
+   "Q2989371",
+   "Q45942",
+   "Q312759",
+   "Q3358259",
+   "Q3358245",
+   "Q2007538",
+   "Q33276",
+   "Q1775933",
+   "Q60573113"
+  ],
+  "place_name": "Algeria"
+ },
+ "pleiades_bbox": [
+  -9.0,
+  18.5,
+  12.5,
+  37.8
+ ],
+ "position_states": {
+  "Q2914452": "Q262",
+  "Q182762": "Q262",
+  "Q104033103": "Q3045696",
+  "Q118793034": "Q218272",
+  "Q2738140": "Q102679"
+ },
+ "land": {
+  "also_events": [
+   "Q200472",
+   "Q975058"
+  ],
+  "note": "states: their citizens, works and participants count as the land's; also_states: kept in the state list only (centre elsewhere), fetched by scripts/request_items.py; not_land_countries: neighbours inside the box.",
+  "states": [
+   "Q262",
+   "Q102679",
+   "Q309272",
+   "Q734505",
+   "Q9030702",
+   "Q12901244",
+   "Q22948839",
+   "Q25080783",
+   "Q56376888",
+   "Q104827876",
+   "Q135798523",
+   "Q940123",
+   "Q3446273",
+   "Q588672",
+   "Q307697",
+   "Q17030701",
+   "Q3045696",
+   "Q3446186",
+   "Q18415401",
+   "Q12195985",
+   "Q3529638",
+   "Q3591817",
+   "Q218272",
+   "Q3100531",
+   "Q1738137",
+   "Q106390822"
+  ],
+  "also_states": [
+   "Q10416611",
+   "Q246737",
+   "Q3910149",
+   "Q181238",
+   "Q8575586",
+   "Q207600",
+   "Q160307",
+   "Q205718",
+   "Q75613",
+   "Q199688",
+   "Q752662",
+   "Q582861",
+   "Q2895891",
+   "Q136501400"
+  ],
+  "not_land_countries": [
+   "Q1028",
+   "Q6250",
+   "Q1025",
+   "Q912",
+   "Q1032",
+   "Q1016",
+   "Q948",
+   "Q29",
+   "Q38",
+   "Q233",
+   "Q45"
+  ],
+  "bbox": [
+   -9.0,
+   18.5,
+   12.5,
+   37.8
+  ],
+  "drop": []
+ },
+ "gazetteer": {
+  "wikidata_country": "Q262",
+  "note": "GeoNames' dump host is closed by robots.txt; OpenStreetMap names come from the world file cut on this drive.",
+  "osm": "~/.cache/gaz/dz-places.osm.pbf",
+  "osm_outline": "~/.cache/gaz/dz-border.geojson",
+  "osm_note": "place=* nodes of osm/extracts/algeria.osm.pbf inside Algeria as OpenStreetMap drew it on 21 December 2026: one source, one date, no ruling.",
+  "also_types": {
+   "Q2989398": "commune of Algeria",
+   "Q2614970": "district (daira) of Algeria",
+   "Q240601": "province (wilaya) of Algeria"
+  },
+  "latin_fallback": "fr"
+ },
+ "museum_filters": {
+  "met_search": [
+   {
+    "q": "Algeria",
+    "hasImages": "true"
+   },
+   {
+    "q": "Algerian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Algiers",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kabyle",
+    "hasImages": "true"
+   },
+   {
+    "q": "Kabylia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Numidia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Numidian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mauretania",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mauretanian",
+    "hasImages": "true"
+   },
+   {
+    "q": "Timgad",
+    "hasImages": "true"
+   },
+   {
+    "q": "Djemila",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tipasa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Lambaesis",
+    "hasImages": "true"
+   },
+   {
+    "q": "Cirta",
+    "hasImages": "true"
+   },
+   {
+    "q": "Constantine, Algeria",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hippo Regius",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tlemcen",
+    "hasImages": "true"
+   },
+   {
+    "q": "Oran",
+    "hasImages": "true"
+   },
+   {
+    "q": "Biskra",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tassili",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hoggar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ahaggar",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tuareg",
+    "hasImages": "true"
+   },
+   {
+    "q": "Mzab",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ghardaia",
+    "hasImages": "true"
+   },
+   {
+    "q": "Aurès",
+    "hasImages": "true"
+   },
+   {
+    "q": "Ouled Nail",
+    "hasImages": "true"
+   },
+   {
+    "q": "Zayyanid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Hammadid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Rustamid",
+    "hasImages": "true"
+   },
+   {
+    "q": "Barbary",
+    "hasImages": "true"
+   },
+   {
+    "q": "Berber",
+    "hasImages": "true"
+   },
+   {
+    "q": "Tebessa",
+    "hasImages": "true"
+   },
+   {
+    "q": "Cherchell",
+    "hasImages": "true"
+   }
+  ],
+  "cleveland_search": [
+   "Algeria",
+   "Algerian",
+   "Algiers",
+   "Kabyle",
+   "Kabylia",
+   "Numidia",
+   "Numidian",
+   "Mauretania",
+   "Mauretanian",
+   "Timgad",
+   "Djemila",
+   "Tipasa",
+   "Lambaesis",
+   "Cirta",
+   "Constantine, Algeria",
+   "Hippo Regius",
+   "Tlemcen",
+   "Oran",
+   "Biskra",
+   "Tassili",
+   "Hoggar",
+   "Ahaggar",
+   "Tuareg",
+   "Mzab",
+   "Ghardaia",
+   "Aurès",
+   "Ouled Nail",
+   "Zayyanid",
+   "Hammadid",
+   "Rustamid",
+   "Barbary",
+   "Berber",
+   "Tebessa",
+   "Cherchell"
+  ],
+  "culture_words": [
+   "algeri",
+   "alger",
+   "kabyl",
+   "numidia",
+   "mauretania",
+   "timgad",
+   "djemila",
+   "djémila",
+   "tipasa",
+   "tipaza",
+   "lambaesis",
+   "cirta",
+   "hippo regius",
+   "tlemcen",
+   "biskra",
+   "tassili",
+   "hoggar",
+   "ahaggar",
+   "mzab",
+   "ghardaia",
+   "ghardaïa",
+   "aurès",
+   "ouled nail",
+   "ouled naïl",
+   "zayyanid",
+   "hammadid",
+   "rustamid",
+   "tebessa",
+   "tébessa",
+   "cherchel"
+  ],
+  "text_words": [
+   "algeri\\w*",
+   "algiers",
+   "algér\\w*",
+   "kabyl\\w*",
+   "numidian?",
+   "mauretani\\w*",
+   "timgad",
+   "dj[eé]mila",
+   "tipa[sz]a",
+   "lambaesis",
+   "cirta",
+   "hippo regius",
+   "tlemcen",
+   "biskra",
+   "tassili",
+   "hoggar",
+   "ahaggar",
+   "m['’]?zab\\w*",
+   "gharda[iï]a",
+   "aur[eè]s",
+   "ouled na[iï]l",
+   "zayyanid\\w*",
+   "hammadid\\w*",
+   "rustamid\\w*",
+   "t[eé]bessa",
+   "cherchell?"
+  ],
+  "wellcome_queries": [
+   "algeria",
+   "algerian",
+   "algiers",
+   "algérie",
+   "alger",
+   "oran",
+   "constantine algeria",
+   "kabyle",
+   "biskra",
+   "tlemcen",
+   "sahara"
+  ]
+ }
+}

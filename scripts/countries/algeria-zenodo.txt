@@ -1,0 +1,20 @@
+# Zenodo records for Algeria, 27 December 2026: "<record id> <folder> [read]". Found through the search API: closed in robots.txt, but published for programs (developers.zenodo.org: 30 searches a minute) and so covered by SOURCE-RULES.md, "Published APIs". Records are fetched by scripts/zenodo.py.
+2443461 kabyle-pottery-rare-fabric-1902
+2063755 kabyle-pottery-toudja-series-1912
+20491808 kabyle-audio-recordings
+20434553 kabyle-english-translation-memory
+2656658 timgad-archaeoastronomy
+2583916 rock-engravings-south-oran-1974 read
+10046854 kabyle-cooking-fadhma-amrouche
+7409560 north-african-heritage-archives
+259991 tamazight-language-rights
+12574386 rustamid-dynasty
+22260271 hippo-regius-ancient-iconography
+7412076 roman-mortars-hippo
+20484656 rustamid-women
+4422014 mozabite-students-tunisia
+2021991 tlemcen-speech
+20590835 chaoui-rhythm
+22052509 crisis-novel-arabic
+21239593 algerian-arabic-words
+23651445 algerian-arabic-negation
