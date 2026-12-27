@@ -44,7 +44,7 @@ In November 2018 the king of Morocco proposed to Algeria a common body for talks
 
 :: view The Sahrawis' own account
 
-The museum has read no Sahrawi text about the treaty itself. What follows are the words of Sahrawis as Barona Castañeda, a scholar who is not Sahrawi, wrote them down in talks under Moroccan rule, in the camps near Tindouf in Algeria, and abroad {cite:barona-sahara-memories-2015 the summary}.
+The museum has read no Sahrawi text about the treaty itself. What follows are the words of Sahrawis as Barona Castañeda, a professor at a university in Puebla, Mexico, wrote them down in talks under Moroccan rule, in the camps near Tindouf in Algeria, and abroad {cite:barona-sahara-memories-2015 the summary}.
 
 A woman of El Ayoun tells of one night in April 1976. The Polisario Front was shelling the town, and she feared that the house would fall on them. A quarter of an hour later there was a knock at the door, and soldiers led her husband away to the barracks. Prisoners who were freed in 1978 knew nothing of him {cite:barona-sahara-memories-2015 paragraph 12}. Women who marched in the town that year against such arrests were arrested in their turn, and most were later freed {cite:barona-sahara-memories-2015 paragraphs 14 to 16}. Sahrawis in the study ask for the right to decide the future of the land {cite:barona-sahara-memories-2015 paragraphs 1 and 19}. The museum has read no words of Sahrawis who side with Morocco. The museum has read no answer of Morocco to these accounts.
 
