@@ -135,6 +135,8 @@ a.channel:hover::before, a.channel:active::before { border-block-end-width: 8px;
 @container (min-width: 29rem) {
   .comb.row, .comb.equal { display: flex; gap: 4px; }
   .comb.equal { flex-wrap: wrap; }
+  /* The ways to give keep one width, also in a second row. */
+  .comb.equal.same { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); }
   .comb.row li, .comb.equal li { flex: var(--w, 1) 1 0; min-width: 6rem; margin: 0; }
   .comb.row .channel, .comb.equal .channel { flex-direction: column; flex-wrap: nowrap; align-items: start; align-content: start; gap: .2rem; height: 100%; min-height: 6rem; padding: .6rem .4rem 1rem; }
   .comb.row .channel::before, .comb.equal .channel::before { width: 100%; }
