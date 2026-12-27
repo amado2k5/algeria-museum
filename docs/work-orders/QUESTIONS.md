@@ -7,3 +7,4 @@ prints, never the name. Who answers: `founder`, `engine` (the session that leads
 | Date | Order | Question | Who answers | Answer |
 |---|---|---|---|---|
 | 2026-12-26 | A-20 to A-26 | `/share/region/` prints the facts `area_share` and `population_share` of the record of a land. The step `base` (`tools/ingest/base.ts`) makes that record from `schema/areas.json` without facts, so the table can only say that it has no source. Can a row of `schema/areas.json` carry `facts` with their sources? | `engine` | |
+| 2026-12-27 | A-01 | The order leaves one row of holders out for now, so `schema/holders.json` has 23 rows, and `proof.py base` asks at least 24 and reports 1 fault. The check is left as it is. | `museum` | |

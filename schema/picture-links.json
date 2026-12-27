@@ -1,0 +1,4 @@
+{"about": "Which picture leads the page of which record. `none` names the records of the first rank that have no picture, and why.", "not": [], "lead": [], "add": [], "none": [
+  {"id":"person/abd-al-rahman-ibn-rustam","why":"No picture is imported yet; order A-06 brings the pictures."},
+  {"id":"event/founding-of-tahert","why":"No picture is imported yet; order A-06 brings the pictures."}
+ ]}

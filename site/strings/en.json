@@ -110,6 +110,7 @@
  "people.none": "No page of a people is in this museum yet. Each one will stand here under the name that the people uses for itself.",
  "people.persons": "Every person from A to Z",
  "people.groups": "Every people and group from A to Z",
+ "page.unwritten": "Its page is not written yet.",
  "things.byKind": "{0} by kind",
  "things.none": "The museum has no record of this kind yet.",
  "things.holders": "All the holders",
