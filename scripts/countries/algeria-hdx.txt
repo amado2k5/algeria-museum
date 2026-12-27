@@ -1,0 +1,6 @@
+# HDX datasets for Algeria (27 Dec 2026): "<dataset name> <folder or path> [formats or -] [file-name regex]". hdx.py accepts open licences only.
+cod-ab-dza places/hdx/cod-ab-dza geojson,xlsx
+hotosm_dza_cultural_places places/hdx/hotosm-cultural-places geojson,html
+hotosm_dza_waterways places/hdx/hotosm-waterways geojson,html
+hotosm_dza_railways places/hdx/hotosm-railways geojson,html
+dza-rainfall-subnational modern/hdx/rainfall -
