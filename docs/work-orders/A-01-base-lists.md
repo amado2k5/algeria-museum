@@ -81,7 +81,7 @@ The museum has its fourteen periods with their years, its seven lands, its holde
    | `holder/muenzkabinett-berlin` | Münzkabinett, Staatliche Museen zu Berlin | Berlin, Germany | none read: see below | `https://ikmk.smb.museum/` | `source/berlin-muenzkabinett` |
    | `holder/national-museum-of-fine-arts-of-algiers` | National Museum of Fine Arts of Algiers | Algiers, Algeria | `Q2912600` | `http://www.musee-beauxarts.dz/` | `source/wikidata` |
    | `holder/cirta-national-museum` | Cirta National Museum | Constantine, Algeria | `Q16665606` | `http://www.cirtamuseum.org.dz/` | `source/wikidata` |
-   | `holder/ahmed-zabana-national-museum` | Ahmed Zabana National Museum | Oran, Algeria | `Q3329040` | `https://www.wikidata.org/wiki/Q3329040` | `source/wikidata` |
+   | `holder/ahmed-zabana-national-museum` | Ahmed Zabana National Museum | Oran, Algeria | none yet: leave the row out for now | none yet | none yet |
    | `holder/national-library-of-algeria` | National Library of Algeria | Algiers, Algeria | `Q2901476` | `http://www.biblionat.dz/` | `source/wikidata` |
    | `holder/algerian-national-archives` | Algerian National Archives | Algiers, Algeria | `Q4787283` | `https://archives-can.dz/` | `source/wikidata` |
    | `holder/musee-du-quai-branly` | Musée du quai Branly – Jacques Chirac | Paris, France | `Q167863` | `https://quaibranly.fr` | `source/wikidata` |

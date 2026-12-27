@@ -50,6 +50,7 @@ build reads. `<slug>` is the last part of an address.
 /about/sources/                      Sources and licences
 /about/licences/                     The licences, one by one
 /about/data/                         Open data
+/about/api/                          Open API, and MCP for AI
 /about/cite/                         Cite a page
 /about/accessibility/                Ways to read this museum
 /about/privacy/                      What we do not collect
@@ -986,6 +987,7 @@ button that stays hidden until its script runs.
     comb of languages;
   - `/about/licences/`: the licence of the texts, of the data and of the pictures;
   - `/about/data/`, "Open data": the files to download, each with its size and its licence;
+  - `/about/api/`, "Open API": the records as JSON, the MCP server for AI, the questions to the graph, the terms. The engine writes the words (`site/kit/api-page.ts`); each heading keeps the id of the engine, because the footer leads to `#mcp`;
   - `/about/cite/`: how to cite a page, a record and the whole, and the day of the edition;
   - `/about/accessibility/`: how to read with a keyboard, a screen reader or no scripts; what is not yet good; how
     to tell the museum;
@@ -1057,6 +1059,7 @@ button that stays hidden until its script runs.
 | The counts | How the shares are counted | `/about/method/` |
 | | Sources and licences | `/about/sources/` |
 | | Open data | `/about/data/` |
+| | Open API, MCP for AI (put in by the engine) | `/about/api/`, `/about/api/#mcp` |
 | | Every list from A to Z | `/ledger/` |
 | | The map | `/map/` |
 | Use it | About this museum | `/about/` |
