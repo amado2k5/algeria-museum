@@ -1,0 +1,982 @@
+[
+ {
+  "id": "Q309272",
+  "en": "Mauretania",
+  "ar": "موريطنية",
+  "fr": "Maurétanie",
+  "zgh": "ⴰⵎⵓⵔ ⵏ ⵜⴰⵏⵉⵜ",
+  "desc": "Ancient region in North Africa",
+  "sitelinks": 49,
+  "wiki_en": "Mauretania",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": -300,
+  "to": 698,
+  "capital": [
+   "Volubilis",
+   "Cherchell"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q102679",
+  "en": "Kingdom of Numidia",
+  "ar": "نوميديا",
+  "fr": "Numidie",
+  "zgh": "ⵏⵓⵎⵉⴷⵢⴰ",
+  "desc": "Amazigh kingdom in North Africa (present-day Algeria and Tunisia) (202–46 BC)",
+  "sitelinks": 74,
+  "wiki_en": "Numidia",
+  "kind": [
+   "Q3024240",
+   "Q417175"
+  ],
+  "from": -202,
+  "to": -46,
+  "capital": [
+   "Cirta"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q25080783",
+  "en": "Mauro-Roman kingdoms",
+  "ar": "المملكة المورية الرومانية",
+  "fr": "royaume des Maures et des Romains",
+  "desc": "early medieval Christian Romano-Berber states",
+  "sitelinks": 12,
+  "wiki_en": "Mauro-Roman Kingdom",
+  "kind": [
+   "Q417175"
+  ],
+  "from": 429,
+  "to": 578,
+  "capital": [
+   "Altava"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q10416611",
+  "en": "Vandal Kingdom",
+  "ar": "المملكة الوندالية",
+  "fr": "Royaume vandale",
+  "desc": "Germanic Kingdom (435-534)",
+  "sitelinks": 46,
+  "wiki_en": "Vandal Kingdom",
+  "kind": [
+   "Q3024240",
+   "Q1250464",
+   "Q5402094"
+  ],
+  "from": 435,
+  "to": 534,
+  "capital": [
+   "Hippo Regius",
+   "Carthage"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q56376888",
+  "en": "Kingdom of the Aurès",
+  "ar": "مملكة الأوراس",
+  "fr": "Royaume de l'Aurès",
+  "zgh": "ⵜⴰⴳⵍⴷⵉⵜ ⵏ ⴰⵡⴰⵔⴰⵙ",
+  "desc": "government in North Africa",
+  "sitelinks": 7,
+  "wiki_en": "Kingdom of the Aurès",
+  "kind": [
+   "Q3024240",
+   "Q1250464"
+  ],
+  "from": 484,
+  "to": 703,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q22948839",
+  "en": "Kingdom of Altava",
+  "ar": "مملكة ألطافا",
+  "fr": "Royaume d'Altava",
+  "desc": "Kingdom in present-day Algeria",
+  "sitelinks": 8,
+  "wiki_en": "Kingdom of Altava",
+  "kind": [
+   "Q417175"
+  ],
+  "from": 578,
+  "to": 700,
+  "capital": [
+   "Altava"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q8575586",
+  "en": "Umayyad Caliphate",
+  "ar": "الدولة الأموية",
+  "fr": "Califat omeyyade",
+  "zgh": "ⵜⴰⵅⴰⵍⴰⴼⵉⵜ ⵏ ⴰⵢⵜ ⵓⵎⴰⵢⵢⴰ",
+  "desc": "second Islamic caliphate (661–750 CE)",
+  "sitelinks": 91,
+  "wiki_en": "Umayyad Caliphate",
+  "kind": [
+   "Q1323642",
+   "Q131401",
+   "Q3024240",
+   "Q3624078"
+  ],
+  "from": 661,
+  "to": 750,
+  "capital": [
+   "Damascus",
+   "Harran"
+  ],
+  "rulers_found": 33
+ },
+ {
+  "id": "Q622855",
+  "en": "Ifriqiya",
+  "ar": "إفريقية",
+  "fr": "Ifriqiya",
+  "desc": "historical name for the eastern part of the Maghreb region",
+  "sitelinks": 48,
+  "wiki_en": "Ifriqiya",
+  "kind": [
+   "Q19576",
+   "Q3024240"
+  ],
+  "from": 703,
+  "to": 1705,
+  "rulers_found": 22
+ },
+ {
+  "id": "Q3446273",
+  "en": "Emirate of Tlemcen",
+  "ar": "إمارة تلمسان",
+  "fr": "Royaume sufrite de Tlemcen",
+  "desc": "Eighth century state in modern Algeria",
+  "sitelinks": 6,
+  "wiki_en": "Emirate of Tlemcen",
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 742,
+  "to": 789,
+  "capital": [
+   "Tlemcen"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q940123",
+  "en": "Rustamid dynasty",
+  "ar": "رستميون",
+  "fr": "Rostémides",
+  "desc": "Ibadi ruling house in Maghreb",
+  "sitelinks": 36,
+  "wiki_en": "Rustamid dynasty",
+  "kind": [
+   "Q164950",
+   "Q1250464",
+   "Q3024240"
+  ],
+  "from": 767,
+  "to": 909,
+  "capital": [
+   "Tiaret"
+  ],
+  "rulers_found": 15
+ },
+ {
+  "id": "Q11919182",
+  "fr": "Émirat maghrawa de Tlemcen",
+  "sitelinks": 1,
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 789,
+  "to": 979,
+  "capital": [
+   "Tlemcen"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q207600",
+  "en": "Aghlabids",
+  "ar": "الدولة الأغلبية",
+  "fr": "Aghlabides",
+  "desc": "dynasty",
+  "sitelinks": 56,
+  "wiki_en": "Aghlabid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240",
+   "Q189898"
+  ],
+  "from": 800,
+  "to": 909,
+  "capital": [
+   "Kairouan"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q160307",
+  "en": "Fatimid Caliphate",
+  "ar": "الدولة الفاطمية",
+  "fr": "Califat fatimide",
+  "desc": "Egyptian Shia Islamic caliphate (909–1171)",
+  "sitelinks": 83,
+  "wiki_en": "Fatimid Caliphate",
+  "kind": [
+   "Q131401",
+   "Q1323642",
+   "Q3024240",
+   "Q4204060"
+  ],
+  "from": 909,
+  "to": 1171,
+  "capital": [
+   "Mahdia",
+   "Al-Mansuriya",
+   "Cairo"
+  ],
+  "rulers_found": 26
+ },
+ {
+  "id": "Q205718",
+  "en": "Zirid Dynasty",
+  "ar": "زيريون",
+  "fr": "Zirides",
+  "desc": "Sanhaja Berber dynasty 972-1148",
+  "sitelinks": 38,
+  "wiki_en": "Zirid dynasty",
+  "kind": [
+   "Q164950",
+   "Q8436",
+   "Q3024240"
+  ],
+  "from": 972,
+  "to": 1148,
+  "capital": [
+   "Achir",
+   "Kairouan",
+   "Mahdia"
+  ],
+  "rulers_found": 16
+ },
+ {
+  "id": "Q3827580",
+  "en": "Banu Khazrun",
+  "ar": "بنو خزر",
+  "fr": "Banou Khazar",
+  "desc": "former ruling dynasty in Tripoli, Libya",
+  "sitelinks": 5,
+  "wiki_en": "Banu Khazrun",
+  "kind": [
+   "Q189898",
+   "Q3024240",
+   "Q211503"
+  ],
+  "from": 1001,
+  "to": 1146,
+  "capital": [
+   "Tripoli"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q588672",
+  "en": "Hammadid dynasty",
+  "ar": "بنو حماد",
+  "fr": "Hammadides",
+  "desc": "Sanhaja Berber dynasty",
+  "sitelinks": 33,
+  "wiki_en": "Hammadid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1014,
+  "to": 1152,
+  "capital": [
+   "Qal'at Bani Hammad",
+   "Béjaïa"
+  ],
+  "rulers_found": 9
+ },
+ {
+  "id": "Q75613",
+  "en": "Almoravid dynasty",
+  "ar": "الدولة المرابطية",
+  "fr": "Almoravides",
+  "zgh": "ⵜⴰⵡⵙⵉⵜ ⵏ ⵉⵎⵕⴰⴱⴹⵏ",
+  "desc": "Berber dynasty that once ruled over Al-Andalus and Maghreb",
+  "sitelinks": 77,
+  "wiki_en": "Almoravid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240"
+  ],
+  "from": 1040,
+  "to": 1147,
+  "capital": [
+   "Azougui",
+   "Aghmat",
+   "Marrakech"
+  ],
+  "rulers_found": 8
+ },
+ {
+  "id": "Q199688",
+  "en": "Almohad Caliphate",
+  "ar": "الدولة الموحدية",
+  "fr": "califat almohade",
+  "desc": "1121–1269 Berber empire in North Africa and Iberia",
+  "sitelinks": 47,
+  "wiki_en": "Almohad Caliphate",
+  "kind": [
+   "Q131401",
+   "Q3024240"
+  ],
+  "from": 1121,
+  "to": 1269,
+  "capital": [
+   "Tinmel",
+   "Marrakech"
+  ],
+  "rulers_found": 2
+ },
+ {
+  "id": "Q136501400",
+  "en": "Banu Ghaniya Kingdom",
+  "ar": "مملكة بني غانية",
+  "fr": "Royaume des Banou Ghaniya",
+  "desc": "Islamic state in Ifriqiya and Tripolitania from 1184 to 1237",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1184,
+  "to": 1237,
+  "capital": [
+   "Tripoli"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q582861",
+  "en": "Marinid dynasty",
+  "ar": "الدولة المرينية",
+  "fr": "Mérinides",
+  "zgh": "ⵉⵎⴰⵔⵉⵢⵏⵏ",
+  "desc": "Muslim Berber dynasty (1244–1465)",
+  "sitelinks": 53,
+  "wiki_en": "Marinid dynasty",
+  "kind": [
+   "Q3024240",
+   "Q164950"
+  ],
+  "from": 1215,
+  "to": 1465,
+  "capital": [
+   "Fez"
+  ],
+  "rulers_found": 58
+ },
+ {
+  "id": "Q752662",
+  "en": "Hafsid dynasty",
+  "ar": "الدولة الحفصية",
+  "fr": "Hafsides",
+  "zgh": "ⵉⵃⴰⴼⵚⵉⵢⵏ",
+  "desc": "Sunni Muslim dynasty of Amazigh (Berber) descent",
+  "sitelinks": 48,
+  "wiki_en": "Hafsid dynasty",
+  "kind": [
+   "Q164950",
+   "Q3024240",
+   "Q12759805"
+  ],
+  "from": 1229,
+  "to": 1574,
+  "capital": [
+   "Tunis"
+  ],
+  "rulers_found": 30
+ },
+ {
+  "id": "Q17030701",
+  "en": "Kingdom of Tlemcen",
+  "ar": "مملكة تلمسان",
+  "fr": "Royaume zianide de Tlemcen",
+  "desc": "Zayyanid kingdom",
+  "sitelinks": 19,
+  "wiki_en": "Kingdom of Tlemcen",
+  "kind": [
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": 1235,
+  "to": 1556,
+  "capital": [
+   "Tlemcen"
+  ],
+  "rulers_found": 57
+ },
+ {
+  "id": "Q307697",
+  "en": "Zayyanid Dynasty",
+  "ar": "بنو زيان",
+  "fr": "Zianides",
+  "desc": "Amazigh (Berber) dynasty that ruled Kingdom of Tlemcen",
+  "sitelinks": 30,
+  "wiki_en": "Zayyanid dynasty",
+  "kind": [
+   "Q164950",
+   "Q96196009"
+  ],
+  "from": 1236,
+  "to": 1556,
+  "capital": [
+   "Tlemcen"
+  ],
+  "rulers_found": 31
+ },
+ {
+  "id": "Q8063416",
+  "en": "Zab Emirate",
+  "ar": "إمارة_الزاب",
+  "fr": "Émirat de Zab",
+  "desc": "14th century emirate",
+  "sitelinks": 4,
+  "wiki_en": "Zab Emirate",
+  "kind": [
+   "Q3024240",
+   "Q189898"
+  ],
+  "from": 1400,
+  "to": 1402,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q18415401",
+  "en": "Sultanate of Tuggurt",
+  "ar": "سلطنة تقرت",
+  "fr": "Sultanat de Touggourt",
+  "desc": "former North African sultanate (1414-1881)",
+  "sitelinks": 10,
+  "wiki_en": "Sultanate of Tuggurt",
+  "kind": [
+   "Q12759805",
+   "Q3024240"
+  ],
+  "from": 1414,
+  "to": 1881,
+  "capital": [
+   "Touggourt"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q16034053",
+  "en": "Beni Djellab",
+  "ar": "بني جلاب",
+  "fr": "Beni Djellab",
+  "sitelinks": 2,
+  "kind": [
+   "Q164950"
+  ],
+  "from": 1414,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3446243",
+  "en": "Kingdom of At Abbas",
+  "ar": "سلطنة بني عباس",
+  "fr": "Royaume des Aït Abbas",
+  "desc": "former state in present-day Algeria",
+  "sitelinks": 8,
+  "wiki_en": "Kingdom of Beni Abbas",
+  "kind": [
+   "Q3024240"
+  ],
+  "from": 1510,
+  "to": 1872,
+  "capital": [
+   "Kalâa of Ait Abbas",
+   "Medjana"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3446186",
+  "en": "Kingdom of Kuku",
+  "ar": "إمارة كوكو",
+  "fr": "Royaume de Koukou",
+  "desc": "c. 1515–1730 Kabyle Amazigh state in North Africa",
+  "sitelinks": 10,
+  "wiki_en": "Kingdom of Kuku",
+  "kind": [
+   "Q417175",
+   "Q3024240"
+  ],
+  "from": 1515,
+  "to": 1730,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3045696",
+  "en": "Regency of Algiers",
+  "ar": "إيالة الجزائر",
+  "fr": "Régence d'Alger",
+  "desc": "1516–1830 autonomous state in North Africa",
+  "sitelinks": 33,
+  "wiki_en": "Regency of Algiers",
+  "kind": [
+   "Q2560551",
+   "Q3024240",
+   "Q173843",
+   "Q501768"
+  ],
+  "from": 1516,
+  "to": 1830,
+  "capital": [
+   "Algiers"
+  ],
+  "rulers_found": 12
+ },
+ {
+  "id": "Q142",
+  "en": "France",
+  "ar": "فرنسا",
+  "fr": "France",
+  "zgh": "ⴼⵕⴰⵏⵚⴰ",
+  "desc": "country in Western Europe and other continents (through its overseas territories in America, Africa and Oceania)",
+  "sitelinks": 428,
+  "wiki_en": "France",
+  "kind": [
+   "Q3624078",
+   "Q20181813",
+   "Q51576574",
+   "Q7270"
+  ],
+  "from": 1792,
+  "capital": [
+   "Paris",
+   "Q183910",
+   "Q93351",
+   "Algiers"
+  ],
+  "rulers_found": 461
+ },
+ {
+  "id": "Q3591817",
+  "en": "Emirate of Abdelkader",
+  "ar": "إمارة عبد القادر",
+  "fr": "État d'Abd el Kader",
+  "desc": "former emirate",
+  "sitelinks": 11,
+  "wiki_en": "Emirate of Abdelkader",
+  "kind": [
+   "Q189898",
+   "Q3024240"
+  ],
+  "from": 1832,
+  "to": 1847,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q262",
+  "en": "Algeria",
+  "ar": "الجزائر",
+  "fr": "Algérie",
+  "zgh": "ⴷⵣⴰⵢⵔ",
+  "desc": "country in North Africa",
+  "sitelinks": 374,
+  "wiki_en": "Algeria",
+  "kind": [
+   "Q3624078",
+   "Q51576574",
+   "Q6256"
+  ],
+  "from": 1962,
+  "capital": [
+   "Algiers"
+  ],
+  "rulers_found": 495
+ },
+ {
+  "id": "Q334945",
+  "en": "Iforas",
+  "ar": "إيفوغاس",
+  "fr": "Ifoghas",
+  "desc": "tribe in northern Africa",
+  "sitelinks": 5,
+  "kind": [
+   "Q133311",
+   "Q170156"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2007538",
+  "en": "Chaamba",
+  "ar": "الشعانبة",
+  "fr": "Châamba",
+  "desc": "Algerian ethnic group from arabic peninsula",
+  "sitelinks": 6,
+  "wiki_en": "Chaamba",
+  "kind": [
+   "Q133311",
+   "Q41710"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2922272",
+  "en": "Bourch",
+  "fr": "Bourch",
+  "desc": "Berber tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3038078",
+  "en": "Doui-Menia",
+  "ar": "ذوي منيع",
+  "fr": "Doui-Menia",
+  "desc": "Arab tribe of Morocco and Algeria",
+  "sitelinks": 4,
+  "wiki_en": "Doui-Menia",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3104823",
+  "en": "Ghenanma",
+  "ar": "الغنانمة",
+  "fr": "Ghenanma",
+  "desc": "Arab tribe in Algeria",
+  "sitelinks": 4,
+  "wiki_en": "Ghenanma",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3357974",
+  "en": "Wassin",
+  "fr": "Oucines",
+  "desc": "Zanata tribe",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3358221",
+  "en": "Ouled Djerir",
+  "ar": "أولاد جرير",
+  "fr": "Ouled Djerir",
+  "desc": "tribe in Algeria",
+  "sitelinks": 4,
+  "wiki_en": "Ouled Djerir",
+  "kind": [
+   "Q41710",
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q3565976",
+  "en": "Wamanu",
+  "ar": "وامانو",
+  "fr": "Wamanu",
+  "desc": "Amazigh (Berber) nomadic tribe",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q6539270",
+  "ar": "آيت داود",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q11908082",
+  "sitelinks": 1,
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q60161884",
+  "ar": "كنتة",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q85092117",
+  "ar": "الحنانشة (قبيلة)",
+  "fr": "Hanencha",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q104827876",
+  "en": "Kingdom of Ouarsenis",
+  "ar": "مملكة الونشريس",
+  "fr": "Royaume du Ouarsenis",
+  "desc": "Romano-Berber kingdom",
+  "sitelinks": 3,
+  "wiki_en": "Kingdom of Ouarsenis",
+  "kind": [
+   "Q3024240"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q109315317",
+  "en": "Beni Amer",
+  "ar": "بني عامر",
+  "fr": "Béni Amer",
+  "desc": "Arabic tribe",
+  "sitelinks": 2,
+  "wiki_en": "Beni Amer",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q118906108",
+  "en": "Hamyan",
+  "ar": "حميان",
+  "fr": "Hamiyan",
+  "desc": "arab tribe",
+  "sitelinks": 4,
+  "wiki_en": "Hamyan",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q124350068",
+  "en": "Beni Sebih",
+  "ar": "بني صبيح",
+  "fr": "Tribu des Sebih",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q124934924",
+  "en": "Tindenses",
+  "fr": "Tindenses",
+  "desc": "Ancient Libyan tribe",
+  "sitelinks": 2,
+  "wiki_en": "Tindenses",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q125743809",
+  "en": "Ait Mansour",
+  "fr": "Aït Mansour",
+  "desc": "Kabyle tribe",
+  "sitelinks": 2,
+  "wiki_en": "Ait Mansour",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q126120239",
+  "fr": "Ouled Sidi Hadjeres",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q126683735",
+  "fr": "Larbaa",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q126689351",
+  "fr": "Ouled Madhi",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q130344401",
+  "ar": "أولاد سي الطيب",
+  "fr": "Ouled Si Tayeb",
+  "sitelinks": 2,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q130753444",
+  "en": "Ouled Derradj (tribe)",
+  "fr": "Ouled Derradj (tribu)",
+  "desc": "A mosaic of tribal factions inhabiting the Hodna region of Algeria.",
+  "sitelinks": 2,
+  "wiki_en": "Ouled Derradj (tribe)",
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131623936",
+  "fr": "Saïd-Otba",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q131705209",
+  "en": "Ahl Angad",
+  "fr": "Ahl Angad",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q132042960",
+  "ar": "مجاهر",
+  "fr": "Medjahers",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q133502289",
+  "en": "Algerian State",
+  "ar": "الدولة الجزائرية",
+  "fr": "État algérien",
+  "desc": "Algerian public collective and all public authorities",
+  "sitelinks": 0,
+  "kind": [
+   "Q7275"
+  ],
+  "rulers_found": 6
+ },
+ {
+  "id": "Q134305136",
+  "fr": "Toudjins",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q135798523",
+  "en": "Kingdom of Hodna",
+  "fr": "Royaume d'Ortaias",
+  "desc": "historical Romano-Amazigh kingdom",
+  "sitelinks": 2,
+  "wiki_en": "Kingdom of Hodna",
+  "kind": [
+   "Q3024240"
+  ],
+  "to": 539,
+  "rulers_found": 0
+ },
+ {
+  "id": "Q139990351",
+  "fr": "Amamra (tribu)",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q142393406",
+  "fr": "Beni Amrane",
+  "sitelinks": 1,
+  "kind": [
+   "Q133311"
+  ],
+  "rulers_found": 0
+ },
+ {
+  "id": "Q2895891",
+  "en": "Banu Ghaniya",
+  "ar": "بنو غانية",
+  "fr": "Beni Ghania",
+  "desc": "Sanhaja Amazigh (Berber) dynasty",
+  "sitelinks": 10,
+  "wiki_en": "Banu Ghaniya",
+  "kind": [
+   "Q164950",
+   "Q106673598"
+  ],
+  "rulers_found": 13
+ },
+ {
+  "id": "Q123191896",
+  "en": "Boushaki family",
+  "ar": "عائلة بوسحاقي",
+  "fr": "famille Boushaki",
+  "desc": "notable Algerian family",
+  "sitelinks": 0,
+  "kind": [
+   "Q8436"
+  ],
+  "rulers_found": 0
+ }
+]

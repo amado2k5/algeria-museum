@@ -1,0 +1,1 @@
+- The ground work for Algeria is here: check lists of states, people, places, buildings, events and works, the source lists, the manifests, and the notes that say what is ready and what is missing.
