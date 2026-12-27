@@ -5,7 +5,7 @@ The last column holds the numbers of “Hand back” in one line.
 
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
-| A-01 | open | | |
+| A-01 | taken (branch wo/A-01-base-lists, since 2026-12-27, stopped for a handover) | | settings written and pushed; the step `base` is not run yet; 23 holders |
 | A-01a | open | | |
 | A-02 | open | | |
 | A-03 | open | | |
