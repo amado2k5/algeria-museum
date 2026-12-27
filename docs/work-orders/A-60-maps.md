@@ -34,7 +34,20 @@ The page `/map/` shows the land with its mountains, chotts, wadis and its firm c
 1. Branch `wo/A-60-maps` from `main`; write the order's line in `docs/work-orders/STATE.md` as taken. Get the engine as “The engine” of this folder's README says.
 2. In `ingest/maps.json`: `osm` as `{"path","sha256","planet"}`, the extract with its hash and the day of its data; `overlays` []; `notes` with the sentence of step 4 as the first; `no_points` ["kind:province","kind:district"], because the point of a province would lie on its chief town. Places with a rough, a doubtful or a snapped position get no point by the engine itself. Everything else stays.
 3. **No border is drawn,** in the tiles, in the still map or as an overlay, and no shape of OpenStreetMap ever becomes an overlay. No colour tells one state's ground from another's. The seven lands are shown by their names and their points, never by an outline.
-4. **The sentence under the map,** as text that is always seen, and never in the picture: “This map draws no border. Western Sahara, which the United Nations lists as a territory without self-government, lies to the south-west of Algeria.” It is the first of `notes`: with archives and without this sentence the build stops. The words on Western Sahara are those of the frames.
+4. **The sentence under the map,** as text that is always seen, and never in the picture: “This map draws no border. Western Sahara, which the United Nations lists as a territory without self-government, lies to the south-west of Algeria.” It is the first of `notes`: with archives and without this sentence the build stops. The words on Western Sahara are those of the frames. Should an overlay ever be allowed here: `frame` has one exact form, and the tools stop at any other: `05-editorial-frames.md, section 2`, and behind it, when one row is meant, a comma and the first cell of that row, letter for letter.
+
+4a. **The notes on printed maps,** `schema/map-notes.json` (contract, section 7b). A scan of a printed map that shows land with a disputed border, or whose date is doubtful, waits in the import until this file has a note for it. The note then stands before the credit of the map on every page. An engine without `schema/disputed-borders.json` does not know the file: stop and tell. The file is `{ "notes": [ … ] }`, and its rows are:
+
+   - **a disputed land,** `{ "land": "<id>", "note": "…" }`: one or two sentences in the words of its row in section 2 of `docs/engineering/05-editorial-frames.md`, without a verdict and without a word that the row does not carry:
+
+     | `land` | The row of the frames | Scans that show it |
+     |---|---|---|
+     | `western-sahara` | “The border war with Morocco in 1963; the expulsions of 1975; the camps at Tindouf and Western Sahara” | 0 |
+
+   - **a doubtful date,** `{ "map": "<local_path of its line>", "note": "…" }`, for each such map that a page or a list of the museum uses: the date that is printed on the map itself, or the one in the record of its holder, and the note says which of the two. Open the map or the record; nobody guesses a year. When both are silent, the note says that. A row for a map takes the place of the notes on lands: when the map also shows a land of the table, the note says both.
+
+   On 27 December 2026 the harvest has no such scan; the note stands ready for the maps that come later. A map without its note stays out, and the hand-back says how many. The import reads the file by itself.
+
 5. **One known pair for each land,** before a tile is built: it proves that no source has its columns exchanged.
 
    | Land | The pair |
@@ -97,6 +110,7 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 | Command | Result |
 |---|---|
 | `python3 -I docs/work-orders/proof.py lies A-60` | seven pairs, all right |
+| `node -e 'import("./.engine/tools/ingest/lib/map-notes.ts").then((m) => console.log(m.mapRules().notes.length))'` | 1 or more: the notes on printed maps are read, and no row has a fault |
 | `ls -l derived/tiles/tiles.json schema/geo/water.json`, and `git status --short` piped to `grep -c pmtiles` | both there; and 0 |
 | `find dist/map -name '*.json' -size +100000c`, and `ls dist/map/index.json dist/map/first.json`, after the build | the first prints nothing; the second both files |
 | `test -e dist/search/map.json && echo there`, and `grep -rc 'map/?' site/templates site/check-pages.json` piped to `grep -vc ':0$'` | nothing; and 0 |
