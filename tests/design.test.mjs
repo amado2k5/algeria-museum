@@ -50,3 +50,17 @@ test('§3: a share below 6 % is drawn at 6 % and says its true figure', () => {
   for (let n = 6; n <= 100; n++) assert.ok(css.includes(`.comb [data-share="${n}"] { --w: ${n}; }`), `widths.css has no width of ${n}`);
   assert.doesNotMatch(css, /data-share="[0-5]"/);
 });
+
+// 04-design-system.md, section 3: "No name stands half on a bar and half beside it."
+test('§3: in a pile the words of a channel stand on the bar or beside it, by its share', () => {
+  const css = read('site/styles/share.css');
+  const pad = /\n\.channel \{ --short: clamp\(0, (\d+) - var\(--w, 100\), 1\); padding-inline: calc\(\.6rem \+ var\(--short\) \* var\(--w, 100\) \* 1%\) calc\(\.6rem \+ \(1 - var\(--short\)\) \* \(100 - var\(--w, 100\)\) \* 1%\);/.exec(css);
+  assert.ok(pad, 'the room of the words does not follow the width of the bar');
+  // Where the words begin and end, in parts of a hundred of the line: never across the end of the bar, and never less than half the line.
+  for (let w = 6; w <= 100; w++) {
+    const short = Math.min(1, Math.max(0, Number(pad[1]) - w));
+    const [from, to] = [short * w, 100 - (1 - short) * (100 - w)];
+    assert.ok(from >= w || to <= w, `at a share of ${w} the words cross the end of the bar`);
+    assert.ok(to - from >= 50, `at a share of ${w} the words have only ${to - from} % of the line`);
+  }
+});
