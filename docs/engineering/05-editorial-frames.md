@@ -106,10 +106,10 @@ that followed are not named.
 |---|---|
 | How many Algerians died between 1954 and 1962 | each count with who counted and how |
 | How many died in May and June 1945 | each count with who counted and how |
-| What to call 1954 to 1962 | Official positions of Algeria and France, dated; Academic consensus or debate |
-| What to call 1992 to 2002, and who killed at Bentalha and Raïs | Official position of Algeria; accounts of the families; Academic debate |
+| What to call 1954 to 1962 | Academic consensus or debate; Official positions of Algeria and France, dated |
+| What to call 1992 to 2002, and who killed at Bentalha and Raïs | Academic debate; Official position of Algeria; accounts of the families |
 | How many harkis were killed after the ceasefire | each count with who counted and how |
-| Who was the queen of the Aurès | the Arabic chronicles; Amazigh account; Academic debate |
+| Who was the queen of the Aurès | the Arabic chronicles; Academic debate; Amazigh account |
 | Was Roman Africa Roman | the Latin and Punic and Libyan inscriptions; Academic debate |
 | How old the paintings of the Tassili are | each dating method and its result |
 | Were the Ibadis Kharijites | Sunni sources; Academic consensus or debate; Ibadi account |

@@ -12,7 +12,7 @@ import { leavesOf, Notes, prose, writtenLine } from '#engine/site/lib/prose.ts';
 import type { R } from '#engine/site/lib/store.ts';
 import type { Story } from '#engine/site/lib/story.ts';
 import { t } from '#engine/site/lib/strings.ts';
-import { areaUrl, block, document, everything, follow, lede, linked, listUrl, periodUrl, sources } from './shell.ts';
+import { areaUrl, block, document, everything, follow, isQuiet, lede, linked, listUrl, periodUrl, sources } from './shell.ts';
 
 export function storyPages(ctx: Ctx): void {
   const list = (ctx.store.byClass.get('story') ?? []).filter((r) => ctx.store.stories.has(r.slug));
@@ -43,7 +43,7 @@ function storyPage(ctx: Ctx, story: Story, r: R, next: R | undefined): void {
     return { area, period, html: h`<section class="block part" id="s-${p.n}" aria-labelledby="h-s-${p.n}"><h2 id="h-s-${p.n}">${p.title}</h2>${where.length ? h`<p class="small">${join(where, ' · ')}</p>` : ''}${p.picture ? picture(store, p.picture) : ''}${views}${held ? h`<p class="held small">${t(held === 1 ? 'story.heldOne' : 'story.held', held, area!.label)}</p>` : ''}${see.length ? h`<h3>${t('story.goOn')}</h3><ul class="rows">${see.map((x) => h`<li>${linked(store, x)}</li>`)}</ul>` : ''}</section>` };
   });
   const last = parts.at(-1);
-  ctx.page(r.url, document(store, { url: r.url, title: story.title, desc: story.line, ...(quiet ? { tone: quiet.tone } : {}), trail: [everything(store), { text: t('home.stories'), href: listUrl('story') }], top: h`<h1>${story.title}</h1>${lede(story.line)}` }, h`
+  ctx.page(r.url, document(store, { url: r.url, title: story.title, desc: story.line, ...(quiet ? { look: 'accounts' as const } : {}), ...(isQuiet(r) ? { tone: 'quiet' as const } : {}), trail: [everything(store), { text: t('home.stories'), href: listUrl('story') }], top: h`<h1>${story.title}</h1>${lede(story.line)}` }, h`
 <div class="block">${intro}</div>
 ${parts.map((p) => p.html)}
 <div class="block joined">${writtenLine(story.front)}</div>

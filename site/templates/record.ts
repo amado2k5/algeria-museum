@@ -15,7 +15,7 @@ import { pager } from './ledger.ts';
 import { factList, writtenAs, yearsLine } from './parts.ts';
 import { byKind, isHere, languageOf, languageUrl } from './shares.ts';
 import { still } from './still.ts';
-import { areaUrl, block, byLand, byPeriod, cite, comb, document, everything, follow, kindUrl, lede, linked, listUrl, nameLine, periodUrl, plural, rowItem, rows, SHARE_OF, shareUrl, sources, write, type Channel, type Trail, type Way } from './shell.ts';
+import { areaUrl, block, byLand, byPeriod, cite, comb, document, everything, follow, isQuiet, kindUrl, lede, linked, listUrl, nameLine, periodUrl, plural, rowItem, rows, SHARE_OF, shareUrl, sources, write, type Channel, type Trail, type Way } from './shell.ts';
 
 /** The classes whose records have a page of this kind, in the order of the lists. */
 export const RECORDS = ['place', 'monument', 'object', 'person', 'state', 'group', 'event', 'work', 'topic', 'route', 'holder', 'source'] as const;
@@ -159,11 +159,15 @@ function channelOf(id: string, title: string, text: Raw, notes: readonly number[
   return h`<section class="${level === 'h2' ? 'block' : 'reading'}" aria-labelledby="h-${id}">${head}${text}${own.length ? h`<ol class="sources" aria-label="${t('frame.sources', title)}">${own.map(line)}</ol>` : ''}</section>`;
 }
 
-/** A page of accounts: 03-information-architecture.md, section 2.25. The order is that of the frame, and the channels are equal. */
+/**
+ * A page under a frame: 03-information-architecture.md, section 2.25. The order is that of the frame, and the channels are equal. Painful
+ * history is quiet: no lists of the class, and the way out is its last line. Every other subject is a page of accounts in the usual colours.
+ */
 function framed(ctx: Ctx, v: RecordView): void {
   const { store } = ctx;
   const { r } = v;
   const f = v.frame!;
+  const quiet = isQuiet(r);
   // The sources of the tension cards go on in the numbers of the page.
   const notes = new Notes();
   v.sources.forEach((s, i) => notes.add({ id: s.id, loc: `\u0000${i}` }));
@@ -181,7 +185,7 @@ function framed(ctx: Ctx, v: RecordView): void {
   const first = f.core.text.s.replace(/<sup[\s\S]*?<\/sup>/g, '').replace(/<[^>]+>/g, ' ').replace(/&#39;|&rsquo;/g, '’').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
   const desc = /^.*?[.!?](?=\s|$)/.exec(first)?.[0] ?? first;
   const top = h`<h1>${v.title}</h1>${nameLine(r, v.forms)}${yearsLine(v.when, r)}`;
-  const lists = r.cls === 'state' ? stateLists(store, v) : connected(store, v);
+  const lists = quiet ? '' : r.cls === 'state' ? stateLists(store, v) : connected(store, v);
   const left = () => list.filter((s) => !seen.has(s.n));
   const body = h`
 ${core}
@@ -192,10 +196,11 @@ ${cardsBlock}
 ${words.length ? block('words', t('frame.words'), h`<p>${t('frame.words.line')}</p><ul class="rows">${words.map((w) => { const by = f.accounts.list.filter((a) => new RegExp(`\\b${w}`, 'i').test(a.text.s)).map((a) => a.label); return h`<li>“${w}” <span class="small">${by.length ? t('frame.words.by', by.join('; ')) : t('frame.words.none')}</span></li>`; })}</ul>`) : ''}
 ${block('cite', t('rec.cite'), h`${cite(v.citeName, r.url)}${review ? h`<p class="small">${t('frame.read', dayWords(review.date))}</p>` : ''}`)}
 ${lists}
-${writtenAs(v)}
-${left().length ? block('sources', t('frame.rest'), h`<ol class="sources">${left().map((s) => raw(sourceLine(s).s.replace('<li ', `<li value="${s.n}" `)))}</ol>`) : ''}
-${follow(waysOf(store, v))}`;
-  ctx.page(r.url, document(store, { url: r.url, title: v.fullTitle, desc, share: SHARE_OF[r.cls]!, tone: 'quiet', jsonLd: { ...v.jsonLd, description: desc }, top, trail: trailOf(store, v).map(({ n: _n, ...p }) => p) }, body), { family: 'quiet' });
+${quiet ? '' : writtenAs(v)}
+${left().length ? block('sources', t(quiet ? 'rec.sources' : 'frame.rest'), h`<ol class="sources">${left().map((s) => raw(sourceLine(s).s.replace('<li ', `<li value="${s.n}" `)))}</ol>`) : ''}
+${quiet ? h`<p class="block way-out">${v.quiet!.wayOut.text} <a href="${v.quiet!.wayOut.href}">${v.quiet!.wayOut.label}</a></p>` : follow(waysOf(store, v))}`;
+  const trail = trailOf(store, v).map(({ n: _n, ...p }) => (quiet ? { text: p.text } : p));
+  ctx.page(r.url, document(store, { url: r.url, title: v.fullTitle, desc, share: SHARE_OF[r.cls]!, look: 'accounts', ...(quiet ? { tone: 'quiet' as const } : {}), jsonLd: { ...v.jsonLd, description: desc }, top, trail }, body), { family: 'quiet' });
 }
 
 export function recordPage(ctx: Ctx, r: R): void {
@@ -211,7 +216,8 @@ ${sources(v.sources, v.citeName, r.url)}
 ${follow(waysOf(store, v))}`;
     ctx.page(r.url, document(store, { url: r.url, title: v.fullTitle, desc: v.description, ...(v.card ? { card: v.card } : {}), jsonLd: v.jsonLd, share: SHARE_OF[r.cls]!, trail: trailOf(store, v), top }, body), { family: r.cls === 'topic' ? 'work' : r.cls });
   }
-  for (const g of v.groups) if (g.rest) fullList(ctx, v, g);
+  // A quiet page has no lists, so no list goes on from it.
+  if (!isQuiet(r)) for (const g of v.groups) if (g.rest) fullList(ctx, v, g);
 }
 
 /** Who keeps the objects of this kind: the comb of the holders. */

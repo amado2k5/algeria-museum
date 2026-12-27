@@ -182,8 +182,11 @@ img, svg, video { display: block; max-width: 100%; height: auto; }
 [data-look="accounts"] .block.wide { max-width: 68rem; }
 
 /* A quiet page has neither ochre nor indigo, no comb and no movement. */
-[data-tone="quiet"]:not([data-look]) a { text-decoration: underline 1px currentcolor; }
-[data-tone="quiet"]:not([data-look]) .follow, [data-tone="quiet"]:not([data-look]) .reading { border-block-start: 1px solid var(--rule); }
+[data-tone="quiet"] a { text-decoration: underline 1px currentcolor; }
+[data-tone="quiet"] a:hover, [data-tone="quiet"] a:active { background: none; color: var(--link); text-decoration: underline 2px currentcolor; }
+[data-tone="quiet"] .trail li + li::before { content: none; }
+[data-tone="quiet"] .m-notice { border-inline-start-color: var(--rule); }
+[data-tone="quiet"] .follow, [data-tone="quiet"] .reading { border-block-start: 1px solid var(--rule); }
 
 /* A story: a hairline runs beside each part, as a channel runs beside its garden. */
 .part { border-block-start: 0; border-inline-start: 1px solid var(--rule); padding-block-start: 0; padding-inline-start: 1.2rem; }

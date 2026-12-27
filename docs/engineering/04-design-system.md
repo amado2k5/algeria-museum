@@ -267,3 +267,37 @@ frame, or with a caution flag, uses `/share.jpg`.
 - Each face of section 2 with real names, in both themes, at 320 px and at 3840 px.
 - Each movement of section 4, with and without reduced motion.
 - The contrast table against the rendered page, not only against the tokens.
+
+## 12. The land map
+
+Shares of land: the north is white, the desert is tan, and the coast is a firm line.
+
+The file `site/map-styles.json` holds these colours for both themes. The engine draws the land with them
+(order E-09, `tools/maps/build-basemap.py`), and the moving map takes the colour of its places from it
+(`03-information-architecture.md`, section 2.32). The file is final, by decision E30 of the engine; no order changes it.
+
+| What it is | Name in the file | Light | Dark |
+|---|---|---|---|
+| The ground of the page | `background` | `#FEFEFE` | `#1D2019` |
+| Bare land, in shadow | `land.shadow` | `#DDC29B` | `#1B1A2E` |
+| Bare land, flat | `land.flat` | `#F1DFC3` | `#2A2946` |
+| Bare land, in the light | `land.light` | `#FCF5EA` | `#403E63` |
+| Farmland, in shadow | `cultivated.shadow` | `#DCDFD3` | `#22271B` |
+| Farmland, flat | `cultivated.flat` | `#EAEDE3` | `#2D3324` |
+| Farmland, in the light | `cultivated.light` | `#F6F8F2` | `#3A422F` |
+| Scrub | `scrub` | `#EDE6D3` | `#2B2E36` |
+| Built land | `built` | `#C9BBA5` | `#4B4657` |
+| Wetland | `wetland` | `#CBDAD9` | `#27393F` |
+| Shallow water | `water_shallow` | `#A9BEDA` | `#24447C` |
+| Deep water | `water_deep` | `#D3DEEC` | `#122C58` |
+| Rivers | `river_line` | `#7F9FCB` | `#4560A6` |
+| Canals | `canal_line` | `#A9BEDA` | `#2A3F73` |
+| The coast | `coast_line` | `#1F1B16` | `#F3EEE2` |
+| A place on the map | `point` | `#1F4E8C` | `#F3EEE2` |
+| Strength of scrub, a share of 1 | `scrub_strength` | 0.6 | 0.6 |
+| Strength of built land, a share of 1 | `built_strength` | 0.8 | 0.8 |
+| Strength of the coast, a share of 1 | `coast_strength` | 0.7 | 0.4 |
+| Strength of the relief on farmland, a share of 1 | `relief_on_cultivated` | 0.5 | 0.5 |
+
+- A place has at least 3 to 1 against every layer of the land, the shadows included.
+- The picture of the land holds no border and no name.

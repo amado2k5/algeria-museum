@@ -708,10 +708,10 @@ button that stays hidden until its script runs.
 ### 2.25 A quiet page, at the address of its record
 
 - **For:** painful history, and every other subject under a frame.
-- **Two tones, one order.** The kinds A, B and C of the frames, and the page on the remains returned from Paris,
-  have `data-tone="quiet"`: no ochre, no indigo, no comb, no movement, no picture as decoration. The kinds D, E, F
-  and the other pages of kind G have the same blocks in the same order, with the usual colours. This document calls
-  them pages of accounts.
+- **Two tones, one order.** The kinds A, B and C of the frames, and the page on the remains returned from Paris
+  (`QUIET_PAGES` in `site/templates/shell.ts` holds its id), have `data-tone="quiet"`: no ochre, no indigo, no comb,
+  no movement, no picture as decoration. The kinds D, E, F and the other pages of kind G have the same blocks in the
+  same order, with the usual colours. This document calls them pages of accounts.
 - **Blocks:**
   1. the channel to this page, in words, without counts;
   2. title, date and place, and the name line;
@@ -898,13 +898,25 @@ button that stays hidden until its script runs.
   6. "Follow the channel": the lands.
 - **Data:** the map reader and the tiles of the engine; `areaView` (`units`, `total`); the still drawing in the
   frame of `museum.json`.
+- **The moving map** is the engine's part of order E-15: `site/kit/atlas.ts` prints its element, and
+  `site/scripts/atlas.js` fills it, with the colours of `site/map-styles.json` (`04-design-system.md`, section 12).
+  The still map and the lists stand first, and the page is complete with them. The script lays the moving map over the
+  still one only when the tiles, the index and the points are there. Nothing is asked of another host.
+- **Its files.** The index is `/map/index.json`: `{ "frame", "tiles": { "light", "dark" }, "first", "files": [{
+  "file", "box", "group" }], "groups", "notes", "credits" }`. A point is `[lat, lon, id, name, group, step 1 to 3,
+  rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
+  cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
+  of `ingest/maps.json` names.
+- **Its address** is `#<zoom>/<lat>/<lon>`.
+- **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
+  date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `flags`, `area`, `label`.
-- **A point** has the colour of the text, whatever its class. A doubtful point is not drawn. A rough one has an open
-  ring.
+- **A point** has one colour, whatever its class: `point` of `site/map-styles.json`. A doubtful point is not drawn.
+  The moving map holds only sure positions; on a still drawing a rough one has an open ring.
 - **Borders** are off at first. No line is drawn as settled where a frame of kind B holds.
 - **A record under a frame** has its point and its title, with no picture.
-- **Without scripts:** blocks 1, 3, 4, 5 and 6, and the line "The moving map needs scripts. The lands below lead to
-  every place."
+- **Without scripts:** the still drawing of the whole country in block 2, the other blocks, and the line "The moving
+  map needs scripts. The lands below lead to every place."
 - **Three states of `data-fills="map"`:**
   - an answer: "<n> places in this view. Choose a point to read its name.";
   - an empty answer: "No place with a known position lies in this view.", with the button "Back to the whole

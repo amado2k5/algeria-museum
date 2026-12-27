@@ -6,6 +6,7 @@ import type { Ctx, PageInfo } from '#engine/site/kit/museum.ts';
 import { cites, name, sourceLine } from '#engine/site/kit/parts.ts';
 import type { NameRow, Row, SourceRow } from '#engine/site/kit/views.ts';
 import { hasPage } from '#engine/site/lib/floor.ts';
+import { frameOf } from '#engine/site/lib/frames.ts';
 import { h, join, num, raw, type Raw } from '#engine/site/lib/html.ts';
 import { capital } from '#engine/site/lib/labels.ts';
 import { dataTermsLine, textLicence } from '#engine/site/lib/licence.ts';
@@ -145,12 +146,26 @@ const FOOT = [
   ['foot.use', [['about.cite.title', '/about/cite/'], ['about.accessibility.title', '/about/accessibility/'], ['about.privacy.title', '/about/privacy/'], ['about.colophon.title', '/about/colophon/']]],
 ] as const;
 
+/**
+ * The quiet pages (03-information-architecture.md, section 2.25): the frames of the kinds A, B and C, and the page on the remains returned
+ * from Paris, whose frame is of kind G: the order that makes that page writes its id into QUIET_PAGES. Every other page under a frame has the
+ * usual colours.
+ */
+const QUIET_KINDS: ReadonlySet<string> = new Set(['A', 'B', 'C']);
+const QUIET_PAGES: ReadonlySet<string> = new Set<string>([]);
+export function isQuiet(r: Pick<R, 'id'>): boolean {
+  const frame = frameOf(r.id);
+  return frame !== undefined && (QUIET_KINDS.has(frame.kind) || QUIET_PAGES.has(r.id));
+}
+
 export type PageOpts = HeadOpts & {
   /** The page for the styles: "home" and "search" have the field in their own text. */
   page?: 'home' | 'search';
   share?: Share;
   trail?: Trail; top: Raw | '';
   scripts?: readonly string[];
+  /** A page of accounts has a wider place for its channels. A quiet page has no colour, no comb and no movement. */
+  look?: 'accounts';
   tone?: 'quiet';
 };
 
@@ -167,7 +182,7 @@ ${head(LOOK, { early: ['/assets/theme.js'], ...o })}
 <header class="site-head"><a class="home" href="/">${title}</a>
 <nav class="words" aria-label="${t('nav.label')}"><ul>${SHARES.slice(0, 5).map((s) => h`<li><a href="${shareUrl(s)}"${o.share === s ? raw(' aria-current="page"') : ''}>${t(`share.${s}`)}</a></li>`)}</ul></nav>
 <div class="ask-top">${field('find-top')}<a class="find-link" href="/search/">${t('find.button')}</a></div></header>
-<main id="main" tabindex="-1"${o.tone ? raw(` data-tone="${o.tone}" data-look="accounts"`) : ''}>
+<main id="main" tabindex="-1"${o.tone ? raw(` data-tone="${o.tone}"`) : ''}${o.look ? raw(` data-look="${o.look}"`) : ''}>
 <div class="lead">${trail(o.trail ?? [])}${o.top}</div>
 ${body}
 </main>
