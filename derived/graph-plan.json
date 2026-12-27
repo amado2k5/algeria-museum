@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "algeria",
- "rev": "4b892039df78ca0c",
+ "rev": "55ab1f0685fd4b3b",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,16 +11,16 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 71,
- "nodes": 35,
- "relationships": 48,
+ "records": 74,
+ "nodes": 38,
+ "relationships": 49,
  "used_percent": {
   "nodes": 0.02,
   "relationships": 0.01
  },
  "labels": {
   "Area": 7,
-  "Event": 1,
+  "Event": 4,
   "Holder": 2,
   "Monument": 1,
   "Object": 3,
@@ -43,7 +43,7 @@
   "MEMBER_OF": 8,
   "MINTED_AT": 1,
   "NEAR": 1,
-  "OCCURRED_AT": 1,
+  "OCCURRED_AT": 2,
   "REACHED": 1,
   "RULER_OF": 8,
   "SEAT_AT": 1,
@@ -53,8 +53,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 32,
-   "loaded": 32,
+   "records": 35,
+   "loaded": 35,
    "left_out": 0
   },
   {

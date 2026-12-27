@@ -11,7 +11,13 @@
 /channel/
 /ledger/
 /ledger/event/
+/ledger/event/b/
 /ledger/event/f/
+/ledger/event/k/
+/ledger/event/kind/event/
+/ledger/event/kind/founding/
+/ledger/event/kind/treaty/
+/ledger/event/s/
 /ledger/group/
 /ledger/holder/
 /ledger/holder/l/
