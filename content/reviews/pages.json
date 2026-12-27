@@ -2,6 +2,60 @@
  "v": 1,
  "reviewed": [
   {
+   "id": "event/border-treaty-of-1972",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "f6494d09b5c2b048a21de6af6f52c56eac6c09e73d711432c2a3e875f412cfc8",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Sources read: Barona Castañeda 2015, the UN list, Lamrani, Africa Eye, official journal of 1973 pages 546 to 548, UN entry 38587, Lan (parts cited), Saddiki, Cascon.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/may-and-june-1945",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "01f7b1f96248b1f9686f16d9c3efacbca81dd9a94baced8408af8974fbc555c3",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read in saved copies: Peyroulou 2008 whole, Peyroulou's chapter to paragraph 43, Texier, Remaoun to paragraph 14, the message of 7 May 2026, the French statement of 8 May 2026.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "event/skulls-returned-in-2020",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "c434bee69859c609fc3812d2818b22e998162f7daae5caf0c66e009aba1792cf",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read in saved copies: Rausch 2023, Histoire coloniale, TSA 2018, answer 10652, the Senate 2022, the presidency 2022, law 26-10 articles 4 and 12, Express DZ.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
    "id": "state/rustamids",
    "reader": "Claude Sonnet 5.6, reader A",
    "date": "2026-12-27",
@@ -14,6 +68,24 @@
     "pictures": "no-picture"
    },
    "note": "Before: read c3d1676 and the changes at 1fdcc8c against local copies of the cited sources. Now: compared the working copy with 1fdcc8c; one sentence on al-Bakri's date changed.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/how-many-died-in-may-and-june-1945",
+   "reader": "Claude Opus 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "3e2a27eb2b28ece1a1a3c94b6066c7214f3ce3de5e3a3d48e04712ce78eeba13",
+   "answers": {
+    "left_out": "gap-stated",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Read in saved copies: Peyroulou 2008 whole, Texier paragraph 1, Remaoun paragraph 1, the message of 7 May 2026 and the French statement of 8 May 2026.",
    "second": {
     "reader": "Claude Opus 5.6, reader B",
     "date": "2026-12-27"

@@ -291,6 +291,418 @@
      "French"
     ]
    ]
+  },
+  {
+   "id": "source/peyroulou-setif-guelma-2008",
+   "kind": "article",
+   "label": "Jean-Pierre Peyroulou, “Setif and Guelma (May 1945)” (2008)",
+   "desc": "A study in the online encyclopedia Mass Violence and Resistance of Sciences Po, of 26 March 2008; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/setif-and-guelma-may-1945/",
+   "publisher": "Sciences Po",
+   "facts": [
+    [
+     "author",
+     "Jean-Pierre Peyroulou"
+    ],
+    [
+     "year",
+     "2008"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/texier-planche-review-2007",
+   "kind": "article",
+   "label": "Nicolas Texier, review of Jean-Louis Planche, “Sétif 1945” (2007)",
+   "desc": "A review in the Revue historique des armées, number 246; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/rha/2733",
+   "publisher": "Revue historique des armées",
+   "facts": [
+    [
+     "author",
+     "Nicolas Texier"
+    ],
+    [
+     "year",
+     "2007"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/remaoun-insaniyat-2020",
+   "kind": "article",
+   "label": "Hassan Remaoun, review of a book on May 1945 (2020)",
+   "desc": "A review in the journal Insaniyat, number 89, pages 99 to 106; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/insaniyat/24120",
+   "publisher": "Insaniyat",
+   "facts": [
+    [
+     "author",
+     "Hassan Remaoun"
+    ],
+    [
+     "year",
+     "2020"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/elysee-setif-2026",
+   "kind": "web-page",
+   "label": "Presidency of France, statement of 8 May 2026 on Sétif, Guelma and Kherrata",
+   "desc": "The statement on the visit of a minister to Sétif; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/05/08/le-president-de-la-republique-a-charge-la-ministre-deleguee-aupres-de-la-ministre-des-armees-et-des-anciens-combattants-mme-alice-rufo-de-se-rendre-en-algerie-ce-8-mai",
+   "publisher": "Presidency of the French Republic",
+   "facts": [
+    [
+     "author",
+     "Presidency of the French Republic"
+    ],
+    [
+     "date",
+     "8 May 2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/tebboune-message-2026",
+   "kind": "web-page",
+   "label": "President of Algeria, message of 7 May 2026 for the National Day of Memory",
+   "desc": "The message as the state news agency Algérie Presse Service prints it in French; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://fr.allafrica.com/stories/202605080055.html",
+   "publisher": "Algérie Presse Service",
+   "facts": [
+    [
+     "author",
+     "Presidency of Algeria"
+    ],
+    [
+     "date",
+     "7 May 2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/david-skulls-tsa-2018",
+   "kind": "article",
+   "label": "Statement of Bruno David, president of the National Museum of Natural History in Paris, on the skulls from Algeria",
+   "desc": "The words of the president of the museum to Agence France-Presse, as the Algerian newspaper TSA printed them; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.tsa-algerie.com/une-liste-de-41-cranes-identifies-provenant-dalgerie-transmise-a-lelysee/",
+   "publisher": "TSA",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/rausch-cranes-2023",
+   "kind": "article",
+   "label": "Sahra Rausch, “Les crânes oubliés ?” (2023)",
+   "desc": "A study in the journal Hypothèses, 2023, number 24, pages 143 to 153; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://shs.cairn.info/revue-hypotheses-2023-1-page-143?lang=fr",
+   "publisher": "Hypothèses",
+   "facts": [
+    [
+     "author",
+     "Sahra Rausch"
+    ],
+    [
+     "year",
+     "2023"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/histoirecoloniale-restes-2025",
+   "kind": "web-page",
+   "label": "Histoire coloniale et postcoloniale, page on the return of human remains by France",
+   "desc": "A page of an association of historians on the skulls from Algeria, with its articles since 2011; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://histoirecoloniale.net/les-articles-de-notre-site-sur-la-question-des-restitutions-depuis-2011/",
+   "publisher": "Histoire coloniale et postcoloniale",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/assemblee-answer-10652-2018",
+   "kind": "document",
+   "label": "Answer of the foreign ministry of France to question 10652 (2018)",
+   "desc": "The answer to a member of parliament, printed in the official journal of 28 August 2018, page 7622; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://questions.assemblee-nationale.fr/q15/15-10652QE.htm",
+   "publisher": "National Assembly of France",
+   "facts": [
+    [
+     "author",
+     "Ministry for Europe and Foreign Affairs of France"
+    ],
+    [
+     "year",
+     "2018"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/senat-answer-skulls-2022",
+   "kind": "document",
+   "label": "Answer of the culture minister of France in the Senate on the skulls from Algeria (2022)",
+   "desc": "The minutes of 26 October 2022, printed in the official journal of 27 October 2022, page 4297; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.senat.fr/questions/base/2022/qSEQ22100060G.html",
+   "publisher": "Senate of France",
+   "facts": [
+    [
+     "author",
+     "Ministry of Culture of France"
+    ],
+    [
+     "year",
+     "2022"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/elysee-memory-2022",
+   "kind": "web-page",
+   "label": "Presidency of France, statement of 17 October 2022 on the memory of colonisation and of the war in Algeria",
+   "desc": "The statement lists what the presidency has done since 2017; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.elysee.fr/emmanuel-macron/2022/10/17/memoire-de-la-colonisation-et-de-la-guerre-dalgerie",
+   "publisher": "Presidency of the French Republic",
+   "facts": [
+    [
+     "author",
+     "Presidency of the French Republic"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/algeria-law-26-10",
+   "kind": "document",
+   "label": "Law no. 26-10 of Algeria on French rule in Algeria (2026)",
+   "desc": "The law of 12 May 2026 in the French edition of the official journal, number 37 of 20 May 2026, pages 4 to 6; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026037.pdf",
+   "publisher": "Official Journal of the Algerian Republic",
+   "facts": [
+    [
+     "year",
+     "2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/expressdz-burial-2020",
+   "kind": "article",
+   "label": "Express DZ, report on the burial at El-Alia (2020)",
+   "desc": "A report of 5 July 2020 with the words of the minister at the grave; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.expressdz.dz/2020/07/05/les-cranes-des-24-chefs-de-la-resistance-populaire-inhumes-au-carre-des-martyrs-en-presence-de-tebboune/",
+   "publisher": "Express DZ",
+   "facts": [
+    [
+     "year",
+     "2020"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/border-convention-1972",
+   "kind": "document",
+   "label": "Convention on the line of the border between Morocco and Algeria, signed at Rabat on 15 June 1972, French text",
+   "desc": "The convention, with the declaration of Rabat, the convention on the mine of Gara Djebilet and the ordinance of 17 May 1973, in the French edition of the Official Journal of Algeria, number 48 of 15 June 1973, pages 546 to 548; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.joradp.dz/FTP/jo-francais/1973/F1973048.pdf",
+   "publisher": "Official Journal of the Algerian Republic",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/untc-38587",
+   "kind": "web-page",
+   "label": "Entry 38587 of the United Nations Treaty Collection",
+   "desc": "The entry of the convention of 15 June 1972 in the register of treaties of the United Nations; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028008240b",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/lan-maghrebi-brothers-2025",
+   "kind": "article",
+   "label": "Yu Lan, “Discord between ‘Maghrebi brothers’” (2025)",
+   "desc": "A study of the relations of Morocco and Algeria from 1962 to 1964, in the Journal of North African Studies; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/13629387.2025.2505875",
+   "publisher": "Journal of North African Studies",
+   "facts": [
+    [
+     "author",
+     "Yu Lan"
+    ],
+    [
+     "year",
+     "2025"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/saddiki-border-walls",
+   "kind": "article",
+   "label": "Said Saddiki, “Border walls in a regional context: The case of Morocco and Algeria”",
+   "desc": "A chapter of the volume Borders and Border Walls; its introduction, pages 106 and 107, was read for its facts on the site ebrary.net, which is linked, because the address of the publisher did not open",
+   "lic": "read-only",
+   "url": "https://ebrary.net/244600/geography/border_walls_regional_context_case_morocco_algeria",
+   "publisher": "Routledge",
+   "facts": [
+    [
+     "author",
+     "Said Saddiki"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/cascon-algeria-morocco",
+   "kind": "web-page",
+   "label": "Lincoln P. Bloomfield and Allen Moulton, Cascon Case ALM: Algeria-Morocco 1962–72",
+   "desc": "A page of a study of conflicts at the Massachusetts Institute of Technology; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://web.mit.edu/cascon/cases/case_alm.html",
+   "publisher": "Massachusetts Institute of Technology",
+   "facts": [
+    [
+     "author",
+     "Lincoln P. Bloomfield and Allen Moulton"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/peyroulou-martyrologe",
+   "kind": "article",
+   "label": "Jean-Pierre Peyroulou, “Les métamorphoses du martyrologe algérien du 8 mai 1945”",
+   "desc": "A chapter on what became of the names of the dead of Guelma and of the claims of their families, in the volume Autour des morts de guerre",
+   "lic": "read-only",
+   "url": "https://books.openedition.org/psorbonne/850",
+   "publisher": "Éditions de la Sorbonne",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/lamrani-sand-war-2026",
+   "kind": "article",
+   "label": "Salim Lamrani, “La Guerre des sables de 1963” (2026)",
+   "desc": "A study of the war of 1963 between Morocco and Algeria and of the help of Cuba, in the journal Études caribéennes",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/etudescaribeennes/38115",
+   "publisher": "Études caribéennes",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/africa-eye-expelled-2025",
+   "kind": "web-page",
+   "label": "Africa Eye, report on the families expelled from Algeria in 1975 (2025)",
+   "desc": "A report of 8 December 2025 on the statement of an association of families of Moroccan origin who were expelled from Algeria",
+   "lic": "read-only",
+   "url": "https://africa-eye.com/fr/2025/12/08/50-ans-apres-lexpulsion-de-1975-des-familles-marocaines-reclament-justice-et-restitution-des-biens/",
+   "publisher": "Africa Eye",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/barona-sahara-memories-2015",
+   "kind": "article",
+   "label": "Claudia Barona Castañeda, “Mémoires d’une résistance, l’autre histoire du Sahara occidental” (2015)",
+   "desc": "A study made of talks with Sahrawis in Western Sahara, in the camps near Tindouf and in exile, in the journal Les Cahiers d’EMAM; its text is under a Creative Commons licence, and it was read and is cited, not copied",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/emam/852",
+   "publisher": "Les Cahiers d’EMAM",
+   "terms": "All rights reserved. Read and cited, not copied."
+  },
+  {
+   "id": "source/un-non-self-governing",
+   "kind": "web-page",
+   "label": "United Nations, Non-Self-Governing Territories",
+   "desc": "The list of the United Nations of the territories whose people do not yet govern themselves",
+   "lic": "read-only",
+   "url": "https://www.un.org/dppa/decolonization/en/nsgt",
+   "publisher": "United Nations",
+   "terms": "All rights reserved. Read and cited, not copied."
   }
  ]
 }

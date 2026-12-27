@@ -21,7 +21,10 @@ import { areaUrl, block, byLand, byPeriod, cite, comb, document, everything, fol
 export const RECORDS = ['place', 'monument', 'object', 'person', 'state', 'group', 'event', 'work', 'topic', 'route', 'holder', 'source'] as const;
 
 /** The tension cards of each page of accounts. A card waits for its second reader, as its page does. */
-const CARDS: Readonly<Record<string, readonly string[]>> = { 'state/rustamids': ['were-the-ibadis-kharijites'] };
+const CARDS: Readonly<Record<string, readonly string[]>> = {
+  'state/rustamids': ['were-the-ibadis-kharijites'],
+  'event/may-and-june-1945': ['how-many-died-in-may-and-june-1945'],
+};
 
 const fact = (r: R | undefined, key: string): string => String(r?.facts?.find((f) => f.k === key)?.v ?? '');
 const to = (store: Store, r: R, edge: string): R[] => (r.rel ?? []).filter((e) => e[0] === edge).map((e) => store.byId.get(e[1])).filter((x): x is R => Boolean(x));

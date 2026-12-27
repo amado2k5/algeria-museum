@@ -1,5 +1,5 @@
 {
- "about": "The labels and the frames of The Share (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as it names a holder in full; the label of a community's own account is added with the page of that community, in the name that the community uses, and the label of a court with the page that needs it. `frames` holds one frame so far: the row on the Ibadis of Tahert, Sedrata and the M'zab, kind F, for the page of the Rustamid imams of Tahert.",
+ "about": "The labels and the frames of The Share (docs/engineering/05-editorial-frames.md). `labels` is the closed list of section 1 of that document, as far as it names a holder in full; the label of a community's own account is added with the page of that community, in the name that the community uses, and the label of a court with the page that needs it. `frames` holds one entry for each framed page: its row of section 2, its kind, and its labels in their order.",
  "labels": [
   "Academic consensus",
   "Academic debate",
@@ -17,7 +17,8 @@
   "As Ibadi tradition tells it",
   "As Sufi tradition tells it",
   "As Jewish tradition tells it",
-  "As Christian tradition tells it"
+  "As Christian tradition tells it",
+  "The Sahrawis' own account"
  ],
  "frames": {
   "state/rustamids": {
@@ -34,6 +35,56 @@
     "heretics"
    ],
    "way_out": "place/tahert"
+  },
+  "event/may-and-june-1945": {
+   "frame": "may-and-june-1945",
+   "kind": "A",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Algeria",
+    "Official position of France"
+   ],
+   "left_to_others": [
+    "events",
+    "riots",
+    "massacre",
+    "genocide"
+   ],
+   "way_out": "area/high-plateaux"
+  },
+  "event/skulls-returned-in-2020": {
+   "frame": "skulls-returned-in-2020",
+   "kind": "G",
+   "labels": [
+    "Academic debate",
+    "Official position of Algeria",
+    "Official position of France"
+   ],
+   "left_to_others": [
+    "gift",
+    "collected",
+    "anthropological specimens"
+   ],
+   "way_out": "area/saharan-atlas-and-northern-oases"
+  },
+  "event/border-treaty-of-1972": {
+   "frame": "border-with-morocco",
+   "kind": "B",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Algeria",
+    "Official position of Morocco",
+    "The Sahrawis' own account"
+   ],
+   "left_to_others": [
+    "Moroccan Sahara",
+    "occupied territories",
+    "separatists",
+    "the last colony"
+   ],
+   "way_out": "area/saharan-atlas-and-northern-oases"
   }
  }
 }
