@@ -183,8 +183,7 @@ Running text (step 0) grows with the width of the screen, and every other size g
 - The caption that says where a thing is kept: "Holder: <holder>, <city>". It never has "From here." before it.
 - The footer has this museum's own words: "How the shares are counted", "Sources and licences", "Open data".
 - The page on how this museum was made has the title "Who made this museum" and stands at `/about/colophon/`.
-- Which border lines the map draws is an open choice until the map data is in. Until then the map draws none and
-  shows its note.
+- No map draws a border line (decision E30 of the engine). The note on borders stands under the map.
 
 ## 4. Motion
 

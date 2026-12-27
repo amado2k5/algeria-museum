@@ -216,18 +216,20 @@ button that stays hidden until its script runs.
 - **Blocks:**
   1. title;
   2. the comb by land;
-  3. a table: the land, its share of the records, its share of the country's area, its share of the country's
-     people, each with its source;
+  3. a table: the land and its share of the records; then its share of the country's area and of the country's people,
+     each with its sources and its year, where the records of the provinces give them;
   4. the lands as a list, each with one sentence and its provinces;
   5. neighbouring lands, where a period reaches over the border;
   6. "On the map", a link to `/map/`;
   7. the sources of the table;
   8. "Follow the channel".
 - **Data:** `areaView` for each land, `store.areas`, `sourceRows`, `cites`.
-- **Fields:** `area` of each record; on the record of the land, the facts `area_share` and `population_share` with
-  their source and year.
+- **Fields:** `area` of each record. The record of a land holds only its name, its sentence, its order and its
+  provinces, so it has no such fact. The page takes the two shares from the records of the provinces: it adds up their
+  facts on area, and on the people in one census year, each with its source.
 - **Without scripts:** the same page. **Three states:** none.
-- **An empty cell** of the table says "No source yet".
+- **A share is left out,** with its whole column, until every province of the country has the fact with a source. A
+  sum over some of the provinces is never printed.
 - **Title:** "Lands". **Description:** "The lands of Algeria, each as wide as its share of the records of this
   museum."
 - **Card:** `/share.jpg`. **Family:** `share-land`.
@@ -350,7 +352,8 @@ button that stays hidden until its script runs.
   2. title and name line;
   3. one sentence;
   4. the comb of the land by period;
-  5. "Beside the records": its share of the country's area and people, with sources;
+  5. "Beside the records": its share of the country's area and people, with sources, by the rule of 2.3; without them
+     the block is left out;
   6. the account;
   7. the lead picture;
   8. provinces and places;
@@ -891,8 +894,8 @@ button that stays hidden until its script runs.
 - **Blocks:**
   1. title;
   2. the map;
-  3. "What the map does not say": the date and the source of each border that a visitor can turn on, and the note on
-     Western Sahara in the words of the frame;
+  3. "What the map does not say": the sentence that the map draws no border line, and the note on Western Sahara in
+     the words of the frame;
   4. the lands as a list, each with its still drawing and its count;
   5. sources of the map;
   6. "Follow the channel": the lands.
@@ -913,7 +916,7 @@ button that stays hidden until its script runs.
 - **Fields:** `geo`, `geop`, `flags`, `area`, `label`.
 - **A point** has one colour, whatever its class: `point` of `site/map-styles.json`. A doubtful point is not drawn.
   The moving map holds only sure positions; on a still drawing a rough one has an open ring.
-- **Borders** are off at first. No line is drawn as settled where a frame of kind B holds.
+- **Borders:** no map draws a border line (decision E30 of the engine).
 - **A record under a frame** has its point and its title, with no picture.
 - **Without scripts:** the still drawing of the whole country in block 2, the other blocks, and the line "The moving
   map needs scripts. The lands below lead to every place."
@@ -1141,7 +1144,8 @@ Every figure is read from the data when the museum is built. None is typed. The 
 A share in words is its count divided by the count of its comb, in whole parts of a hundred. A share under one part
 says "less than 1 in every hundred".
 
-The share of the country's area and people is not a figure of the museum. It is a fact with a source.
+The share of the country's area and people is not a figure of the museum. It is added up from the facts of the
+provinces, each with its source.
 
 ## 7. What waits for the material
 
@@ -1149,7 +1153,6 @@ The share of the country's area and people is not a figure of the museum. It is 
 |---|---|
 | The exact lands, and which province belongs to which: from the gazetteer | 1, 3, 10, 12, 13, 32 |
 | The first channels of the home comb: when the first import is counted | 1 |
-| Which border lines there are, each with its date and source; until then the map draws none and shows its note | 32 |
 | How much the museum holds of each land, the Sahara included: when the import is counted | 1, 3, 10, 12 |
 | The least width of a channel: when the counts are known | every page with a comb except 5 |
 | Which Libyco-Berber inscriptions have a text that can be set in letters: from the first import | 16, 22 |

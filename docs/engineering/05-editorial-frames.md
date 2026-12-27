@@ -23,10 +23,11 @@ The closed list for `schema/perspectives.json`:
   Tunisia, Mali, Libya, where that state has published one on the subject
 - `Finding of <body>`: the UN General Assembly and Security Council; the UN Human Rights Committee; the UN working
   group on disappearances; a French or an Algerian court, named; a commission of inquiry, named
-- `<Community>'s own account`: Kabyle, Chaoui, Mozabite, Tuareg, the Arabs of a named region, the Black Algerians of
-  the oases, Jewish, the Europeans of Algeria, the families of the harkis, the fighters of the war of independence
-  and their families, the families of the disappeared and of the victims of the 1990s, Sahrawi (for the camps at
-  Tindouf), the Algerians in France
+- `<Community>'s own account`: the Ibadis ("The Ibadis' own account"), the Chaamba ("The Chaamba's own account"),
+  Kabyle, Chaoui, Mozabite, Tuareg, the Arabs of a named region, the Black Algerians of the oases, Jewish, the
+  Europeans of Algeria, the families of the harkis, the fighters of the war of independence and their families, the
+  families of the disappeared and of the victims of the 1990s, Sahrawi (for the camps at Tindouf), the Algerians in
+  France
 - `As <tradition> tells it`: Sunni (Maliki), Ibadi, Sufi, Jewish, Christian tradition, and the tradition of a named
   people
 
@@ -117,7 +118,7 @@ that followed are not named.
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|

@@ -85,7 +85,8 @@ is set in `schema/periods.json` by work order; no page states a date from this t
   districts, towns and villages, read from the data. **The whole country is told, the Sahara included** (founder's
   decision).
 - The comb of the lands shows each land as wide as its share of the records. Beside it, in words, stands each land's
-  share of the country's area and of its people today, from cited sources, so that a visitor can compare.
+  share of the country's area and of its people, added up from the cited facts of its provinces, so that a visitor can
+  compare. Until every province has such a fact, the comparison is left out.
 - Neighbouring lands appear where a period reaches over today's border: Tunisia and Tripolitania, Morocco, al-Andalus,
   the Sahel, Marseille and Paris. A subject whose home is a sister museum gets the link there.
 - **Who holds this?** Every object says where it is kept, in the line "Holder: <holder>, <city>", with the
@@ -150,7 +151,6 @@ Tifinagh name plate as a mark.
 - The exact lands and which province belongs to which: fixed from the gazetteer.
 - How much the museum holds of each land, the Sahara included: shown by the comb when the first import is counted.
 - The first channels of the home comb: fixed when the first import is counted.
-- Which border lines the map can draw, each with its date and source: decided from the first import.
 - The least width of a channel: set when the counts are known.
 - Which Libyco-Berber inscriptions have a text that can be set in letters: decided from the first import.
 - The slice below has no harvested picture. The harvest requests for it are sent to the ground-work session.
