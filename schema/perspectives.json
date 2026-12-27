@@ -51,6 +51,21 @@
     "genocide"
    ],
    "way_out": "area/high-plateaux"
+  },
+  "event/skulls-returned-in-2020": {
+   "frame": "skulls-returned-in-2020",
+   "kind": "G",
+   "labels": [
+    "Academic debate",
+    "Official position of Algeria",
+    "Official position of France"
+   ],
+   "left_to_others": [
+    "gift",
+    "collected",
+    "anthropological specimens"
+   ],
+   "way_out": "area/saharan-atlas-and-northern-oases"
   }
  }
 }

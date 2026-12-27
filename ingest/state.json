@@ -4,6 +4,7 @@
  "shards": {
   "schema": "base",
   "selected-first": "first-records",
+  "selected-taken": "taken",
   "selected-violence": "violence"
  },
  "heirs": {},

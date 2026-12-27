@@ -406,6 +406,162 @@
      "French"
     ]
    ]
+  },
+  {
+   "id": "source/david-skulls-tsa-2018",
+   "kind": "article",
+   "label": "Statement of Bruno David, president of the National Museum of Natural History in Paris, on the skulls from Algeria",
+   "desc": "The words of the president of the museum to Agence France-Presse, as the Algerian newspaper TSA printed them; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.tsa-algerie.com/une-liste-de-41-cranes-identifies-provenant-dalgerie-transmise-a-lelysee/",
+   "publisher": "TSA",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/rausch-cranes-2023",
+   "kind": "article",
+   "label": "Sahra Rausch, “Les crânes oubliés ?” (2023)",
+   "desc": "A study in the journal Hypothèses, 2023, number 24, pages 143 to 153; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://shs.cairn.info/revue-hypotheses-2023-1-page-143?lang=fr",
+   "publisher": "Hypothèses",
+   "facts": [
+    [
+     "author",
+     "Sahra Rausch"
+    ],
+    [
+     "year",
+     "2023"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/histoirecoloniale-restes-2025",
+   "kind": "web-page",
+   "label": "Histoire coloniale et postcoloniale, page on the return of human remains by France",
+   "desc": "A page of an association of historians on the skulls from Algeria, with its articles since 2011; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://histoirecoloniale.net/les-articles-de-notre-site-sur-la-question-des-restitutions-depuis-2011/",
+   "publisher": "Histoire coloniale et postcoloniale",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/assemblee-answer-10652-2018",
+   "kind": "document",
+   "label": "Answer of the foreign ministry of France to question 10652 (2018)",
+   "desc": "The answer to a member of parliament, printed in the official journal of 28 August 2018, page 7622; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://questions.assemblee-nationale.fr/q15/15-10652QE.htm",
+   "publisher": "National Assembly of France",
+   "facts": [
+    [
+     "author",
+     "Ministry for Europe and Foreign Affairs of France"
+    ],
+    [
+     "year",
+     "2018"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/senat-answer-skulls-2022",
+   "kind": "document",
+   "label": "Answer of the culture minister of France in the Senate on the skulls from Algeria (2022)",
+   "desc": "The minutes of 26 October 2022, printed in the official journal of 27 October 2022, page 4297; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.senat.fr/questions/base/2022/qSEQ22100060G.html",
+   "publisher": "Senate of France",
+   "facts": [
+    [
+     "author",
+     "Ministry of Culture of France"
+    ],
+    [
+     "year",
+     "2022"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/elysee-memory-2022",
+   "kind": "web-page",
+   "label": "Presidency of France, statement of 17 October 2022 on the memory of colonisation and of the war in Algeria",
+   "desc": "The statement lists what the presidency has done since 2017; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.elysee.fr/emmanuel-macron/2022/10/17/memoire-de-la-colonisation-et-de-la-guerre-dalgerie",
+   "publisher": "Presidency of the French Republic",
+   "facts": [
+    [
+     "author",
+     "Presidency of the French Republic"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/algeria-law-26-10",
+   "kind": "document",
+   "label": "Law no. 26-10 of Algeria on French rule in Algeria (2026)",
+   "desc": "The law of 12 May 2026 in the French edition of the official journal, number 37 of 20 May 2026, pages 4 to 6; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026037.pdf",
+   "publisher": "Official Journal of the Algerian Republic",
+   "facts": [
+    [
+     "year",
+     "2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/expressdz-burial-2020",
+   "kind": "article",
+   "label": "Express DZ, report on the burial at El-Alia (2020)",
+   "desc": "A report of 5 July 2020 with the words of the minister at the grave; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.expressdz.dz/2020/07/05/les-cranes-des-24-chefs-de-la-resistance-populaire-inhumes-au-carre-des-martyrs-en-presence-de-tebboune/",
+   "publisher": "Express DZ",
+   "facts": [
+    [
+     "year",
+     "2020"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
   }
  ]
 }

@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "about": "The record of order A-55 that the page on the skulls returned in 2020 needs.",
+ "by": "Claude Opus 5.6",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "event/skulls-returned-in-2020",
+   "kind": "event",
+   "label": "The skulls returned from Paris in July 2020",
+   "imp": 2,
+   "desc": "Skulls from Algeria that a museum in Paris had kept since the nineteenth century came back to Algiers and were buried.",
+   "tie": "The 24 skulls were buried in the cemetery of El-Alia in Algiers.",
+   "start": {
+    "y": 2020,
+    "m": 7,
+    "d": 3,
+    "s": 0
+   },
+   "flags": [
+    "contested"
+   ],
+   "x": {
+    "frame": "skulls-returned-in-2020",
+    "s": {
+     "desc": 1,
+     "tie": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/rausch-cranes-2023",
+     "loc": "the study"
+    },
+    {
+     "id": "source/histoirecoloniale-restes-2025",
+     "loc": "the page"
+    },
+    {
+     "id": "source/david-skulls-tsa-2018",
+     "loc": "the article"
+    },
+    {
+     "id": "source/assemblee-answer-10652-2018",
+     "loc": "the answer"
+    },
+    {
+     "id": "source/senat-answer-skulls-2022",
+     "loc": "the answer"
+    },
+    {
+     "id": "source/elysee-memory-2022",
+     "loc": "the statement"
+    },
+    {
+     "id": "source/algeria-law-26-10",
+     "loc": "articles 4, 11 and 12"
+    },
+    {
+     "id": "source/expressdz-burial-2020",
+     "loc": "the report"
+    }
+   ]
+  }
+ ]
+}
