@@ -51,7 +51,7 @@ channels.
 2. A record under an editorial frame, or with a caution flag, never has a card with a picture.
 3. The page opens at its top. A link to one source or one part of a page opens at that part.
 4. A link to a list keeps its address, so the other person sees the same list.
-5. A link to `/search/?q=<word>` asks the same word again. Without scripts the page gives the lists from A to Z.
+5. A link to `/search/#q=<word>` asks the same word again. Without scripts the page gives the lists from A to Z.
 
 ## 2. Eight journeys
 
@@ -62,7 +62,7 @@ channels.
 **Arrives at** the home page, `/`.
 
 1. On `/`, the child sees the first comb. A channel has one picture where the museum holds an open one.
-2. The child taps a channel, for example a land. The comb of the next page opens from that channel.
+2. The child taps a channel, for example a land. The channel widens, and the next page opens.
 3. On `/region/<land>/`, the child sees the periods of that land as channels and taps one.
 4. On `/region/<land>/<period>/`, the child taps a thing in the list. Each row has its picture, when it has an open one.
 5. On `/object/<slug>/`, the child sees the thing, one plain sentence, and the line "Who holds this?".
@@ -185,7 +185,7 @@ harkis.
 **Arrives at** the home page, `/`, with the name of a town as the family wrote it.
 
 1. In "Find in the museum", the person types the name in an old spelling, or in French.
-2. On `/search/?q=<name>`, the person chooses the place. Similar spellings stand under their own heading.
+2. On `/search/#q=<name>`, the person chooses the place. Similar spellings stand under their own heading.
 3. On `/place/<slug>/`, the person finds the family's spelling under "Written as", with the source that used it.
 4. The person follows the channel of a period and reads what the museum holds of the place in it.
 5. With the header word **Peoples**, the person opens `/share/people/` and chooses their own community.
@@ -233,8 +233,7 @@ harkis.
 **Arrives at** the home page, `/`, or directly at `/place/<slug>/`.
 
 1. In "Find in the museum" on `/`, the person types the name and chooses "Find".
-2. On `/search/?q=<name>`, places with the same name stand one under another, each with its district or
-   province.
+2. On `/search/#q=<name>`, places with the same name stand one under another, each with its district or province.
 3. The person chooses theirs and reads `/place/<slug>/`: its land, its periods, and its comb.
 4. If the museum holds little, the page says it: "This museum holds the name and the position of this place, and
    nothing more yet."
@@ -258,8 +257,8 @@ The journey is the one of section 2.8: from the home page to a village, its land
 
 - **Stays:** every page, every comb, every count, every list, the trail, the sources, the small drawing of the
   position.
-- **Stays, in another form:** the field sends the word to `/search/`. The page says: "The word was not looked up,
-  because scripts are off in this browser. The lists from A to Z hold every name." The lists stand under it.
+- **Stays, in another form:** the field opens `/search/` and sends no word. The page says: "The word was not looked
+  up, because scripts are off in this browser. The lists from A to Z hold every name." The lists stand under it.
 - **Stays, in another form:** `/map/` is the list of the lands with a still drawing of each one.
 - **Absent:** the switch for the theme in the footer (the page follows the device), the moving map, and the answer
   on `/channel/`.
@@ -314,7 +313,7 @@ The journey is the one of section 2.8: from the home page to a village, its land
 ### 3.8 With reduced motion
 
 - **Stays:** every link and every page.
-- **Absent:** the opening of the next comb from the chosen channel. The next page is there at once.
+- **Absent:** the widening of the chosen channel. The next page is there at once.
 - **Absent:** every other movement, the slide of the map to a new point included.
 
 ## 4. A journey through painful history
@@ -353,10 +352,9 @@ bodies; academic work; the official position of Algeria; the accounts of the fam
 disappeared. The museum writes "armed Islamist groups", "an armed group", "the army" and "the security forces". On
 these pages, after the words that people use, stands the sentence of section 4 of the frames:
 
-> "This museum does not name armed groups of the modern period that an official list holds. It tells what was done,
-> where, when and to whom."
+> "This museum names an armed group of the modern period only if it became a government, an army or a legal party, or signed a published agreement with a state, and no official list of terrorist organisations holds it. For every other group it tells what was done, where, when and to whom."
 
-These pages wait until the founder has seen the sentences of that section.
+The founder decided the sentences of that section on 26 December 2026, and these pages use them.
 
 **Before the page exists.** A second reader, who did not write it, reads the page and its sources. Without that
 reading there is no page. Until then the record stands in lists as a line without a link.
@@ -393,9 +391,10 @@ in a sister that is live.
 - **No account.** Nothing is kept for members only.
 - **No cookie banner,** because the museum sets no cookies. The choice of the theme stays on the device.
 - **No tracking.** The answers are found on the visitor's device. A word typed in a field stands in the address
-  `/search/?q=<word>`, so the host receives it as it receives any address. This museum sets no cookie and keeps no
-  record of its visitors. Its host, Cloudflare, handles each request as its own policy says. The one part that asks
-  a service is `/channel/`: it sends the two records that the visitor chose, and nothing on the visitor.
+  `/search/#q=<word>`, after a sign that no browser sends to a server, so the host does not receive it. This museum
+  sets no cookie and keeps no record of its visitors. Its host, Cloudflare, handles each request as its own policy
+  says. The one part that asks a service is `/channel/`: it sends the two records that the visitor chose, and nothing
+  on the visitor.
 - **No AI at run time.** Every page is built before the visitor comes. No model answers and no model writes for one
   visitor. "Who made this museum" says that AI agents built it under the direction of the founder of islam.museum.
 - **No dead end.** Every page ends with the block "Follow the channel": the land, the period, the kind and the

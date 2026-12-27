@@ -113,8 +113,8 @@ as".
   Tassili; indigo is the indigo of Saharan cloth.
 - **Type.** One clear reading face and one plain interface face that both hold the Kabyle letters and the letters
   for Arabic names in Latin letters (ḥ, ṣ, ḍ, ṭ, ẓ, ʿ). The measured choice is in `04-design-system.md`.
-- **Motion.** One movement: following a channel, the comb of the next page opens from the channel that was chosen.
-  It stops for a visitor who asks for reduced motion.
+- **Motion.** One movement: the channel that was chosen widens to the full width, while the others narrow. It stops
+  for a visitor who asks for reduced motion.
 
 ## 8. The signature interactions, exactly
 

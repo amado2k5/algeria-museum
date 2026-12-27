@@ -207,7 +207,7 @@ button that stays hidden until its script runs.
   4. "Follow the channel": the six shares.
 - **Data:** the counts of pages 3 to 8. **Fields:** none of its own.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "The shares". **Description:** "Six ways to divide what this museum holds, each one counted."
+- **Title:** "The shares". **Description:** "Six ways to divide what this museum holds."
 - **Card:** `/share.jpg`. **Family:** `shares`.
 
 ### 2.3 Lands: `/share/region/`
@@ -228,7 +228,8 @@ button that stays hidden until its script runs.
   their source and year.
 - **Without scripts:** the same page. **Three states:** none.
 - **An empty cell** of the table says "No source yet".
-- **Title:** "Lands". **Description:** "Each land of Algeria, as wide as what this museum holds of it."
+- **Title:** "Lands". **Description:** "The lands of Algeria, each as wide as its share of the records of this
+  museum."
 - **Card:** `/share.jpg`. **Family:** `share-land`.
 
 ### 2.4 Periods: `/share/period/`
@@ -244,7 +245,8 @@ button that stays hidden until its script runs.
 - **Data:** `store.chapters`, `chapterView` (`total`, `years`), `timelineView` for the events.
 - **Fields:** `chapter`, `start`, `end`; the edge `in_period`, which a record states itself where periods overlap.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Periods". **Description:** "The periods of Algeria, each as wide as its share of the records."
+- **Title:** "Periods". **Description:** "The periods of the history of Algeria, each as wide as its share of the
+  records of this museum."
 - **Card:** `/share.jpg`. **Family:** `share-period`.
 
 ### 2.5 Peoples: `/share/people/`
@@ -257,8 +259,8 @@ button that stays hidden until its script runs.
      count;
   4. the line "Each people's own page says how many records this museum holds of it.";
   5. a list with each people's own name and one sentence;
-  6. "Persons, by name", a link to `/ledger/person/`;
-  7. "Institutions, orders and societies", a link to `/ledger/group/`;
+  6. "Every person from A to Z", a link to `/ledger/person/`;
+  7. "Every people and group from A to Z", a link to `/ledger/group/`;
   8. "Follow the channel".
 - **Data:** the `group` records of the kinds `people` and `religious-community`; `rowOf`; `name`.
 - **Fields:** `kind`, `names`, `desc`.
@@ -266,7 +268,8 @@ button that stays hidden until its script runs.
   channels, so that no people is put under "All others". A people with no record yet has the same channel.
 - **Pictures:** none. A picture of one person does not stand for a people.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Peoples". **Description:** "The peoples and communities of Algeria, each under its own name."
+- **Title:** "Peoples". **Description:** "The peoples of Algeria, in the order of the alphabet, each under its own
+  name."
 - **Card:** `/share.jpg`. **Family:** `share-people`.
 
 ### 2.6 Things: `/share/kind/`
@@ -282,7 +285,7 @@ button that stays hidden until its script runs.
 - **Fields:** `cls`, `kind`.
 - **A channel leads to** `/ledger/<class>/kind/<kind>/`.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Things". **Description:** "What people made in Algeria, by kind, with who holds it."
+- **Title:** "Things". **Description:** "The objects, monuments and works of this museum, by kind."
 - **Card:** `/share.jpg`. **Family:** `share-kind`.
 
 ### 2.7 Holders: `/share/holder/`
@@ -294,7 +297,7 @@ button that stays hidden until its script runs.
   3. the paragraph of `keepersLine`;
   4. the second comb: the holders, the largest first;
   5. the line "An object with two holders is counted at both.";
-  6. "Returned to Algeria": the objects and remains whose holder states a return, in words, when there are any;
+  6. "What came back": the objects and remains whose holder states a return, in words, when there are any;
   7. the holders by country, as a list;
   8. "Follow the channel".
 - **Data:** `holdings` (`objects`, `named`, `inHolders`, `holders`, `keepers`), `keepersLine`.
@@ -303,7 +306,8 @@ button that stays hidden until its script runs.
 - **The channels lead to** the list lower on the page for the first comb, and to `/holder/<slug>/` for the second.
 - **Pictures:** none. Remains are told in words.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Holders". **Description:** "Who keeps what this museum records, in Algeria and abroad."
+- **Title:** "Holders". **Description:** "Which museums and libraries keep the things of Algeria, and where they
+  stand."
 - **Card:** `/share.jpg`. **Family:** `share-holder`.
 
 ### 2.8 Languages of the sources: `/share/language/`
@@ -318,8 +322,7 @@ button that stays hidden until its script runs.
 - **Fields:** the fact `language` of a source. A source with several languages stands under the first that it
   states.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Languages of the sources". **Description:** "The languages in which the sources of this museum are
-  written."
+- **Title:** "Languages of the sources". **Description:** "In which languages the sources of this museum are written."
 - **Card:** `/share.jpg`. **Family:** `share-language`.
 
 ### 2.9 Sources in one language: `/share/language/<lang>/`
@@ -336,7 +339,7 @@ button that stays hidden until its script runs.
   begin.
 - **Data:** `listView`. **Fields:** `kind`, `label`, `start`, the fact `language`.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "Sources in <language>". **Description:** "The <n> sources of this museum in <language>."
+- **Title:** "Sources in <language>". **Description:** "The sources of this museum that are written in <language>."
 - **Card:** `/share.jpg`. **Family:** `language`.
 
 ### 2.10 A land: `/region/<slug>/`
@@ -506,7 +509,7 @@ button that stays hidden until its script runs.
 - **Data:** `recordView` (`kept`, `facts`, `groups`, `ids`, `pictures`), `figure`, `credit`, `holdings`.
 - **Fields:** the edges `held_by`, `found_at`, `made_in`; the facts on provenance; `img`, `flags`, `ext`, `src`.
 - **With no holder in the sources:** "The sources of this museum name no holder."
-- **With no provenance:** "The holder states nothing on how it came there."
+- **With no provenance:** "This museum has not read what the holder says of how it came there."
 - **Pictures:** `figure` holds the rules. A figure of a prophet or a Companion is not shown, and its notice stands
   in its place. Human remains are told in words: this museum gives such a record no picture at all.
 - **Without scripts:** the same page. A 3D model is a link to its file. **Three states:** none.
@@ -582,9 +585,9 @@ button that stays hidden until its script runs.
 - **Fields:** `kind`, `names`, `rel`, `flags`, `src`; the label of each account.
 - **An institution** has no accounts: a plain account stands in place of blocks 5 to 8, and "Sources" stands before
   "Cite this page".
-- **The order can differ.** The frame of the subject decides it. On the page about the Ibadis their own account
-  comes first, and then the academic consensus. On the question on which Muslims differ, Sunni sources come first,
-  then the Ibadi account, then the academic consensus. For the harkis the academic work and the two states come
+- **The order can differ.** The frame of the subject decides it. On the page about the Ibadis their own account comes
+  first, and then the academic consensus. On the question on which Muslims differ, Sunni sources come first, then the
+  academic consensus or debate, then the Ibadi account. For the harkis the academic work and the two states come
   before the account of the families.
 - **A people never gets a rank.** The page has no "tribe" as a rank and no words of colour as a rank.
 - **Without scripts:** the same page. **Three states:** none.
@@ -725,8 +728,9 @@ button that stays hidden until its script runs.
   10. the way out: "A calmer page: <name>".
 - **On a page of accounts,** the lists of the class follow block 7: places, persons and things for a people, rulers
   and towns for a state. Its last block is "Follow the channel" and not the way out.
-- **The sentence of block 8:** "This museum does not name armed groups of the modern period that an official list
-  holds. It tells what was done, where, when and to whom."
+- **The sentence of block 8:** "This museum names an armed group of the modern period only if it became a government,
+  an army or a legal party, or signed a published agreement with a state, and no official list of terrorist
+  organisations holds it. For every other group it tells what was done, where, when and to whom."
 - **Equal channels.** The accounts stand side by side where each is at least 18 rem wide; else they stand one under
   another, each over the full width. A width never follows the number of sources.
 - **Data:** `recordView` (`dates`, `names`, `sources`), `sourceRows`, `sourceLine`, `cites`, `tensionView`, the
@@ -736,8 +740,8 @@ button that stays hidden until its script runs.
 - **The order on the war of independence:** the finding of the UN General Assembly (its resolutions, dated); Academic
   consensus or debate; the Official positions of Algeria and France, dated; then the accounts of the fighters, of the
   families of the harkis, of the Europeans of Algeria, of the Jews, and of the Algerians in France.
-- **When the page exists:** only after a second reader has read it. The reader is an AI model with no part in
-  writing the page. The pages on the years 1992 to 2002 also wait for the founder.
+- **When the page exists:** only after a second reader has read it. The reader is an AI model with no part in writing
+  the page. The founder decided the sentences for the years 1992 to 2002 on 26 December 2026.
 - **Pictures:** a map, a document, a memorial, a building, a list of names that is published. Never the dead, the
   wounded or the detained; never a severed head or a skull. Remains are told in words.
 - **Without scripts:** the same page. **Three states:** none.
@@ -795,7 +799,7 @@ button that stays hidden until its script runs.
   `/share/holder/` or the kind.
 - **Data:** `azView` (`letters`, `featured`, `total`). **Fields:** `sort`, `imp`, `kind`, `area`, `chapter`.
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "<Class> from A to Z". **Description:** "The <n> <class> of this museum, by first letter."
+- **Title:** "<Class> from A to Z". **Description:** "The <class> of this museum, by first letter."
 - **Card:** `/share.jpg`. **Family:** `names-class`.
 
 ### 2.29 One letter: `/ledger/<class>/<letter>/`
@@ -831,7 +835,7 @@ button that stays hidden until its script runs.
 - **Data:** `listView`, `kindLabel`, `thumb`. **Fields:** `kind`, `held_by`, `area`.
 - **Kinds whose word carries a judgment** have no list of their own. Their records stand under "Event".
 - **Without scripts:** the same page. **Three states:** none.
-- **Title:** "<Kind>". **Description:** "The <n> records of the kind <kind>."
+- **Title:** "<Kind>". **Description:** "The records of the kind “<kind>”."
 - **Card:** `/share.jpg`. **Family:** `kind`.
 
 ### 2.31 The answers: `/search/`
@@ -1030,9 +1034,9 @@ sisters are live.
 ### The move words
 
 "Follow the channel" is the only move. It stands in one place on every page: as the heading of the last block. A
-channel of a comb needs no such words, because the channel is itself the link. Movement: the comb of the next page
-opens from the channel that was chosen. A quiet page has no such words and no movement; its last line is "A calmer
-page: <name>".
+channel of a comb needs no such words, because the channel is itself the link. Movement: the channel that was chosen
+widens to the full width while the others narrow (decision D6). A quiet page has no such words and no movement; its
+last line is "A calmer page: <name>".
 
 ### Where the visitor is: the channel to this page
 
@@ -1142,8 +1146,9 @@ The share of the country's area and people is not a figure of the museum. It is 
 - Until the first import is counted, the home comb is the comb by land, because land is the plainest first
   division. No text says beforehand which channel is wide or thin.
 - Until pictures are there, a channel and a record have words only. No picture stands in for a missing one.
-- The question to the founder in section 4 of the frames is open. It touches the quiet pages about the votes and
-  about the years after them. No page names the party until he answers.
+- The question to the founder in section 4 of the frames was decided on 26 December 2026: pages about the votes, and
+  about the years after them, name the Islamic Salvation Front as section 4 of the frames does. The armed groups of
+  those years are not named.
 
 ## 8. Choices made in this document
 
@@ -1170,8 +1175,8 @@ The share of the country's area and people is not a figure of the museum. It is 
 18. An event under a frame, or of a kind whose word carries a judgment, has the kind "Event" on the page. The
     engine's list of kinds has words that the method leaves to those who use them, and the kit would print them as
     the museum's own voice.
-19. The record of a framed subject names its frame, its way out and its accounts. The field for it is set with the
-    engine when `schema/perspectives.json` is made.
+19. The record of a framed subject names its frame, its way out and its accounts. They stand in
+    `schema/perspectives.json` and in the text of the page.
 20. Lists of objects that share a name (`sharedNames`) are not made.
 21. The museum writes its own words for the strings of the engine that say "Search", "Earlier", "Later" or
     "Chapter".
@@ -1179,16 +1184,12 @@ The share of the country's area and people is not a figure of the museum. It is 
 
 ### Where the inputs differ, and what is followed
 
-- **Names of armed organisations.** The frames rest on a naming test. The copy of the method in the engine clone
-  does not have it and keeps the stricter rule; the newer copy has it. This document names none, so it holds under
-  both.
+- **Names of armed organisations.** The naming test of the frames and of the method (section 6) holds, with the
+  founder's decisions of 26 December 2026.
 - **The own addresses.** Only the land stands for a class, `area`. A period has its page at the class address,
   `/period/<slug>/`, so it needs no redirect.
 
 ### Known gaps of the engine
 
-- Redirects from a class address to an own address (`standsFor`) are being added. Page 10 needs them.
-- `tensionView`, `schema/perspectives.json` and the check `reviewed` come later. Page 25 needs them, and so does the
-  page of the Rustamids in the thin slice.
 - A year that falls in two overlapping periods goes to the shorter one. A record states its period itself.
 - `cardOf` gives a record with the flag `contested` a picture card. The museum passes no card for it.
