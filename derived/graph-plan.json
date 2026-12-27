@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "algeria",
- "rev": "2acbb9d43bf5408c",
+ "rev": "bf34e22b461d46cc",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,9 +11,9 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 46,
- "nodes": 33,
- "relationships": 27,
+ "records": 47,
+ "nodes": 34,
+ "relationships": 48,
  "used_percent": {
   "nodes": 0.02,
   "relationships": 0.01
@@ -27,9 +27,11 @@
   "Period": 2,
   "Person": 10,
   "Place": 5,
+  "State": 1,
   "Work": 2
  },
  "types": {
+  "ABOUT": 2,
   "CHILD_OF": 7,
   "FOLLOWS": 1,
   "FOUND_AT": 2,
@@ -38,16 +40,21 @@
   "IN_REIGN_OF": 1,
   "LIVED_IN": 4,
   "LOCATED_IN": 4,
+  "MEMBER_OF": 8,
   "MINTED_AT": 1,
   "NEAR": 1,
   "OCCURRED_AT": 1,
+  "REACHED": 1,
+  "RULER_OF": 8,
+  "SEAT_AT": 1,
+  "UNDER_STATE": 1,
   "WRITTEN_BY": 2
  },
  "steps": [
   {
    "name": "first rank",
-   "records": 30,
-   "loaded": 30,
+   "records": 31,
+   "loaded": 31,
    "left_out": 0
   },
   {
@@ -85,7 +92,7 @@
   "relationships": 0
  },
  "properties": {
-  "in_area": 7,
+  "in_area": 8,
   "in_period": 17
  }
 }
