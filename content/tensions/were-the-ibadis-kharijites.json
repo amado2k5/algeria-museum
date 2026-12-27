@@ -1,20 +1,20 @@
 {
  "by": "Claude Opus 5.6",
- "written": "2026-12-26",
+ "written": "2026-12-27",
  "question": "Were the Ibadis Kharijites?",
  "agreed": "The Ibadis came together at Basra towards the end of the 7th century. They held that the community should choose its imam, whatever his family or tribe. Later writers outside the community set them under the name of Kharijites, after the people who left the army of the caliph Ali in 657.",
  "open": "Whether the name says who they were, or only what their opponents called them. The groups that came before the Ibadis left no writings of their own, so their story is told by others.",
  "readings": [
   {
    "label": "As Sunni tradition tells it",
-   "says": "Ibn Khaldun, who was chief judge of the Maliki school in Cairo, counts them so. He writes that the teaching of the Kharijites spread among the Berbers, and that Abd al-Rahman ibn Rustam had taken up its principles.",
+   "says": "The museum gives this reading from Ibn Khaldun alone, who was chief judge of the Maliki school in Cairo. He counts them so, and writes that the teaching of the Kharijites spread among the Berbers, and that Abd al-Rahman ibn Rustam had taken up its principles.",
    "sources": [
     "source/ibn-khaldun-de-slane-1852"
    ]
   },
   {
    "label": "Academic debate",
-   "says": "C. Agabi, in the Encyclopédie berbère, calls the Ibadis of today the last of the Kharijites, and their moderate wing. Cyrille Aillet writes that they are generally held to be so, although they reject it. The division, he says, comes straight from old treatises that sorted Muslims into sects, and to put the question at all is to accept their list, knowingly or not. He would ask instead what the movements under that name were.",
+   "says": "C. Agabi, in the Encyclopédie berbère, calls the Ibadis of today the last of the Kharijites, and their moderate wing. Cyrille Aillet writes that they are generally held to be so, although they reject it, and that they took over from that movement the idea of an imam whom the community chooses. The division, he says, comes straight from old treatises that sorted Muslims into sects, and to put the question at all is to accept their list, knowingly or not. He would ask instead what the movements under that name were.",
    "sources": [
     "source/agabi-ibadites-2000",
     "source/aillet-ibadism-2012"
@@ -22,7 +22,7 @@
   },
   {
    "label": "As Ibadi tradition tells it",
-   "says": "The Ibadis are not Kharijites. Muhammad Atfiyyash of the M'zab, whose words the museum knows in the French of Émile Masqueray, wrote that the name fits them only in the widest sense, of people who left the lands of tyrants, and that the deeds held against them were done by others. Aillet reports that the Ibadi authors of today follow him, and like to present their community as the fifth school of law of Sunni Islam.",
+   "says": "The Ibadis are not Kharijites. Muhammad Atfiyyash of the M'zab, whose words the museum knows in the French of Émile Masqueray, wrote that the name fits them only in the widest sense, of people who left the lands of tyrants, and that the deeds held against them were done by soldiers in their service or by another group. Aillet reports that the Ibadi authors of today follow him, and like to present their community as the fifth school of law of Sunni Islam.",
    "sources": [
     "source/abu-zakariyya-masqueray-1879",
     "source/aillet-ibadism-2012"

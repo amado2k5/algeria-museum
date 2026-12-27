@@ -1,6 +1,7 @@
 ---
 by: Claude Opus 5.6
 written: 2026-12-26
+revised: Claude Opus 5.6, 2026-12-27
 ---
 Abd al-Rahman ibn Rustam was the first imam of Tahert. The year of his choice is told in more than one way: the Ibadi chronicle gives 160 of the Hijra or the beginning of 162, which is 776 to 779 {cite:abu-zakariyya-masqueray-1879 pages 49 and 50} {cite:prevost-manu-2012 paragraph 9}.
 
