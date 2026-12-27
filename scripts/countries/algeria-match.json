@@ -1,0 +1,111 @@
+{
+ "withhold_depictions": true,
+ "scrub_if_all_fields": true,
+ "scrub_if_context": "fields",
+ "elsewhere_strip": "^\\s*(?:(?:probably|possibly|perhaps|likely)\\s+)?(?:from|at|in|near|of|said to come from|said to have come from|allegedly from|purportedly from)\\s+|^\\s*(?:probably|possibly|perhaps|likely)\\s+|\\bmodern\\b|\\bancient\\b|\\bpresent-day\\b|\\btoday\\b|\\bpeoples?\\b|\\bartist\\b|\\bisland\\b|\\bregion\\b|\\bprovince\\b|\\bclan\\b|\\bdistrict\\b|\\bdivision\\b|\\bvalley\\b|\\btribes?\\b|\\bagency\\b|\\bancient\\b|\\bkingdom of\\b|\\bnow\\b|\\buncertain\\b|\\barea\\b|\\btehsil\\b",
+ "vague": "^\\s*(?:the |eastern |east |western |west |north(?:ern)? |south(?:ern)? |central |greater |upper |lower |ancient |inland )*(?:asia|south asia|southern asia|south asian?|central asia|indian subcontinent|subcontinent|himalayas?|unknown|uncertain|unspecified|not recorded|no place|(?:buddhist )?(?:temple|stupa|monastery)|probably|possibly|attributed to|made in|found|excavated|islamic world|islamic lands|islamic|muslim|buddhist|buddhism|hindu|sikh|world|international|silk road|frontier|border|valley|river|region|province|state|city|town|village|kingdom|modern|early|late|mature|or|and|asian|earth|eastern hemisphere|eurasia|near east|middle east|former british colony)\\s*$",
+ "note": "The Algeria test for the open-museum harvest, written 27 December 2026 from sudan-match.json. Scope: today's Algeria in every era. Place: the country, its cities, Roman towns, regions and peoples. Tuareg, Berber, Numidian, Mauretanian, Barbary, Vandal and Almohad are shared with neighbours, so they stand only when no other country is named. Scrubbed first: Algerian onyx and marble of French furniture, Algiers in Louisiana, blood oranges. Constantine is a place only with Algeria beside it or as a province; the emperor and Constantinople do not count.",
+ "strong": [
+  [
+   "\\balg[eé]ri(?:a|an|ans|en|enne|ens|ennes|e|en-\\w+)\\b|\\balgerij[en]*\\b|\\balgerije\\b|\\balgerisch\\w*|الجزائر|جزائري",
+   "i"
+  ],
+  [
+   "\\b(?:algiers|algier|el[- ]?djaza[iï]r)(?!\\w)|\\balger\\b",
+   "i"
+  ],
+  [
+   "\\b(?:tlemcen|tilimsan|m[eé]d[eé]a(?=[\\s,|(]+alg)|mostaganem|mascara(?=[\\s,|(]+alg)|b[eé]ja[iï]a|bougie(?=[\\s,|(]+alg)|annaba|b[oô]ne(?=[\\s,|(]+alg)|biskra|laghouat|ghardai?[aï]a?|gharda[iï]a|beni[- ]isguen|ouargla|touggourt|tuggurt|el[- ]?oued(?=[\\s,|(]+alg)|bou[- ]sa[aâ]da|tamanrasset|djanet|s[eé]tif|batna|t[eé]bessa|blida|t[eé]n[eè]s(?=[\\s,|(]+alg)|cherchell?|miliana|boufarik|el[- ]?kantara(?=[\\s,|(]+alg)|oran(?=[\\s,|(]+alg)|constantine(?=[\\s,|(]+alg)|philippeville(?=[\\s,|(]+alg)|sidi[- ]bel[- ]abb[eè]s)(?!\\w)|تلمسان|قسنطينة|وهران",
+   "i"
+  ],
+  [
+   "\\b(?:timgad|thamugadi|dj[eé]mila|cuicul|tipa[sz]a|lamb[ae]+sis|lamb[eè]se|hippo regius|cirta|tiddis|khamissa|madauros|madaura|announa|thubursicu\\w*|caesarea mauretaniae|iol caesarea|theveste|tassili(?:[- ]n[- ']?ajjer)?|hoggar|ahaggar|m['’]?zab|kabylia|(?:grande |petite )?kabylie|aurès|aures(?=[\\s,|(]+(?:mountains?|massif|region|alg))|mechta[- ](?:el[- ]?arbi|afalou)|afalou|a[iï]n hanech|medracen|jedd?ars?(?=[\\s,|(]+(?:alg|tiaret)))(?!\\w)",
+   "i"
+  ],
+  [
+   "\\b(?:kabyles?|mozabites?|chaouias?(?=[\\s,|(]+(?:alg|peoples?|aur))|ouled[- ]na[iï]ls?|chaamba|zayyanids?|ziyanids?|abd al-?wadids?|hammadids?|rustamids?|dey of algiers|abd[- ]?el[- ]?k[aā]der|abd al-?qadir al-?jaza\\w+)\\b",
+   "i"
+  ]
+ ],
+ "place_only": [],
+ "place_exact": [],
+ "place_exact_case": [
+  "Oran",
+  "Bône",
+  "Bougie",
+  "Médéa",
+  "Medea",
+  "Mascara",
+  "Constantine",
+  "Ténès",
+  "Adrar",
+  "Reggane",
+  "Tiaret",
+  "Tahert",
+  "Achir"
+ ],
+ "soft_place": [],
+ "culture": [
+  [
+   "\\b(?:tuareg|touareg|berbers?|amazigh|numidians?|numidia|mauretanians?|mauretania(?: caesariensis| sitifensis)?|barbary(?: states| coast)?|ibadi)\\b",
+   "i"
+  ]
+ ],
+ "region_only": [],
+ "region_in_culture": false,
+ "title_culture": [
+  [
+   "\\b(?:tuareg|touareg|numidians?|numidia|mauretania)\\b",
+   "i"
+  ]
+ ],
+ "foreign_strip": "\\bmediterranean\\b|\\bsahara\\b|\\batlas\\b|\\bfrench school\\b",
+ "foreign_country": "\\b(?:morocc\\w*|maroc\\w*|tunisi\\w*|libya\\w*|niger(?:ien)?|mali\\w*|mauritani\\w*|burkina\\w*|egypt\\w*|spain|spanish|france|french|england|english|british|united states|american|german\\w*|ital\\w*|greece|greek|netherlands|dutch|belgi\\w*|nigeria\\w*|turk\\w*|syria\\w*|western sahara)\\b",
+ "foreign_place": "\\b(?:fez|fes|marrake(?:sh|ch)|tangier|tetouan|rabat|mekn[eè]s|volubilis|mogador|carthage|tunis|kairouan|gabes|djerba|sousse|tripoli|leptis magna|ghadames|agadez|timbuktu|gao|rome|paris|london|dougga|utica|bulla regia|chemtou|simitthus)\\b",
+ "needs_place": ".",
+ "period_only": "(?!x)x",
+ "period_keep": "(?!x)x",
+ "period_firm": "(?!x)x",
+ "period_reason": "period-elsewhere",
+ "style_reason": "shared-word-in-title-made-elsewhere",
+ "scrub": [
+  [
+   "\\balgerian (?:onyx|marbles?|alabaster)\\b|\\bonyx (?:marble )?(?:from )?algeria\\b|\\bnumidian marble\\b",
+   "i"
+  ],
+  [
+   "\\balgiers,? (?:louisiana|la\\.?|new orleans)\\b",
+   "i"
+  ],
+  [
+   "\\bbarbary (?:apes?|horses?|sheep|lions?|partridge|shore|allen)\\b",
+   "i"
+  ],
+  [
+   "\\balger (?:hiss|horatio)\\b|\\bhoratio alger\\b",
+   "i"
+  ],
+  [
+   "\\b(?:the |r\\.?m\\.?s\\.? |s\\.?s\\.? |u\\.?s\\.?s\\.? |steamship |liner )mauretania\\b",
+   "i"
+  ],
+  [
+   "\\bferryboat \\W?algiers\\b",
+   "i"
+  ]
+ ],
+ "scrub_if": [
+  [
+   "\\balger\\b",
+   "\\b(?:horatio|cyrus|russell|hiss|william r|detroit|michigan)\\b"
+  ],
+  [
+   "\\btipas?a\\b",
+   "\\b(?:tipasa di numidia)\\b"
+  ],
+  [
+   "\\bcirta\\b",
+   "\\b(?:ship|typeface)\\b"
+  ]
+ ]
+}
