@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "about": "The record of order A-51 that the page on the border treaty of 1972 needs.",
+ "by": "Claude Opus 5.6",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "event/border-treaty-of-1972",
+   "kind": "treaty",
+   "label": "The border treaty of 1972 with Morocco",
+   "imp": 2,
+   "desc": "Algeria and Morocco agreed on the line of their border, at Rabat on 15 June 1972.",
+   "tie": "The treaty draws the border between Algeria and Morocco.",
+   "start": {
+    "y": 1972,
+    "m": 6,
+    "d": 15,
+    "s": 0
+   },
+   "flags": [
+    "contested"
+   ],
+   "x": {
+    "frame": "border-with-morocco",
+    "s": {
+     "desc": 0,
+     "tie": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/border-convention-1972",
+     "loc": "pages 547 and 548"
+    },
+    {
+     "id": "source/untc-38587",
+     "loc": "the entry"
+    },
+    {
+     "id": "source/lan-maghrebi-brothers-2025",
+     "loc": "the abstract"
+    },
+    {
+     "id": "source/saddiki-border-walls",
+     "loc": "pages 106 and 107"
+    },
+    {
+     "id": "source/cascon-algeria-morocco",
+     "loc": "phase 5 and the settlement"
+    }
+   ]
+  }
+ ]
+}

@@ -23,6 +23,12 @@
    "run": "selected",
    "stage": "library",
    "list": "taken"
+  },
+  {
+   "name": "border",
+   "run": "selected",
+   "stage": "library",
+   "list": "border"
   }
  ]
 }

@@ -562,6 +562,97 @@
      "French"
     ]
    ]
+  },
+  {
+   "id": "source/border-convention-1972",
+   "kind": "document",
+   "label": "Convention on the line of the border between Morocco and Algeria, Rabat, 15 June 1972",
+   "desc": "The convention, with the declaration of Rabat, the convention on the mine of Gara Djebilet and the ordinance of 17 May 1973, in the French edition of the Official Journal of Algeria, number 48 of 15 June 1973, pages 546 to 548; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://www.joradp.dz/FTP/jo-francais/1973/F1973048.pdf",
+   "publisher": "Official Journal of the Algerian Republic",
+   "facts": [
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/untc-38587",
+   "kind": "web-page",
+   "label": "United Nations Treaty Collection, number 38587",
+   "desc": "The entry of the convention of 15 June 1972 in the register of treaties of the United Nations; read for facts, and linked",
+   "lic": "read-only",
+   "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=080000028008240b",
+   "publisher": "United Nations",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/lan-maghrebi-brothers-2025",
+   "kind": "article",
+   "label": "Yu Lan, “Discord between ‘Maghrebi brothers’” (2025)",
+   "desc": "A study of the relations of Morocco and Algeria from 1962 to 1964, in the Journal of North African Studies; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.tandfonline.com/doi/full/10.1080/13629387.2025.2505875",
+   "publisher": "Journal of North African Studies",
+   "facts": [
+    [
+     "author",
+     "Yu Lan"
+    ],
+    [
+     "year",
+     "2025"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/saddiki-border-walls",
+   "kind": "article",
+   "label": "Said Saddiki, “Border walls in a regional context: The case of Morocco and Algeria”",
+   "desc": "A chapter of the volume Borders and Border Walls; its introduction, pages 106 and 107, was read for its facts on the site ebrary.net, and the number of the chapter is linked",
+   "lic": "read-only",
+   "url": "https://doi.org/10.4324/9780429352508-8",
+   "publisher": "Routledge",
+   "facts": [
+    [
+     "author",
+     "Said Saddiki"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/cascon-algeria-morocco",
+   "kind": "web-page",
+   "label": "Lincoln P. Bloomfield and Allen Moulton, Cascon Case ALM: Algeria-Morocco 1962–72",
+   "desc": "A page of a study of conflicts at the Massachusetts Institute of Technology; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://web.mit.edu/cascon/cases/case_alm.html",
+   "publisher": "Massachusetts Institute of Technology",
+   "facts": [
+    [
+     "author",
+     "Lincoln P. Bloomfield and Allen Moulton"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
   }
  ]
 }

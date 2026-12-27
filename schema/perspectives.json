@@ -66,6 +66,23 @@
     "anthropological specimens"
    ],
    "way_out": "area/saharan-atlas-and-northern-oases"
+  },
+  "event/border-treaty-of-1972": {
+   "frame": "border-with-morocco",
+   "kind": "B",
+   "order": "modern",
+   "labels": [
+    "Academic debate",
+    "Official position of Algeria",
+    "Official position of Morocco"
+   ],
+   "left_to_others": [
+    "Moroccan Sahara",
+    "occupied territories",
+    "separatists",
+    "the last colony"
+   ],
+   "way_out": "area/saharan-atlas-and-northern-oases"
   }
  }
 }

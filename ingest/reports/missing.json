@@ -11,10 +11,10 @@
    "no_second_source": 7
   },
   "event": {
-   "records": 3,
+   "records": 4,
    "no_date": 0,
-   "no_place": 1,
-   "no_picture": 3,
+   "no_place": 2,
+   "no_picture": 4,
    "no_licence": 0,
    "no_second_source": 0
   },
@@ -67,12 +67,12 @@
    "no_second_source": 0
   },
   "source": {
-   "records": 26,
-   "no_date": 26,
-   "no_place": 26,
-   "no_picture": 26,
+   "records": 31,
+   "no_date": 31,
+   "no_place": 31,
+   "no_picture": 31,
    "no_licence": 0,
-   "no_second_source": 26
+   "no_second_source": 31
   },
   "state": {
    "records": 1,
