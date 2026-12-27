@@ -11,7 +11,7 @@ His son Abd al-Wahhab followed him {cite:abu-zakariyya-masqueray-1879 pages 54 t
 
 :: view As Sunni tradition tells it
 
-Besides Ibn al-Saghir, the museum has read three later writers from outside the community, all in French translations. Al-Bakri wrote in 1068, more than a century and a half after the last of them {cite:al-bakri-de-slane-1913 the preface of the translator}. Ibn Khaldun, who was born at Tunis in 1332, wrote in the 14th century {cite:ibn-khaldun-de-slane-1852 the introduction}. Ibn Idhari, of Morocco, wrote at the end of the 13th century, as his translator has it, or at the beginning of the 14th {cite:ibn-idhari-fagnan-1901 the foreword} {cite:prevost-manu-2012 paragraph 3}.
+Besides Ibn al-Saghir, the museum has read three later writers from outside the community, all in French translations. Al-Bakri wrote in 1068, more than a century and a half after the last of the imams {cite:al-bakri-de-slane-1913 the preface of the translator}. Ibn Khaldun, who was born at Tunis in 1332, wrote in the 14th century {cite:ibn-khaldun-de-slane-1852 the introduction}. Ibn Idhari, of Morocco, wrote at the end of the 13th century, as his translator has it, or at the beginning of the 14th {cite:ibn-idhari-fagnan-1901 the foreword} {cite:prevost-manu-2012 paragraph 3}.
 
 Of the three, the museum knows the school of Ibn Khaldun alone: he was chief judge of the Maliki school in Cairo {cite:ibn-khaldun-de-slane-1852 the introduction}. The translator of Ibn Idhari found nothing about the man himself {cite:ibn-idhari-fagnan-1901 the foreword}. What the museum has read of al-Bakri does not name his school {cite:al-bakri-de-slane-1913 the preface of the translator}.
 

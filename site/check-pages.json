@@ -1,5 +1,5 @@
 {
- "about": "One address of every page family of The Share, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2.31 to 2.33). The page of the family `quiet` waits for its second reader and is looked at when it is there. The families `group`, `route` and `connections` have no page yet, because no record of the slice asks for one. The family `method` is the page that says who made the museum.",
+ "about": "One address of every page family of The Share, and the parts of its pages that a script fills (docs/engineering/03-information-architecture.md, sections 2.31 to 2.33). The families `group`, `route` and `connections` have no page yet, because no record of the slice asks for one. The family `method` is the page that says who made the museum.",
  "families": {
   "home": "/", "shares": "/share/", "share-land": "/share/region/", "share-period": "/share/period/", "share-people": "/share/people/", "share-kind": "/share/kind/", "share-holder": "/share/holder/", "share-language": "/share/language/", "language": "/share/language/french/",
   "land": "/region/high-plateaux/", "land-period": "/region/high-plateaux/rustamids-of-tahert-and-their-neighbours/", "period": "/period/rustamids-of-tahert-and-their-neighbours/",
