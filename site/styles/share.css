@@ -82,6 +82,8 @@ button:hover { background: var(--accent); color: var(--on-accent); border-color:
   [data-page="search"] .ask-top .find, [data-page="home"] .ask-top .find { display: none; }
   [data-page="search"] .find-link, [data-page="home"] .find-link { display: flex; }
 }
+/* The parts of the header are painted one after the other, so the lines of a later part would cross the focus ring of an earlier one. */
+.site-head a:focus-visible { position: relative; z-index: 1; }
 [data-page="search"] .ask-top, [data-page="home"] .ask-top { visibility: hidden; }
 
 /* The page. The text column stands in the middle; a comb takes the whole width. */
