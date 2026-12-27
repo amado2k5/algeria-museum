@@ -1,0 +1,32 @@
+{
+ "by": "Claude Opus 5.6",
+ "written": "2026-12-27",
+ "question": "How many died in May and June 1945?",
+ "agreed": "102 French people were killed. The number of the Algerians killed was never established: many families did not report their dead, and bodies were burned at Héliopolis.",
+ "open": "How many Algerians were killed. The lowest count is 1,165 and the highest is above 45,000. Each count below stands with the one who made it.",
+ "readings": [
+  {
+   "label": "Academic debate",
+   "says": "Jean-Pierre Peyroulou holds that no exact figure is possible. From the counts of the Allies and of Marcel Reggui, who lived at Guelma in the summer of 1945, the study arrives at 5,000 to 6,000 killed between Sétif, Kherrata and Bougie, and 1,500 to 2,000 around Guelma. Jean-Louis Planche gives 20,000 to 30,000. Charles-André Julien wrote in 1953 of 6,000 to 8,000. Among the counts of the time that Peyroulou lists are 6,000 by the British staff in June 1945, and 15,000 to 20,000 by the newspaper Égalité in 1948.",
+   "sources": [
+    "source/peyroulou-setif-guelma-2008",
+    "source/texier-planche-review-2007"
+   ]
+  },
+  {
+   "label": "Official position of Algeria",
+   "says": "The president of Algeria spoke in May 2026 of 45,000 dead. The message does not say how they were counted.",
+   "sources": [
+    "source/tebboune-message-2026"
+   ]
+  },
+  {
+   "label": "Official position of France",
+   "says": "The interior minister, Adrien Tixier, spoke in July 1945 of about 1,500 killed, and in 1946 the authorities gave 1,165; both are known here through Peyroulou. The presidency of France spoke in May 2026 of thousands of victims, and gave no number.",
+   "sources": [
+    "source/peyroulou-setif-guelma-2008",
+    "source/elysee-setif-2026"
+   ]
+  }
+ ]
+}

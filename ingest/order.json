@@ -1,5 +1,5 @@
 {
- "about": "The steps of the import of The Share, in their order. The harvest of Algeria has not started: the one list holds records written from single pages, whose lines stand in ingest/own-manifest.jsonl.",
+ "about": "The steps of the import of The Share, in their order. The harvest of Algeria has not started: the first list holds records written from single pages, whose lines stand in ingest/own-manifest.jsonl; the lists after it hold the records that the framed pages need, with the address of each page that was opened.",
  "steps": [
   {
    "name": "base",
@@ -11,6 +11,12 @@
    "run": "selected",
    "stage": "objects",
    "list": "first"
+  },
+  {
+   "name": "violence",
+   "run": "selected",
+   "stage": "library",
+   "list": "violence"
   }
  ]
 }

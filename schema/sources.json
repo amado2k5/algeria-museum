@@ -291,6 +291,121 @@
      "French"
     ]
    ]
+  },
+  {
+   "id": "source/peyroulou-setif-guelma-2008",
+   "kind": "article",
+   "label": "Jean-Pierre Peyroulou, “Setif and Guelma (May 1945)” (2008)",
+   "desc": "A study in the online encyclopedia Mass Violence and Resistance of Sciences Po, of 26 March 2008; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.sciencespo.fr/mass-violence-war-massacre-resistance/en/news/setif-and-guelma-may-1945/",
+   "publisher": "Sciences Po",
+   "facts": [
+    [
+     "author",
+     "Jean-Pierre Peyroulou"
+    ],
+    [
+     "year",
+     "2008"
+    ],
+    [
+     "language",
+     "English"
+    ]
+   ]
+  },
+  {
+   "id": "source/texier-planche-review-2007",
+   "kind": "article",
+   "label": "Nicolas Texier, review of Jean-Louis Planche, “Sétif 1945” (2007)",
+   "desc": "A review in the Revue historique des armées, number 246; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/rha/2733",
+   "publisher": "Revue historique des armées",
+   "facts": [
+    [
+     "author",
+     "Nicolas Texier"
+    ],
+    [
+     "year",
+     "2007"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/remaoun-insaniyat-2020",
+   "kind": "article",
+   "label": "Hassan Remaoun, review of a book on May 1945 (2020)",
+   "desc": "A review in the journal Insaniyat, number 89, pages 99 to 106; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://journals.openedition.org/insaniyat/24120",
+   "publisher": "Insaniyat",
+   "facts": [
+    [
+     "author",
+     "Hassan Remaoun"
+    ],
+    [
+     "year",
+     "2020"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/elysee-setif-2026",
+   "kind": "web-page",
+   "label": "Presidency of France, statement of 8 May 2026 on Sétif, Guelma and Kherrata",
+   "desc": "The statement on the visit of a minister to Sétif; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://www.elysee.fr/emmanuel-macron/2026/05/08/le-president-de-la-republique-a-charge-la-ministre-deleguee-aupres-de-la-ministre-des-armees-et-des-anciens-combattants-mme-alice-rufo-de-se-rendre-en-algerie-ce-8-mai",
+   "publisher": "Presidency of the French Republic",
+   "facts": [
+    [
+     "author",
+     "Presidency of the French Republic"
+    ],
+    [
+     "date",
+     "8 May 2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
+  },
+  {
+   "id": "source/tebboune-message-2026",
+   "kind": "web-page",
+   "label": "President of Algeria, message of 7 May 2026 for the National Day of Memory",
+   "desc": "The message as the state news agency Algérie Presse Service prints it in French; it was read for its facts, and it is linked",
+   "lic": "read-only",
+   "url": "https://fr.allafrica.com/stories/202605080055.html",
+   "publisher": "Algérie Presse Service",
+   "facts": [
+    [
+     "author",
+     "Presidency of Algeria"
+    ],
+    [
+     "date",
+     "7 May 2026"
+    ],
+    [
+     "language",
+     "French"
+    ]
+   ]
   }
  ]
 }
