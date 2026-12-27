@@ -1,0 +1,57 @@
+{
+ "about": "The periods of The Share. The thin slice holds the period of its subject and the one after it, in which the records of Sedrata and of the Ibadi chronicle stand; the others follow with their records. The titles are those of docs/engineering/01-concept.md, section 4; the years are read from Wikidata, and the cut of time into periods is the museum's own.",
+ "first_sure_year": 777,
+ "first_dated_year": 777,
+ "chapters": [
+  {
+   "n": 1,
+   "id": "period/rustamids-of-tahert-and-their-neighbours",
+   "label": "The Rustamids of Tahert and their neighbours",
+   "long": "The years in which the house of Rustam ruled from Tahert.",
+   "start": 777,
+   "end": 909,
+   "src": {
+    "start": {
+     "wikidata": "Q940123",
+     "label": "Rustamid dynasty",
+     "note": "Wikidata gives 777 as a year in which it began, beside 767, and 909 as the year in which it ended."
+    },
+    "end": {
+     "wikidata": "Q940123",
+     "label": "Rustamid dynasty",
+     "note": "Wikidata gives 777 as a year in which it began, beside 767, and 909 as the year in which it ended."
+    }
+   }
+  },
+  {
+   "n": 2,
+   "id": "period/fatimids-zirids-and-hammadids",
+   "label": "Fatimids, Zirids and Hammadids",
+   "long": "The years from the end of the Rustamid house at Tahert to the end of the Hammadid house at Béjaïa.",
+   "start": 909,
+   "end": 1152,
+   "src": {
+    "start": {
+     "wikidata": "Q940123",
+     "label": "Rustamid dynasty",
+     "note": "Wikidata gives 777 as a year in which it began, beside 767, and 909 as the year in which it ended."
+    },
+    "end": {
+     "wikidata": "Q588672",
+     "label": "Hammadid dynasty",
+     "note": "Wikidata gives 1152 as the year in which it ended."
+    }
+   }
+  }
+ ],
+ "words": [
+  [
+   "rustamid|rostemid|rostémid",
+   "period/rustamids-of-tahert-and-their-neighbours"
+  ],
+  [
+   "hammadid|zirid",
+   "period/fatimids-zirids-and-hammadids"
+  ]
+ ]
+}

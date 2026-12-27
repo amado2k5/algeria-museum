@@ -1,0 +1,10 @@
+{
+ "v": 1,
+ "about": "What The Share promises its visitors, for the smoke test of a deploy. It has no atlas of tiles (its map is drawn from one small file of the build) and no media yet. The page between two records asks the graph service.",
+ "families": { "share": "/share/", "land": "/region/", "period": "/period/", "place": "/place/", "monument": "/monument/", "object": "/object/", "holder": "/holder/", "person": "/person/", "event": "/event/", "work": "/work/", "source": "/source/", "story": "/story/", "names": "/ledger/" },
+ "search": ["/search/index.json", "/search/guides.json", "/search/map.json"],
+ "atlas": false,
+ "media": false,
+ "texts": { "index": "/search/text/index.json", "word": "manuscript" },
+ "graph": { "record": "place/tahert" }
+}

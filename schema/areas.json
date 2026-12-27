@@ -1,0 +1,54 @@
+{
+ "about": "The lands of The Share, in the words of docs/engineering/01-concept.md, section 5, and in its order. No province is given to a land yet: that is fixed from the gazetteer with the first import. Until then a place states its own land.",
+ "areas": [
+  {
+   "id": "area/coast-and-tell",
+   "order": 1,
+   "label": "The coast and the Tell",
+   "units": [],
+   "note": "The coast of the Mediterranean and the hills and plains behind it."
+  },
+  {
+   "id": "area/kabylia",
+   "order": 2,
+   "label": "Kabylia",
+   "units": [],
+   "note": "The mountains east of Algiers."
+  },
+  {
+   "id": "area/aures-and-east",
+   "order": 3,
+   "label": "The Aurès and the east",
+   "units": [],
+   "note": "The massif of the Aurès and the east of the country."
+  },
+  {
+   "id": "area/west",
+   "order": 4,
+   "label": "The west, with Oran and Tlemcen",
+   "units": [],
+   "note": "The west of the country, with Oran and Tlemcen."
+  },
+  {
+   "id": "area/high-plateaux",
+   "order": 5,
+   "label": "The High Plateaux",
+   "units": [],
+   "note": "The high plains between the mountains of the Tell and the Saharan Atlas."
+  },
+  {
+   "id": "area/saharan-atlas-and-northern-oases",
+   "order": 6,
+   "label": "The Saharan Atlas and the northern oases",
+   "units": [],
+   "note": "The Saharan Atlas and the oases at its foot, with the M'zab, the Souf and the Ziban."
+  },
+  {
+   "id": "area/deep-sahara",
+   "order": 7,
+   "label": "The deep Sahara",
+   "units": [],
+   "note": "The Touat, the Gourara, the Tidikelt, the Hoggar and the Tassili n'Ajjer."
+  }
+ ]
+}

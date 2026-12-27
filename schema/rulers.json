@@ -1,0 +1,21 @@
+{
+ "about": "The rulers of the land in the thin slice: the imams of the house of Rustam.",
+ "offices": [],
+ "office_facts": [],
+ "generic_offices": [],
+ "ruler_of": [
+  "state/rustamids"
+ ],
+ "words": [],
+ "consort": [],
+ "houses": [
+  "state/rustamids"
+ ],
+ "doubt": [],
+ "exclude": [],
+ "jurisdictions": [],
+ "about_dates": {
+  "qualifier": "",
+  "values": []
+ }
+}

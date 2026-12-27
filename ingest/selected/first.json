@@ -1,0 +1,1888 @@
+{
+ "v": 1,
+ "about": "The first records of The Share: Tahert, Tiaret with its district and province, Sedrata, the Rustamid house and its imams, two chronicles and their writers, the founding of the city, its mosque, three objects and two holders. Each was written from single pages that were opened to cite a fact; the harvest of Algeria has not started.",
+ "by": "Claude Opus 5.6",
+ "model": "claude-opus-5-6",
+ "records": [
+  {
+   "id": "place/tahert",
+   "kind": "ancient-city",
+   "label": "Tahert",
+   "imp": 1,
+   "names": [
+    {
+     "t": "تاهرت",
+     "lang": "ar",
+     "s": 1
+    },
+    {
+     "t": "Tihert",
+     "lang": "fr",
+     "type": "variant",
+     "s": 0
+    },
+    {
+     "t": "Tahart",
+     "lang": "en",
+     "type": "variant",
+     "s": 2
+    }
+   ],
+   "desc": "The city from which the Rustamid imams ruled. Its ruins lie at Tagdemt, a few kilometres west of Tiaret.",
+   "geo": [
+    35.3356,
+    1.2272
+   ],
+   "facts": [
+    {
+     "k": "elevation",
+     "v": 1200,
+     "u": "m",
+     "s": 0
+    },
+    {
+     "k": "protected since",
+     "v": "26 December 1978",
+     "s": 0
+    },
+    {
+     "k": "gates",
+     "v": "four, as al-Bakri writes in 1068",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 5
+     }
+    ],
+    [
+     "located_in",
+     "place/tiaret-province",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "near",
+     "place/tiaret",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3513903",
+     "line": "wikidata/Q3513903.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Tahert.html",
+     "loc": "the article Tahert, revision 242451808"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3513903.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/al-bakri-de-slane-1913",
+     "line": "ia/bekri-fr.txt",
+     "loc": "pages 138 to 141"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/tiaret",
+   "kind": "city",
+   "label": "Tiaret",
+   "imp": 1,
+   "names": [
+    {
+     "t": "تيارت",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A city on the High Plateaux. Al-Bakri calls the older town here Old Tahert; the imams built their own city west of it.",
+   "geo": [
+    35.3667,
+    1.3167
+   ],
+   "facts": [
+    {
+     "k": "elevation",
+     "v": 1200,
+     "u": "m",
+     "s": 0
+    },
+    {
+     "k": "population in 2008",
+     "v": 178915,
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "located_in",
+     "place/tiaret-district",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q565568",
+     "line": "wikidata/Q565568.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q565568.json"
+    },
+    {
+     "id": "source/al-bakri-de-slane-1913",
+     "line": "ia/bekri-fr.txt",
+     "loc": "pages 138 to 141"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3019917.json"
+    }
+   ]
+  },
+  {
+   "id": "place/tiaret-district",
+   "kind": "district",
+   "label": "Tiaret District",
+   "imp": 3,
+   "desc": "A district of Tiaret Province. The city of Tiaret is its seat.",
+   "geo": [
+    35.3879,
+    1.3228
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "located_in",
+     "place/tiaret-province",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3019917",
+     "line": "wikidata/Q3019917.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3019917.json"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/tiaret-province",
+   "kind": "province",
+   "label": "Tiaret Province",
+   "imp": 2,
+   "names": [
+    {
+     "t": "ولاية تيارت",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A province of Algeria. The city of Tiaret is its seat, and the ruins of Tahert lie in it.",
+   "geo": [
+    35.375,
+    1.325
+   ],
+   "facts": [
+    {
+     "k": "population in 2008",
+     "v": 846823,
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q233258",
+     "line": "wikidata/Q233258.json"
+    }
+   },
+   "x": {
+    "unit": "tiaret",
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q233258.json"
+    },
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Tahert.html",
+     "loc": "the article Tahert, revision 242451808"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "place/sedrata",
+   "kind": "ancient-city",
+   "label": "Sedrata",
+   "imp": 1,
+   "names": [
+    {
+     "t": "Isedraten",
+     "lang": "ber-Latn",
+     "s": 0
+    },
+    {
+     "t": "Sédrata",
+     "lang": "fr",
+     "type": "variant",
+     "s": 0
+    }
+   ],
+   "desc": "A city of the Ibadis near Ouargla, now under the sand. Its ruins hold walls of carved stucco.",
+   "geo": [
+    31.8,
+    5.4
+   ],
+   "facts": [
+    {
+     "k": "distance from Ouargla",
+     "v": "14 km to the south",
+     "s": 0
+    },
+    {
+     "k": "protected area",
+     "v": "4,152 hectares",
+     "s": 0
+    },
+    {
+     "k": "excavated by",
+     "v": "Marguerite van Berchem, in the 1950s, among others",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_area",
+     "area/saharan-atlas-and-northern-oases",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "in_period",
+     "period/fatimids-zirids-and-hammadids",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q109044117",
+     "line": "wikidata/Q109044117.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Sedrata_Ouargla.html",
+     "loc": "the article Sédrata (Ouargla), revision 241160164"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q109044117.json"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "state/rustamids",
+   "kind": "dynasty",
+   "label": "Rustamids",
+   "imp": 1,
+   "names": [
+    {
+     "t": "الرستميون",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "الإمامة الرستمية",
+     "lang": "ar",
+     "type": "variant",
+     "s": 1
+    },
+    {
+     "t": "Rostémides",
+     "lang": "fr",
+     "type": "variant",
+     "s": 8
+    }
+   ],
+   "desc": "The house of Ibadi imams that ruled from Tahert until 909.",
+   "start": {
+    "y": 777,
+    "s": 0
+   },
+   "end": {
+    "y": 909,
+    "s": 0
+   },
+   "rel": [
+    [
+     "seat_at",
+     "place/tahert",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 7
+     }
+    ],
+    [
+     "reached",
+     "area/high-plateaux",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q940123",
+     "line": "wikidata/Q940123.json"
+    }
+   },
+   "x": {
+    "frame": "ibadis-of-tahert",
+    "tensions": [
+     "were-the-ibadis-kharijites"
+    ],
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q940123.json"
+    },
+    {
+     "id": "source/ibn-al-saghir-motylinski-1907",
+     "line": "ia/ibn-saghir.txt",
+     "loc": "pages 63 to 69"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "pages 49 to 77"
+    },
+    {
+     "id": "source/ibn-khaldun-de-slane-1852",
+     "line": "ia/ibn-khaldun-1.txt",
+     "loc": "pages 241 to 243"
+    },
+    {
+     "id": "source/ibn-idhari-fagnan-1901",
+     "line": "ia/bayan-1.txt",
+     "loc": "pages 209, 210, 283 and 284"
+    },
+    {
+     "id": "source/al-bakri-de-slane-1913",
+     "line": "ia/bekri-fr.txt",
+     "loc": "pages 138 to 141"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Rostemides.html",
+     "loc": "the article Rostémides, revision 242591629"
+    }
+   ]
+  },
+  {
+   "id": "person/abd-al-rahman-ibn-rustam",
+   "kind": "person",
+   "label": "Abd al-Rahman ibn Rustam",
+   "imp": 1,
+   "names": [
+    {
+     "t": "عبد الرحمن بن رستم",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The first imam of Tahert. The chronicles say that he was chosen because he had no tribe behind him.",
+   "facts": [
+    {
+     "k": "chosen as imam",
+     "v": "in 160 of the Hijra, or at the beginning of 162, as Abu Zakariyya writes",
+     "s": 2
+    },
+    {
+     "k": "died",
+     "v": "about 784 or 785 by one count, 788 by another",
+     "s": 3
+    }
+   ],
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 776,
+      "to": 788,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "lived_in",
+     "place/tahert",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3147457",
+     "line": "wikidata/Q3147457.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 2,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3147457.json"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "pages 49 to 54"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Abd_al-Rahman_ibn_Rustam.html",
+     "loc": "the article Abd al-Rahman ibn Rustam, revision 1390266080"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/abd-al-wahhab-ibn-abd-al-rahman",
+   "kind": "person",
+   "label": "Abd al-Wahhab ibn Abd al-Rahman",
+   "imp": 1,
+   "names": [
+    {
+     "t": "عبد الوهاب بن عبد الرحمن",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The second imam of Tahert, son of the first. He was chosen after a council of six that his father had named.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 788,
+      "to": 824,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 4
+     }
+    ],
+    [
+     "child_of",
+     "person/abd-al-rahman-ibn-rustam",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/tahert",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12224124",
+     "line": "wikidata/Q12224124.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 2,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q12224124.json"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "pages 54 to 77"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Abd_al-Wahhab_ibn_Abd_al-Rahman.html",
+     "loc": "the article Abd al-Wahhab ibn Abd al-Rahman, revision 1386805329"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/aflah-ibn-abd-al-wahhab",
+   "kind": "person",
+   "label": "Aflah ibn Abd al-Wahhab",
+   "imp": 2,
+   "names": [
+    {
+     "t": "أفلح بن عبد الوهاب",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The third imam of Tahert, son of the second. No imam of the house ruled longer.",
+   "facts": [
+    {
+     "k": "work",
+     "v": "built farm buildings and widened the watering of the fields",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 824,
+      "to": 872,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "child_of",
+     "person/abd-al-wahhab-ibn-abd-al-rahman",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "lived_in",
+     "place/tahert",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q6825132",
+     "line": "wikidata/Q6825132.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q6825132.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Aflah_ibn_Abd_al-Wahhab.html",
+     "loc": "the article Aflah ibn Abd al-Wahhab, revision 1346951533"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/abu-bakr-ibn-aflah",
+   "kind": "person",
+   "label": "Abu Bakr ibn Aflah",
+   "imp": 3,
+   "names": [
+    {
+     "t": "أبو بكر بن الأفلح",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The fourth imam of Tahert, a son of Aflah.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 872,
+      "to": 874,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 2
+     }
+    ],
+    [
+     "child_of",
+     "person/aflah-ibn-abd-al-wahhab",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12177889",
+     "line": "wikidata/Q12177889.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q12177889.json"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/muhammad-abu-al-yaqzan-ibn-aflah",
+   "kind": "person",
+   "label": "Muhammad Abu al-Yaqzan ibn Aflah",
+   "imp": 2,
+   "names": [
+    {
+     "t": "أبو اليقظان محمد بن الأفلح",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "The fifth imam of Tahert, a son of Aflah. The chronicler Ibn al-Saghir knew the last years of his rule.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 874,
+      "to": 894,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "child_of",
+     "person/aflah-ibn-abd-al-wahhab",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12177848",
+     "line": "wikidata/Q12177848.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 2,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q12177848.json"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Ibn_al-Saghir.html",
+     "loc": "the article Ibn al-Saghir, revision 1380609174"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/yusuf-abu-hatim-ibn-muhammad",
+   "kind": "person",
+   "label": "Yusuf Abu Hatim ibn Muhammad",
+   "imp": 3,
+   "desc": "An imam of Tahert, son of Muhammad Abu al-Yaqzan. He ruled twice.",
+   "facts": [
+    {
+     "k": "years as imam",
+     "v": "894 to 895, and again 899 to 906",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 894,
+      "to": 895,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "child_of",
+     "person/muhammad-abu-al-yaqzan-ibn-aflah",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/yaqub-ibn-aflah",
+   "kind": "person",
+   "label": "Ya'qub ibn Aflah",
+   "imp": 2,
+   "names": [
+    {
+     "t": "يعقوب بن الأفلح",
+     "lang": "ar",
+     "s": 1
+    }
+   ],
+   "desc": "An imam of Tahert, a son of Aflah, who ruled between the two reigns of his nephew. Later he went to Ouargla.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 895,
+      "to": 899,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "child_of",
+     "person/aflah-ibn-abd-al-wahhab",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q12251896",
+     "line": "wikidata/Q12251896.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 2,
+     "ext": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q12251896.json"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "pages 251 to 260"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/yaqzan-ibn-muhammad",
+   "kind": "person",
+   "label": "Yaqzan ibn Muhammad",
+   "imp": 2,
+   "desc": "The imam who ruled at Tahert when the army of the Fatimids came in 909.",
+   "rel": [
+    [
+     "ruler_of",
+     "state/rustamids",
+     {
+      "from": 906,
+      "to": 909,
+      "s": 0
+     }
+    ],
+    [
+     "member_of",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "child_of",
+     "person/muhammad-abu-al-yaqzan-ibn-aflah",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Rustamid_dynasty.html",
+     "loc": "the article Rustamid dynasty, revision 1389558796"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/ibn-al-saghir",
+   "kind": "person",
+   "label": "Ibn al-Saghir",
+   "imp": 2,
+   "names": [
+    {
+     "t": "ابن الصغير",
+     "lang": "ar",
+     "s": 2
+    }
+   ],
+   "desc": "A historian who lived at Tahert under its last imams and wrote down their history. He did not belong to the Ibadi community.",
+   "rel": [
+    [
+     "lived_in",
+     "place/tahert",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 3
+     }
+    ]
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q20003189",
+     "line": "wikidata/Q20003189.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q20003189.json"
+    },
+    {
+     "id": "source/ibn-al-saghir-motylinski-1907",
+     "line": "ia/ibn-saghir.txt",
+     "loc": "the preface, pages 3 to 8"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Ibn_al-Saghir.html",
+     "loc": "the article Ibn al-Saghir, revision 1380609174"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "person/abu-zakariyya-al-warjalani",
+   "kind": "person",
+   "label": "Abu Zakariyya al-Warjalani",
+   "imp": 2,
+   "desc": "An Ibadi historian of the oasis of Ouargla. His chronicle tells the history of the imams from inside their community.",
+   "facts": [
+    {
+     "k": "wrote",
+     "v": "in the second half of the 11th century or at the turn of the 12th",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "in_period",
+     "period/fatimids-zirids-and-hammadids",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/prevost-manu-2012",
+     "line": "openedition/prevost-remmm-7825.html",
+     "loc": "paragraph 4"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "the whole book"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "event/founding-of-tahert",
+   "kind": "founding",
+   "label": "The founding of Tahert",
+   "imp": 1,
+   "desc": "The Ibadis of the Maghreb built a city for their imam beside an older town of the same name.",
+   "start": {
+    "y": 777,
+    "note": "the year 161 of the Hijra, as Ibn Idhari gives it",
+    "s": 0
+   },
+   "facts": [
+    {
+     "k": "year as Ibn Khaldun gives it",
+     "v": "144 of the Hijra, 761 or 762",
+     "s": 1
+    },
+    {
+     "k": "mosque",
+     "v": "its place was drawn by lot among four, as Abu Zakariyya tells",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "occurred_at",
+     "place/tahert",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "had_participant",
+     "person/abd-al-rahman-ibn-rustam",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 3
+    }
+   },
+   "src": [
+    {
+     "id": "source/ibn-idhari-fagnan-1901",
+     "line": "ia/bayan-1.txt",
+     "loc": "page 283"
+    },
+    {
+     "id": "source/ibn-khaldun-de-slane-1852",
+     "line": "ia/ibn-khaldun-1.txt",
+     "loc": "page 242"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "pages 49 to 51"
+    },
+    {
+     "id": "source/al-bakri-de-slane-1913",
+     "line": "ia/bekri-fr.txt",
+     "loc": "pages 139 to 141"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "work/chronicle-of-ibn-al-saghir",
+   "kind": "chronicle",
+   "label": "The chronicle of Ibn al-Saghir",
+   "imp": 2,
+   "names": [
+    {
+     "t": "Akhbar al-Aʾimma al-Rustamiyyin",
+     "lang": "ar-Latn",
+     "s": 1
+    }
+   ],
+   "desc": "The oldest history of the Ibadis of the Maghreb, written at Tahert about 903 by a man who had seen the last imams.",
+   "start": {
+    "y": 903,
+    "p": "circa",
+    "note": "about 290 of the Hijra",
+    "s": 0
+   },
+   "facts": [
+    {
+     "k": "language",
+     "v": "Arabic",
+     "s": 0
+    },
+    {
+     "k": "French translation",
+     "v": "by Adolphe de Calassanti-Motylinski, Paris, 1907",
+     "s": 0
+    },
+    {
+     "k": "manuscript",
+     "v": "one copy, in the M'zab, was known to the translator",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "written_by",
+     "person/ibn-al-saghir",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "about",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/ibn-al-saghir-motylinski-1907",
+     "line": "ia/ibn-saghir.txt",
+     "loc": "the preface, pages 3 to 8"
+    },
+    {
+     "id": "source/wikipedia-en",
+     "line": "wikipedia/Ibn_al-Saghir.html",
+     "loc": "the article Ibn al-Saghir, revision 1380609174"
+    }
+   ]
+  },
+  {
+   "id": "work/chronicle-of-abu-zakariyya",
+   "kind": "chronicle",
+   "label": "The chronicle of Abu Zakariyya",
+   "imp": 2,
+   "desc": "A history of the Ibadis of the Maghreb and their imams, written by one of them at Ouargla.",
+   "facts": [
+    {
+     "k": "written",
+     "v": "in the second half of the 11th century or at the turn of the 12th",
+     "s": 0
+    },
+    {
+     "k": "French translation",
+     "v": "by Émile Masqueray, Algiers, 1879",
+     "s": 1
+    }
+   ],
+   "rel": [
+    [
+     "written_by",
+     "person/abu-zakariyya-al-warjalani",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "about",
+     "state/rustamids",
+     {
+      "s": 1
+     }
+    ],
+    [
+     "in_period",
+     "period/fatimids-zirids-and-hammadids",
+     {
+      "s": 2
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 1
+    }
+   },
+   "src": [
+    {
+     "id": "source/prevost-manu-2012",
+     "line": "openedition/prevost-remmm-7825.html",
+     "loc": "paragraph 4"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "the title page"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "monument/mosque-of-tahert",
+   "kind": "mosque",
+   "label": "The mosque of Tahert",
+   "imp": 2,
+   "desc": "The great mosque of the imams. It had four naves, and its beams came from the forest that had stood on the place.",
+   "facts": [
+    {
+     "k": "naves",
+     "v": "four",
+     "s": 0
+    },
+    {
+     "k": "last seen",
+     "v": "still standing when al-Bakri wrote, in 1068",
+     "s": 0
+    },
+    {
+     "k": "its place",
+     "v": "drawn by lot among four, as Abu Zakariyya tells",
+     "s": 2
+    }
+   ],
+   "rel": [
+    [
+     "located_in",
+     "place/tahert",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_area",
+     "area/high-plateaux",
+     {
+      "s": 3
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 4
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/al-bakri-de-slane-1913",
+     "line": "ia/bekri-fr.txt",
+     "loc": "pages 139 to 141"
+    },
+    {
+     "id": "source/ibn-idhari-fagnan-1901",
+     "line": "ia/bayan-1.txt",
+     "loc": "pages 283 and 284"
+    },
+    {
+     "id": "source/abu-zakariyya-masqueray-1879",
+     "line": "ia/abou-zakaria.txt",
+     "loc": "page 51"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/bronze-coin-struck-at-tahert",
+   "kind": "coin",
+   "label": "Bronze coin struck at Tahert",
+   "imp": 2,
+   "desc": "A coin struck at Tahert in the name of the imam Abd al-Wahhab.",
+   "facts": [
+    {
+     "k": "material",
+     "v": "bronze",
+     "s": 0
+    },
+    {
+     "k": "dated",
+     "v": "between 168 and 208 of the Hijra, 784 to 824",
+     "s": 0
+    },
+    {
+     "k": "published by",
+     "v": "Ludovic Liétard, in the Journal of the Oriental Numismatic Society, number 220 (2014), pages 20 to 22",
+     "s": 0
+    },
+    {
+     "k": "companion piece",
+     "v": "a coin in the same name struck at Tlemcen",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "minted_at",
+     "place/tahert",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_reign_of",
+     "person/abd-al-wahhab-ibn-abd-al-rahman",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "under_state",
+     "state/rustamids",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/rustamids-of-tahert-and-their-neighbours",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Rostemides.html",
+     "loc": "the article Rostémides, revision 242591629"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/niche-from-sedrata",
+   "kind": "architectural-element",
+   "label": "Niche from Sedrata",
+   "imp": 2,
+   "desc": "A niche of carved stucco from a building at Sedrata.",
+   "facts": [
+    {
+     "k": "material",
+     "v": "stucco",
+     "s": 0
+    },
+    {
+     "k": "date of the stuccos of Sedrata",
+     "v": "10th to 12th century",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "found_at",
+     "place/sedrata",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "held_by",
+     "holder/national-museum-of-antiquities-and-islamic-arts",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/fatimids-zirids-and-hammadids",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Sedrata_Ouargla.html",
+     "loc": "the article Sédrata (Ouargla), revision 241160164"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "object/wall-panel-from-sedrata",
+   "kind": "architectural-element",
+   "label": "Wall panel from Sedrata",
+   "imp": 2,
+   "desc": "A panel of a wall at Sedrata, from the digs of Marguerite van Berchem in 1951 and 1952.",
+   "facts": [
+    {
+     "k": "found",
+     "v": "in the digs of Marguerite van Berchem, 1951 to 1952",
+     "s": 0
+    },
+    {
+     "k": "date of the stuccos of Sedrata",
+     "v": "10th to 12th century",
+     "s": 0
+    }
+   ],
+   "rel": [
+    [
+     "found_at",
+     "place/sedrata",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "held_by",
+     "holder/louvre",
+     {
+      "s": 0
+     }
+    ],
+    [
+     "in_period",
+     "period/fatimids-zirids-and-hammadids",
+     {
+      "s": 1
+     }
+    ]
+   ],
+   "x": {
+    "s": {
+     "desc": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Sedrata_Ouargla.html",
+     "loc": "the article Sédrata (Ouargla), revision 241160164"
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the periods of the museum",
+     "note": "The period in which a record stands is a choice of the museum."
+    },
+    {
+     "id": "source/algeria-museum",
+     "loc": "the lands of the museum",
+     "note": "The land in which a record stands is a choice of the museum."
+    }
+   ]
+  },
+  {
+   "id": "holder/national-museum-of-antiquities-and-islamic-arts",
+   "kind": "museum",
+   "label": "National Museum of Antiquities and Islamic Arts",
+   "imp": 2,
+   "names": [
+    {
+     "t": "المتحف الوطني للاثار القديمة و الفنون الاسلامية",
+     "lang": "ar",
+     "s": 0
+    },
+    {
+     "t": "Musée national des Antiquités et des Arts islamiques",
+     "lang": "fr",
+     "s": 1
+    }
+   ],
+   "desc": "A museum in Algiers, opened in 1897. It keeps finds from sites all over Algeria.",
+   "geo": [
+    36.7614,
+    3.0461
+   ],
+   "facts": [
+    {
+     "k": "city",
+     "v": "Algiers",
+     "s": 0
+    },
+    {
+     "k": "country",
+     "v": "Algeria",
+     "s": 0
+    },
+    {
+     "k": "opened",
+     "v": "1897",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q3330723",
+     "line": "wikidata/Q3330723.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 1,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q3330723.json"
+    },
+    {
+     "id": "source/wikipedia-fr",
+     "line": "wikipedia-fr/Musee_national_des_antiquites_et_des_arts_islamiques.html",
+     "loc": "the article Musée national des Antiquités et des Arts islamiques, revision 242285936"
+    }
+   ]
+  },
+  {
+   "id": "holder/louvre",
+   "kind": "museum",
+   "label": "Louvre",
+   "imp": 2,
+   "names": [
+    {
+     "t": "متحف اللوفر",
+     "lang": "ar",
+     "s": 0
+    }
+   ],
+   "desc": "A museum in Paris, opened in 1793.",
+   "geo": [
+    48.8611,
+    2.3358
+   ],
+   "facts": [
+    {
+     "k": "city",
+     "v": "Paris",
+     "s": 0
+    },
+    {
+     "k": "country",
+     "v": "France",
+     "s": 0
+    },
+    {
+     "k": "opened",
+     "v": "1793",
+     "s": 0
+    }
+   ],
+   "ext": {
+    "wikidata": {
+     "id": "Q19675",
+     "line": "wikidata/Q19675.json"
+    }
+   },
+   "x": {
+    "s": {
+     "desc": 0,
+     "ext": 0,
+     "geo": 0
+    }
+   },
+   "src": [
+    {
+     "id": "source/wikidata",
+     "line": "wikidata/Q19675.json"
+    }
+   ]
+  }
+ ]
+}

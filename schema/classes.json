@@ -1,0 +1,29 @@
+{
+ "about": "The museum's own words for the classes. What a class means is the engine's.",
+ "classes": {
+  "period": {
+   "label": "period",
+   "plural": "periods"
+  },
+  "area": {
+   "label": "land",
+   "plural": "lands"
+  },
+  "monument": {
+   "label": "monument or site",
+   "plural": "monuments and sites"
+  },
+  "topic": {
+   "label": "subject",
+   "plural": "subjects"
+  },
+  "route": {
+   "label": "road",
+   "plural": "roads"
+  },
+  "group": {
+   "label": "people or institution",
+   "plural": "peoples and institutions"
+  }
+ }
+}

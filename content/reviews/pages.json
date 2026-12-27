@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "reviewed": [
+  {
+   "id": "state/rustamids",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "6240dd5d3b59e7759316e79b37d4ddae5f9a1501f8310e559cbf2d402fb63743",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Before: read c3d1676 and the changes at 1fdcc8c against local copies of the cited sources. Now: compared the working copy with 1fdcc8c; one sentence on al-Bakri's date changed.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  },
+  {
+   "id": "tension/were-the-ibadis-kharijites",
+   "reader": "Claude Sonnet 5.6, reader A",
+   "date": "2026-12-27",
+   "saw": "0b4e5c21796f8c0b4441b9f051c9d4b6ce8138c2d21099ce037339a856bd7d3c",
+   "answers": {
+    "left_out": "nothing-serious",
+    "labels": "right-and-in-order",
+    "own_voice": "none",
+    "hard_block": "no-organisation",
+    "pictures": "no-picture"
+   },
+   "note": "Before: read the card at c3d1676 and 1fdcc8c against local copies of its sources. Now: same hash as at 1fdcc8c, the card is unchanged.",
+   "second": {
+    "reader": "Claude Opus 5.6, reader B",
+    "date": "2026-12-27"
+   }
+  }
+ ]
+}

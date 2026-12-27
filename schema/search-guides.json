@@ -1,0 +1,86 @@
+{
+ "about": "The questions that the search of The Share must answer, each with the page that must stand first (docs/engineering/03-information-architecture.md, section 2.31). They prove the spellings of schema/search.json on the names of the thin slice. The museum has no subject guide and no list of people to start with yet.",
+ "guides": [],
+ "first": [
+  {
+   "words": [
+    "Aflah"
+   ],
+   "to": [
+    "person/aflah-ibn-abd-al-wahhab"
+   ]
+  },
+  {
+   "words": [
+    "Abderrahmane ibn Rostom",
+    "Ibn Rostom",
+    "Abderrahmane",
+    "Abderrahman"
+   ],
+   "to": [
+    "person/abd-al-rahman-ibn-rustam"
+   ]
+  }
+ ],
+ "start": {
+  "people": {}
+ },
+ "typed": [
+  [
+   "Tahert",
+   "/place/tahert/"
+  ],
+  [
+   "Tihert",
+   "/place/tahert/"
+  ],
+  [
+   "Tahart",
+   "/place/tahert/"
+  ],
+  [
+   "تاهرت",
+   "/place/tahert/"
+  ],
+  [
+   "Tiaret",
+   "/place/tiaret/"
+  ],
+  [
+   "تيارت",
+   "/place/tiaret/"
+  ],
+  [
+   "Sedrata",
+   "/place/sedrata/"
+  ],
+  [
+   "Sédrata",
+   "/place/sedrata/"
+  ],
+  [
+   "Abd al-Rahman ibn Rustam",
+   "/person/abd-al-rahman-ibn-rustam/"
+  ],
+  [
+   "عبد الرحمن بن رستم",
+   "/person/abd-al-rahman-ibn-rustam/"
+  ],
+  [
+   "Abderrahmane ibn Rostom",
+   "/person/abd-al-rahman-ibn-rustam/"
+  ],
+  [
+   "Aflah",
+   "/person/aflah-ibn-abd-al-wahhab/"
+  ],
+  [
+   "Ibn al-Saghir",
+   "/person/ibn-al-saghir/"
+  ],
+  [
+   "Louvre",
+   "/holder/louvre/"
+  ]
+ ]
+}
