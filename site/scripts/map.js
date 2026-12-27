@@ -17,7 +17,7 @@ root.setAttribute('data-map-ready', '');
 
 function start({ frame, places }) {
   let view = asked() ?? frame;
-  let chosen = places.find((p) => p.id === new URLSearchParams(location.search).get('at'));
+  let chosen = named();
   const status = el('p', { role: 'status' });
   const picked = el('p', { class: 'picked' });
   const back = el('button', { type: 'button' }, S.whole);
@@ -38,8 +38,9 @@ function start({ frame, places }) {
   sheet.append(grid, ...points.map((x) => x.g));
   /** The chosen point lies above its neighbours, and keeps the focus. */
   function onTop(g) { const had = document.activeElement === g; if (sheet.lastChild !== g) sheet.append(g); if (had) g.focus(); }
-  if (chosen) onTop(points.find((x) => x.p === chosen).g);
 
+  /** "#<class>/<slug>" chooses the point of a record. What stands behind the # never reaches a server. */
+  function named() { return places.find((p) => p.id === location.hash.slice(1)); }
   /** "#box=west,south,east,north" opens the map at a part of it. */
   function asked() {
     const b = new URLSearchParams(location.hash.slice(1)).get('box')?.split(',').map(Number);
@@ -89,7 +90,9 @@ function start({ frame, places }) {
   }
   let width = 0;
   new ResizeObserver(() => { if (box.clientWidth !== width) { width = box.clientWidth; draw(); } }).observe(box);
-  addEventListener('hashchange', () => { view = asked() ?? view; draw(); });
+  const come = () => { if (chosen && chosen === named()) { onTop(points.find((x) => x.p === chosen).g); box.scrollIntoView({ block: 'center' }); } };
+  addEventListener('hashchange', () => { view = asked() ?? view; chosen = named() ?? chosen; draw(); come(); });
   width = box.clientWidth;
   draw();
+  come();
 }

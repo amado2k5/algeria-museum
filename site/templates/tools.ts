@@ -41,7 +41,7 @@ export function mapPage(ctx: Ctx): void {
 <section class="block wide" aria-label="${t('map.title')}"><noscript><p class="m-notice">${t('map.noscript')}</p></noscript>
 <div id="map" class="needs-script" data-fills="map" data-strings="${words('map', ['one', 'many', 'none', 'whole', 'failed', 'closer', 'wider', 'west', 'east', 'north', 'south', 'label', 'rough', 'degN', 'degS', 'degE', 'degW'])}"></div></section>
 ${block('silent', t('map.silent'), h`<p>${t('map.silent.text')}</p><p>${t('map.silent.rough')}</p>`)}
-${block('lands', t('share.region'), h`<ul class="lands">${store.areas.map((a) => { const all = store.inArea.get(a.id) ?? []; return h`<li><a href="${areaUrl(a)}">${a.label}</a> <span class="n">${num(all.length)}</span>${still(store, points.filter((r) => r.area === a.id), t('still.land', a.label))}</li>`; })}</ul>`, 'wide')}
+${block('lands', t('share.region'), h`<ul class="lands">${store.areas.map((a) => { const all = store.inArea.get(a.id) ?? []; return h`<li><a href="${areaUrl(a)}">${a.label}</a> <span class="n">${num(all.length)}</span>${still(store, points.filter((r) => r.area === a.id), t('still.land', a.label), true)}</li>`; })}</ul>`, 'wide')}
 ${block('sources', t('map.sources'), h`<p>${t('map.sources.text')}</p>`)}
 ${follow(store.areas.filter((a) => store.inArea.has(a.id)).map((a) => ({ text: a.label, href: areaUrl(a), n: store.inArea.get(a.id)!.length })))}`);
 }

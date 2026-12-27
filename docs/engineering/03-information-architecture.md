@@ -910,7 +910,9 @@ button that stays hidden until its script runs.
   rank 0 to 99, name in its own script or null, its language or null]`. The order of the map says how the points are
   cut into files. No file is above 100 KB. The files hold only records with a sure position, and none that `no_points`
   of `ingest/maps.json` names.
-- **Its address** is `#<zoom>/<lat>/<lon>`.
+- **Its address** is `#<zoom>/<lat>/<lon>`. A function of the museum reads its own form, `#<class>/<slug>`. The point
+  of the record in the still drawing of its land has that id, so the link holds without scripts. Nothing of the
+  address reaches a server.
 - **Lines and credit.** The picture of the land holds no border. Overlays are off at first, each with its source and
   date. The museum's sentence on borders and the full credit stand under the map and are always visible.
 - **Fields:** `geo`, `geop`, `flags`, `area`, `label`.

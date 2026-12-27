@@ -14,7 +14,7 @@ import { t } from '#engine/site/lib/strings.ts';
 import { pager } from './ledger.ts';
 import { factList, writtenAs, yearsLine } from './parts.ts';
 import { byKind, isHere, languageOf, languageUrl } from './shares.ts';
-import { still } from './still.ts';
+import { mapped, still } from './still.ts';
 import { areaUrl, block, byLand, byPeriod, cite, comb, document, everything, follow, isQuiet, kindUrl, lede, linked, listUrl, nameLine, periodUrl, plural, rowItem, rows, SHARE_OF, shareUrl, sources, write, type Channel, type Trail, type Way } from './shell.ts';
 
 /** The classes whose records have a page of this kind, in the order of the lists. */
@@ -88,7 +88,7 @@ function tiedComb(store: Store, v: RecordView): Raw | '' {
 
 function whereBlock(store: Store, v: RecordView): Raw | '' {
   const p = v.position;
-  return p ? block('where', t('place.where'), h`${still(store, [v.r], t('still.one', v.title))}<p>${p.text}${cites(p.note)}${p.doubt ? h` <span class="small">${p.doubt}</span>` : ''}</p><p><a href="/map/?at=${v.r.id}">${t('place.onMap')}</a></p>`) : '';
+  return p ? block('where', t('place.where'), h`${still(store, [v.r], t('still.one', v.title))}<p>${p.text}${cites(p.note)}${p.doubt ? h` <span class="small">${p.doubt}</span>` : ''}</p><p><a href="/map/${v.r.area && mapped(store).includes(v.r) ? `#${v.r.id}` : ''}">${t('place.onMap')}</a></p>`) : '';
 }
 const nearBlock = (store: Store, v: RecordView): Raw | '' => (v.near.length ? block('near', t('place.near'), h`<ul class="rows">${v.near.map((x) => h`<li>${linked(store, x.rec)} <span class="small">${t('place.km', Math.round(x.km))}</span></li>`)}</ul>`) : '');
 const datesBlock = (v: RecordView): Raw | '' => (v.dates.length ? h`<dl class="facts dates">${v.dates.map((d) => h`<div><dt>${d.label}</dt><dd>${d.text}${d.hijri ? h` <span class="m-derived">${t('rec.hijri', d.hijri)}</span>` : ''}${d.calendar ? h` <span class="small">${d.calendar}</span>` : ''}${d.remark ? h` <span class="small">${d.remark}</span>` : ''}${cites(d.note)}</dd></div>`)}</dl>` : '');
