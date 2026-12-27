@@ -110,8 +110,8 @@ neighbours".
 
 1. On `/`, the teacher puts the comb on the wall and asks: which land has the thinnest channel, and why?
 2. The teacher chooses the header word **Lands** and opens `/share/region/`.
-3. Beside each channel, the class reads the land's share of the country's area and of its people, each with a
-   source.
+3. Beside each channel, the class reads the land's share of the country's area and of its people, each with its
+   sources. The page has them once every province has a cited fact.
 4. The class compares the two shares, land by land, and talks about where they differ.
 5. The teacher follows one channel to `/region/<land>/`. If a line "No record yet" stands there, the class reads it
    together.

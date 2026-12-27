@@ -23,12 +23,23 @@ The closed list for `schema/perspectives.json`:
   Tunisia, Mali, Libya, where that state has published one on the subject
 - `Finding of <body>`: the UN General Assembly and Security Council; the UN Human Rights Committee; the UN working
   group on disappearances; a French or an Algerian court, named; a commission of inquiry, named
-- `<Community>'s own account`: Kabyle, Chaoui, Mozabite, Tuareg, the Arabs of a named region, the Black Algerians of
-  the oases, Jewish, the Europeans of Algeria, the families of the harkis, the fighters of the war of independence
-  and their families, the families of the disappeared and of the victims of the 1990s, Sahrawi (for the camps at
-  Tindouf), the Algerians in France
+- `<Community>'s own account`: the Ibadis ("The Ibadis' own account"), the Chaamba ("The Chaamba's own account"),
+  Kabyle, Chaoui, Mozabite, Tuareg, the Arabs of a named region, the Black Algerians of the oases, Jewish, the
+  Europeans of Algeria, the families of the harkis, the fighters of the war of independence and their families, the
+  families of the disappeared and of the victims of the 1990s, Sahrawi (for the camps at Tindouf), the Algerians in
+  France
 - `As <tradition> tells it`: Sunni (Maliki), Ibadi, Sufi, Jewish, Christian tradition, and the tradition of a named
   people
+
+Three accounts are **needed** on a framed page: the academic view; the official position of the state whose act or
+claim the page tells; and the own account of each people that the page names as a victim. A finding of a court, a
+commission or a UN body is needed when it is the only source of the core. Every other account of the row is
+**wished**: when the museum has no text of it, its label is left off that page, and the closing part says in one
+sentence whose account the museum has not read. At least two accounts always have a source.
+
+One needed account of a page may say openly that the museum found no published text of it. It then stands under its
+label with that one sentence, which begins "The museum has found no published text of". With two such gaps, or without
+the own account on the page of a community itself (kind D), the page waits.
 
 ## 2. The frames
 Where a row has two kinds, the first letter is the kind that the record carries, and the accounts follow its order
@@ -106,10 +117,10 @@ that followed are not named.
 |---|---|
 | How many Algerians died between 1954 and 1962 | each count with who counted and how |
 | How many died in May and June 1945 | each count with who counted and how |
-| What to call 1954 to 1962 | Official positions of Algeria and France, dated; Academic consensus or debate |
-| What to call 1992 to 2002, and who killed at Bentalha and Raïs | Official position of Algeria; accounts of the families; Academic debate |
+| What to call 1954 to 1962 | Academic consensus or debate; Official positions of Algeria and France, dated |
+| What to call 1992 to 2002, and who killed at Bentalha and Raïs | Academic debate; Official position of Algeria; accounts of the families |
 | How many harkis were killed after the ceasefire | each count with who counted and how |
-| Who was the queen of the Aurès | the Arabic chronicles; Amazigh account; Academic debate |
+| Who was the queen of the Aurès | the Arabic chronicles; Academic debate; Amazigh account |
 | Was Roman Africa Roman | the Latin and Punic and Libyan inscriptions; Academic debate |
 | How old the paintings of the Tassili are | each dating method and its result |
 | Were the Ibadis Kharijites | Sunni sources; Academic consensus or debate; Ibadi account |
@@ -117,7 +128,7 @@ that followed are not named.
 
 ## 6. What the check says, and what the writer does
 
-`check hard-block` prints the file and the line, and never the name it matched.
+`check safety` prints the file and the line, and never the name it matched.
 
 | The writer meets | The writer does |
 |---|---|
