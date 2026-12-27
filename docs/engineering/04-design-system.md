@@ -18,6 +18,7 @@ water lies in its channel.
 - The bars of a comb are sand; the bar of the chosen channel is ochre or indigo with white or dark text on it
   (`accent`, `onAccent`).
 - The focus ring is blue, so that it is never taken for a band.
+- A link of the header with the focus lies on top (`position: relative; z-index: 1`): the parts of the header are painted one after the other, and the lines of a later part would cross the ring.
 
 Both themes are complete. The theme follows the visitor's system setting, and a control in the footer changes it; the
 choice is kept on the visitor's device and sent nowhere.
