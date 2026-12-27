@@ -2,7 +2,7 @@
 by: Claude Opus 5.6
 written: 2026-12-26
 ---
-Abd al-Rahman ibn Rustam was the first imam of Tahert. The year of his choice is told in more than one way: the Ibadi chronicle gives 160 of the Hijra or the beginning of 162, which is 776 to 779 {cite:abu-zakariyya-masqueray-1879 page 49} {cite:prevost-manu-2012 paragraph 9}.
+Abd al-Rahman ibn Rustam was the first imam of Tahert. The year of his choice is told in more than one way: the Ibadi chronicle gives 160 of the Hijra or the beginning of 162, which is 776 to 779 {cite:abu-zakariyya-masqueray-1879 pages 49 and 50} {cite:prevost-manu-2012 paragraph 9}.
 
 He had come to Kairouan as a child, with his mother and her second husband {cite:abu-zakariyya-masqueray-1879 page 19}. As a young man he studied at Basra, and later he governed Kairouan for three years {cite:abu-zakariyya-masqueray-1879 pages 19 to 21} {cite:wikipedia-en the article Rustamid dynasty, revision 1389558796}. When that government fell he went west, already old. The chronicle says that his horse died on the way and that his son and a servant carried him in turn {cite:abu-zakariyya-masqueray-1879 page 40}.
 
