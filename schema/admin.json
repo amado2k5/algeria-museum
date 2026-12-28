@@ -23,9 +23,419 @@
  ],
  "units": [
   {
-   "unit": "tiaret",
+   "unit": "algiers",
+   "name": "Algiers Province",
    "kind": "province",
-   "name": "Tiaret Province"
+   "item": "Q141026"
+  },
+  {
+   "unit": "blida",
+   "name": "Blida Province",
+   "kind": "province",
+   "item": "Q233637"
+  },
+  {
+   "unit": "boumerdes",
+   "name": "Boumerdès Province",
+   "kind": "province",
+   "item": "Q236752"
+  },
+  {
+   "unit": "tipaza",
+   "name": "Tipaza Province",
+   "kind": "province",
+   "item": "Q235814"
+  },
+  {
+   "unit": "medea",
+   "name": "Médéa Province",
+   "kind": "province",
+   "item": "Q235810"
+  },
+  {
+   "unit": "ain-defla",
+   "name": "Aïn Defla Province",
+   "kind": "province",
+   "item": "Q168953"
+  },
+  {
+   "unit": "chlef",
+   "name": "Chlef Province",
+   "kind": "province",
+   "item": "Q231752"
+  },
+  {
+   "unit": "tizi-ouzou",
+   "name": "Tizi Ouzou Province",
+   "kind": "province",
+   "item": "Q233645"
+  },
+  {
+   "unit": "bejaia",
+   "name": "Béjaïa Province",
+   "kind": "province",
+   "item": "Q233665"
+  },
+  {
+   "unit": "bouira",
+   "name": "Bouïra Province",
+   "kind": "province",
+   "item": "Q233655"
+  },
+  {
+   "unit": "batna",
+   "name": "Batna Province",
+   "kind": "province",
+   "item": "Q215452"
+  },
+  {
+   "unit": "khenchela",
+   "name": "Khenchela Province",
+   "kind": "province",
+   "item": "Q213950"
+  },
+  {
+   "unit": "oum-el-bouaghi",
+   "name": "Oum El Bouaghi Province",
+   "kind": "province",
+   "item": "Q235705"
+  },
+  {
+   "unit": "tebessa",
+   "name": "Tébessa Province",
+   "kind": "province",
+   "item": "Q267224"
+  },
+  {
+   "unit": "bir-el-ater",
+   "name": "Bir El Ater Province",
+   "kind": "province",
+   "item": "Q136956698"
+  },
+  {
+   "unit": "barika",
+   "name": "Barika Province",
+   "kind": "province",
+   "item": "Q131588587"
+  },
+  {
+   "unit": "constantine",
+   "name": "Constantine Province",
+   "kind": "province",
+   "item": "Q232043"
+  },
+  {
+   "unit": "mila",
+   "name": "Mila Province",
+   "kind": "province",
+   "item": "Q235723"
+  },
+  {
+   "unit": "setif",
+   "name": "Sétif Province",
+   "kind": "province",
+   "item": "Q237164"
+  },
+  {
+   "unit": "jijel",
+   "name": "Jijel Province",
+   "kind": "province",
+   "item": "Q235718"
+  },
+  {
+   "unit": "skikda",
+   "name": "Skikda Province",
+   "kind": "province",
+   "item": "Q234227"
+  },
+  {
+   "unit": "annaba",
+   "name": "Annaba Province",
+   "kind": "province",
+   "item": "Q213944"
+  },
+  {
+   "unit": "el-tarf",
+   "name": "El Tarf Province",
+   "kind": "province",
+   "item": "Q236788"
+  },
+  {
+   "unit": "guelma",
+   "name": "Guelma Province",
+   "kind": "province",
+   "item": "Q235727"
+  },
+  {
+   "unit": "souk-ahras",
+   "name": "Souk Ahras Province",
+   "kind": "province",
+   "item": "Q236772"
+  },
+  {
+   "unit": "oran",
+   "name": "Oran Province",
+   "kind": "province",
+   "item": "Q231331"
+  },
+  {
+   "unit": "mostaganem",
+   "name": "Mostaganem Province",
+   "kind": "province",
+   "item": "Q221445"
+  },
+  {
+   "unit": "relizane",
+   "name": "Relizane Province",
+   "kind": "province",
+   "item": "Q236758"
+  },
+  {
+   "unit": "mascara",
+   "name": "Mascara Province",
+   "kind": "province",
+   "item": "Q236776"
+  },
+  {
+   "unit": "sidi-bel-abbes",
+   "name": "Sidi Bel Abbès Province",
+   "kind": "province",
+   "item": "Q235714"
+  },
+  {
+   "unit": "ain-temouchent",
+   "name": "Aïn Témouchent Province",
+   "kind": "province",
+   "item": "Q233670"
+  },
+  {
+   "unit": "tlemcen",
+   "name": "Tlemcen Province",
+   "kind": "province",
+   "item": "Q233632"
+  },
+  {
+   "unit": "tiaret",
+   "name": "Tiaret Province",
+   "kind": "province",
+   "item": "Q233258",
+   "record": "place/tiaret-province"
+  },
+  {
+   "unit": "ksar-chellala",
+   "name": "Ksar Chellala Province",
+   "kind": "province",
+   "item": "Q136956695"
+  },
+  {
+   "unit": "tissemsilt",
+   "name": "Tissemsilt Province",
+   "kind": "province",
+   "item": "Q235805"
+  },
+  {
+   "unit": "djelfa",
+   "name": "Djelfa Province",
+   "kind": "province",
+   "item": "Q233233"
+  },
+  {
+   "unit": "ain-oussera",
+   "name": "Aïn Oussera Province",
+   "kind": "province",
+   "item": "Q136806466"
+  },
+  {
+   "unit": "ksar-el-boukhari",
+   "name": "Ksar El Boukhari Province",
+   "kind": "province",
+   "item": "Q136956696"
+  },
+  {
+   "unit": "m-sila",
+   "name": "M'Sila Province",
+   "kind": "province",
+   "item": "Q240870"
+  },
+  {
+   "unit": "boussaada",
+   "name": "Boussaâda Province",
+   "kind": "province",
+   "item": "Q131925452"
+  },
+  {
+   "unit": "bordj-bou-arreridj",
+   "name": "Bordj Bou Arréridj Province",
+   "kind": "province",
+   "item": "Q266411"
+  },
+  {
+   "unit": "saida",
+   "name": "Saïda Province",
+   "kind": "province",
+   "item": "Q233640"
+  },
+  {
+   "unit": "el-bayadh",
+   "name": "El Bayadh Province",
+   "kind": "province",
+   "item": "Q235703"
+  },
+  {
+   "unit": "naama",
+   "name": "Naâma Province",
+   "kind": "province",
+   "item": "Q233675"
+  },
+  {
+   "unit": "el-aricha",
+   "name": "El Aricha Province",
+   "kind": "province",
+   "item": "Q139936248"
+  },
+  {
+   "unit": "laghouat",
+   "name": "Laghouat Province",
+   "kind": "province",
+   "item": "Q231748"
+  },
+  {
+   "unit": "aflou",
+   "name": "Aflou Province",
+   "kind": "province",
+   "item": "Q136956694"
+  },
+  {
+   "unit": "messaad",
+   "name": "Messaad Province",
+   "kind": "province",
+   "item": "Q131588980"
+  },
+  {
+   "unit": "el-abiodh-sidi-cheikh",
+   "name": "El Abiodh Sidi Cheikh Province",
+   "kind": "province",
+   "item": "Q136956700"
+  },
+  {
+   "unit": "biskra",
+   "name": "Biskra Province",
+   "kind": "province",
+   "item": "Q458402"
+  },
+  {
+   "unit": "el-kantara",
+   "name": "El Kantara Province",
+   "kind": "province",
+   "item": "Q136956697"
+  },
+  {
+   "unit": "ouled-djellal",
+   "name": "Ouled Djellal Province",
+   "kind": "province",
+   "item": "Q77105251"
+  },
+  {
+   "unit": "el-oued",
+   "name": "El Oued Province",
+   "kind": "province",
+   "item": "Q233651"
+  },
+  {
+   "unit": "el-m-ghair",
+   "name": "El M'Ghair Province",
+   "kind": "province",
+   "item": "Q77103173"
+  },
+  {
+   "unit": "touggourt",
+   "name": "Touggourt Province",
+   "kind": "province",
+   "item": "Q77103880"
+  },
+  {
+   "unit": "ouargla",
+   "name": "Ouargla Province",
+   "kind": "province",
+   "item": "Q235709"
+  },
+  {
+   "unit": "ghardaia",
+   "name": "Ghardaïa Province",
+   "kind": "province",
+   "item": "Q17601"
+  },
+  {
+   "unit": "el-meniaa",
+   "name": "El Meniaa Province",
+   "kind": "province",
+   "item": "Q76520264"
+  },
+  {
+   "unit": "bechar",
+   "name": "Béchar Province",
+   "kind": "province",
+   "item": "Q215467"
+  },
+  {
+   "unit": "beni-abbes",
+   "name": "Béni Abbès Province",
+   "kind": "province",
+   "item": "Q21606902"
+  },
+  {
+   "unit": "adrar",
+   "name": "Adrar Province",
+   "kind": "province",
+   "item": "Q188166"
+  },
+  {
+   "unit": "timimoun",
+   "name": "Timimoun Province",
+   "kind": "province",
+   "item": "Q21606903"
+  },
+  {
+   "unit": "bordj-badji-mokhtar",
+   "name": "Bordj Badji Mokhtar Province",
+   "kind": "province",
+   "item": "Q76592938"
+  },
+  {
+   "unit": "in-salah",
+   "name": "In Salah Province",
+   "kind": "province",
+   "item": "Q76593022"
+  },
+  {
+   "unit": "in-guezzam",
+   "name": "In Guezzam Province",
+   "kind": "province",
+   "item": "Q77102475"
+  },
+  {
+   "unit": "tamanrasset",
+   "name": "Tamanrasset Province",
+   "kind": "province",
+   "item": "Q229467"
+  },
+  {
+   "unit": "illizi",
+   "name": "Illizi Province",
+   "kind": "province",
+   "item": "Q233659"
+  },
+  {
+   "unit": "djanet",
+   "name": "Djanet Province",
+   "kind": "province",
+   "item": "Q77101547"
+  },
+  {
+   "unit": "tindouf",
+   "name": "Tindouf Province",
+   "kind": "province",
+   "item": "Q231151"
   }
  ]
 }

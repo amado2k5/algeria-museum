@@ -6,7 +6,7 @@ The last column holds the numbers of “Hand back” in one line.
 | ID | State | Pull request | Numbers |
 |---|---|---|---|
 | A-01 | in review | #37 | 14 periods, 7 areas, 23 active holders, 55 sources, 40 of 40 own files. 40 checks, 21 built checks and 8 tests passed. |
-| A-01a | open | | |
+| A-01a | in progress, ChatGPT, 28 December 2026 | | 69 provinces in seven lands. The 2017 outline has 48 shapes. The independent reading is open. |
 | A-02 | open | | |
 | A-03 | open | | |
 | A-04 | open | | |
