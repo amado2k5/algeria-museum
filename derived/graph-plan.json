@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "algeria",
- "rev": "690151652d8739e8",
+ "rev": "db9fd4e93020050d",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,57 +11,63 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 2712,
- "nodes": 2656,
- "relationships": 1987,
+ "records": 2891,
+ "nodes": 2718,
+ "relationships": 2064,
  "used_percent": {
-  "nodes": 1.33,
-  "relationships": 0.5
+  "nodes": 1.36,
+  "relationships": 0.52
  },
  "labels": {
   "Area": 7,
   "Event": 4,
   "Holder": 25,
-  "Monument": 1,
+  "Monument": 9,
   "Object": 3,
   "Period": 14,
-  "Person": 10,
-  "Place": 2589,
+  "Person": 60,
+  "Place": 2592,
   "State": 1,
-  "Work": 2
+  "Work": 3
  },
  "types": {
-  "ABOUT": 2,
+  "ABOUT": 3,
+  "AUTHOR_OF": 1,
+  "BORN_IN": 15,
+  "BURIED_IN": 7,
   "CHILD_OF": 7,
+  "DIED_IN": 19,
   "FOLLOWS": 13,
   "FOUND_AT": 2,
   "HAD_PARTICIPANT": 1,
   "HELD_BY": 2,
   "IN_REIGN_OF": 1,
-  "LIVED_IN": 4,
-  "LOCATED_IN": 1895,
+  "LIVED_IN": 27,
+  "LOCATED_IN": 1902,
   "MEMBER_OF": 8,
   "MINTED_AT": 1,
   "NEAR": 1,
   "OCCURRED_AT": 2,
   "PART_OF": 35,
+  "PATRON_OF": 1,
   "REACHED": 1,
-  "RULER_OF": 8,
+  "RULER_OF": 10,
   "SEAT_AT": 1,
+  "SUCCESSOR_OF": 1,
   "UNDER_STATE": 1,
   "WRITTEN_BY": 2
  },
  "steps": [
   {
    "name": "first rank",
-   "records": 1500,
-   "loaded": 1500,
+   "records": 1502,
+   "loaded": 1502,
    "left_out": 0
   },
   {
    "name": "states, people, events, texts, subjects",
-   "records": 2,
-   "loaded": 2,
+   "records": 59,
+   "loaded": 59,
    "left_out": 0
   },
   {
@@ -72,8 +78,8 @@
   },
   {
    "name": "places",
-   "records": 1154,
-   "loaded": 1154,
+   "records": 1157,
+   "loaded": 1157,
    "left_out": 0
   },
   {
@@ -85,7 +91,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 56
+   "source": 173
   },
   "no_step": 0,
   "cut": 0,

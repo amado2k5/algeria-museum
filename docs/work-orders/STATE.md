@@ -8,7 +8,7 @@ The last column holds the numbers of “Hand back” in one line.
 | A-01 | in review | #37 | 14 periods, 7 areas, 23 active holders, 55 sources, 40 of 40 own files. 40 checks, 21 built checks and 8 tests passed. |
 | A-01a | in progress, ChatGPT, 28 December 2026 | | 69 provinces in seven lands. The 2017 outline has 48 shapes. The independent reading is open. |
 | A-02 | taken by ChatGPT, 28 December 2026 | | 2,589 places, 69 provinces and 100 comparisons. The area test is open. |
-| A-03 | open | | |
+| A-03 | taken by ChatGPT, 28 December 2026 | | 64 candidates. Two excluded for A-54a. The area test of A-02 is open. |
 | A-04 | open | | |
 | A-05 | open | | |
 | A-06 | open | | |

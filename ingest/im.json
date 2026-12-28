@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "commit": "dd36d8908e15967c3c6641aad2968990a322bd81",
+ "review": [
+  "published"
+ ],
+ "lived_in": true,
+ "max_records": 5000,
+ "keep": [],
+ "leave_out": [
+  [
+   "person/abu-madyan",
+   "Abu Madyan al-Ghawth",
+   "Told in this museum under a frame. The Wikidata step makes the record."
+  ],
+  [
+   "person/abd-al-rahman-al-tha-alibi",
+   "Abd al-Rahman al-Tha'alibi",
+   "Told in this museum under a frame. The Wikidata step makes the record."
+  ]
+ ],
+ "expect": {
+  "records": 64,
+  "within": 0.15
+ }
+}
