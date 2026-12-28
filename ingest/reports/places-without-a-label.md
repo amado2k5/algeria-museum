@@ -1,0 +1,159 @@
+# Places without a published name in Latin letters
+
+Written by the importer of places (contracts/places.md, section 3.8). Each place passes the floor and has no record, because no source of the harvest gives it a name in Latin letters. After the first line each row is one line of JSON, for a tool. Cities come first, then units.
+
+- 154 places
+- {"wikidata":"Q12215564","names":{"ar":"سد أم الذروع"},"kind":"town","must_not_miss":true,"rules":["b","d"]}
+- {"wikidata":"Q98521639","names":{"ar":"عين البكاي"},"kind":"town","geo":[33.99472,1.71167],"must_not_miss":false,"rules":["b"]}
+- {"wikidata":"Q11921515","names":{},"kind":"ancient-city","geo":[35.21344,-0.08888],"must_not_miss":false,"rules":["b"],"at_wikidata":{"ca":"Fakkan"}}
+- {"wikidata":"Q6537993","names":{"ar":"آنفوس"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q6757182","names":{"ar":"جبل فم الحليق"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q10299299","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"],"at_wikidata":{"pt":"I-n-Salah"}}
+- {"wikidata":"Q12180539","names":{"ar":"أمسطاس"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12182363","names":{"ar":"إغرام"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185756","names":{"ar":"الجناح"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12185816","names":{"ar":"الجوامسية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186208","names":{"ar":"الحد"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186695","names":{"ar":"الحمادين"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12186844","names":{"ar":"الحويمة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187135","names":{"ar":"الخوريزة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187223","names":{"ar":"الدبدابة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187322","names":{"ar":"دكاكنة"},"kind":"village","geo":[36.64113,2.90644],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187694","names":{"ar":"الربعيات"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12187957","names":{"ar":"الرويجل"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188036","names":{"ar":"الزاوية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12188053","names":{"ar":"الزبابجة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189065","names":{"ar":"الشلعلع"},"kind":"mountain","geo":[35.58832,6.0423],"must_not_miss":true,"rules":["d"],"geonames":"2481696"}
+- {"wikidata":"Q12189128","names":{"ar":"الشواردية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12189992","names":{"ar":"العباعبية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12190677","names":{"ar":"الغرابة"},"kind":"village","geo":[36.55,2.91972],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12193643","names":{"ar":"المقسم"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12194453","names":{"ar":"النفيس"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12194524","names":{"ar":"النوادر"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12195075","names":{"ar":"ام لعجول"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12195468","names":{"ar":"بئر الصفصاف"},"kind":"village","geo":[36.20194,1.59472],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12199479","names":{"ar":"بني خلاد"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12199832","names":{"ar":"بوجوادة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12199840","names":{"ar":"بوحمدون"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12199852","names":{"ar":"بودوخة"},"kind":"village","geo":[36.74342,6.39933],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12199867","names":{"ar":"بورجوان"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12200170","names":{"ar":"بولفرايس"},"kind":"village","geo":[35.51528,6.75333],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12201119","names":{"ar":"أولاد عيسى"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12201980","names":{"ar":"تاسوست"},"kind":"village","geo":[36.80736,5.84467],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12202866","names":{"ar":"تفـرق"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12203133","names":{"ar":"تلالت"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12203240","names":{"ar":"تمرنة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204701","names":{"ar":"جبل أم الكماكم"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204798","names":{"ar":"جبل بلزمة"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204809","names":{"ar":"جبل تامدة"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204884","names":{"ar":"جبل عمور"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12204908","names":{"ar":"جبل كردادة"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12205784","names":{"ar":"جمار"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12209508","names":{"ar":"حي أول نوفمبر"},"kind":"quarter","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12209589","names":{"ar":"حي ساقية سيدي يوسف"},"kind":"quarter","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12211342","names":{"ar":"داغوسة"},"kind":"village","geo":[36.73333,7.8],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12214794","names":{"ar":"زوي"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12216256","names":{"ar":"سكاكة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12217634","names":{"ar":"سيدي بوعبيدة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12222331","names":{"ar":"عالي الناس"},"kind":"mountain","geo":[34.99722,6.85556],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12222374","names":{"ar":"عامرة ولاية الجلفة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12227469","names":{"ar":"عقلة الشحم"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12227972","names":{"ar":"علي النمر"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12229039","names":{"ar":"عين الكبيرة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12229081","names":{"ar":"عين جربوع"},"kind":"village","geo":[35.25417,7.125],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12229410","names":{"ar":"غبولة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12230031","names":{"ar":"فاخرة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12232041","names":{"ar":"قالول"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12232560","names":{"ar":"قرية أخريب"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12232571","names":{"ar":"قرية احنانة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12233352","names":{"ar":"قلانجي"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12234988","names":{"ar":"كفار"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12237285","names":{"ar":"لعوينات"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q12246632","names":{"ar":"ميرات"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16118542","names":{"ar":"قرية الزعرورة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16121414","names":{"ar":"الخرزة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16122095","names":{"ar":"بئر عيسى"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16122173","names":{"ar":"جبل بوغارب"},"kind":"mountain","geo":[36.2687,6.83852],"must_not_miss":true,"rules":["d"],"geonames":"2484420"}
+- {"wikidata":"Q16122276","names":{"ar":"جبل فلتان"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16122329","names":{"ar":"جبل مزالة"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q16122577","names":{"ar":"الركنية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q18243684","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"],"at_wikidata":{"pt":"Chléf"}}
+- {"wikidata":"Q20383103","names":{"ar":"حمام أولاد يلس"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20390247","names":{"ar":"بلدية المناور"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20390814","names":{"ar":"بن اذياب"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20395019","names":{"ar":"عين الروا"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20395543","names":{"ar":"الدوار الكبير"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20412630","names":{"ar":"الصحاورية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20414767","names":{"ar":"جبل حجر الملح"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20418326","names":{"ar":"تالفت"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20424013","names":{"ar":"معفر"},"kind":"village","geo":[35.8569,5.36586],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20558528","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20559555","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20564971","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20565461","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q20567007","names":{},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q22928939","names":{"ar":"بوزبير"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q22929010","names":{"ar":"تانفدور الميلية"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q22931318","names":{"ar":"حجرمفروش"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q22931564","names":{"ar":"الحريشة"},"kind":"quarter","geo":[36.75419,7.64042],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q22934014","names":{"ar":"جبل فرطاس"},"kind":"mountain","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q25461781","names":{"ar":"رأس الماء"},"kind":"settlement","must_not_miss":false,"rules":["e"]}
+- {"wikidata":"Q28717227","names":{"ar":"جبلة"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q28717594","names":{"ar":"وادي الذهب"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q29514362","names":{"ar":"تيقوبعين"},"kind":"village","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327516","names":{"ar":"لمزارة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327553","names":{"ar":"فيض الحرس"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327593","names":{"ar":"بوعواجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327631","names":{"ar":"بن ذياب"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327667","names":{"ar":"تينار"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327703","names":{"ar":"الهاملات"},"kind":"settlement","geo":[36.16278,5.56194],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327757","names":{"ar":"طاجرة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327818","names":{"ar":"أولاد ثليجان"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35327969","names":{"ar":"الحمانة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328023","names":{"ar":"دوار بن غذفة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328257","names":{"ar":"لخلف"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328303","names":{"ar":"العمش"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328342","names":{"ar":"أولاد حميدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328379","names":{"ar":"مشتة زراقنة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328417","names":{"ar":"خربة بن مداني"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328451","names":{"ar":"مشتة صالح"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328515","names":{"ar":"مشتة بير الواد"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328570","names":{"ar":"اولاد لحمانة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328622","names":{"ar":"عين مالح"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328664","names":{"ar":"اولاد قريبيصة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328757","names":{"ar":"السباخ"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328793","names":{"ar":"مشتة بو عبد الله"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328838","names":{"ar":"مشتة عين بن زرار"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328878","names":{"ar":"مشتة عوابد"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328915","names":{"ar":"مشتة عين جديان"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328955","names":{"ar":"دوار"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35328988","names":{"ar":"مشتة رحامين"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329026","names":{"ar":"مشتة الحدادة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329061","names":{"ar":"مشتة الكشاشعة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329105","names":{"ar":"مشتة نزاوات"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329147","names":{"ar":"مشتة بريك"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329191","names":{"ar":"مشتة البلوط"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329236","names":{"ar":"مشتة خابر"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329281","names":{"ar":"بوجملين"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329335","names":{"ar":"صحاروة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329381","names":{"ar":"مشتة زمامتة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329433","names":{"ar":"مشتة عواوجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329465","names":{"ar":"مشتة شواربية"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329506","names":{"ar":"مشتة الملالحة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329545","names":{"ar":"مشتة عبد الرحمان"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329593","names":{"ar":"ثنية القرمود"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329628","names":{"ar":"بوغنجة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329666","names":{"ar":"شلالة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329712","names":{"ar":"لعيايدة"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q35329747","names":{"ar":"بوعروص"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q54874722","names":{"ar":"الحمدانية"},"kind":"settlement","geo":[36.62029,2.26356],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q54888203","names":{"ar":"حمام بلحشاني"},"kind":"settlement","must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q63122420","names":{"ar":"جبل براو"},"kind":"mountain","geo":[36.07247,5.61595],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q86733105","names":{"ar":"عين الدفيلة"},"kind":"village","geo":[35.20978,5.46444],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98104107","names":{"ar":"سيدي الجوادي"},"kind":"village","geo":[36.31603,4.83178],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98104116","names":{"ar":"تيمنقاش"},"kind":"village","geo":[36.31947,4.85308],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98104121","names":{"ar":"تاوريرت_تملالت"},"kind":"village","geo":[36.33594,4.86142],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98106210","names":{"ar":"اغلاد"},"kind":"village","geo":[36.32139,4.82778],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98187304","names":{"ar":"أوقرينة"},"kind":"village","geo":[36.29944,5.40139],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q98206601","names":{"ar":"الشعبية_(سطيف)"},"kind":"village","geo":[36.24853,5.37183],"must_not_miss":true,"rules":["d"]}
+- {"wikidata":"Q104186695","names":{"ar":"لسهاو"},"kind":"village","geo":[34.08194,1.82611],"must_not_miss":true,"rules":["d"]}

@@ -704,24 +704,319 @@
    "publisher": "United Nations",
    "terms": "All rights reserved. Read and cited, not copied."
   },
-  {"id":"source/met","kind":"museum-collection","label":"The Met Open Access","desc":"The open records and pictures of the Metropolitan Museum of Art, New York","lic":"cc0","url":"https://www.metmuseum.org/","publisher":"The Metropolitan Museum of Art","facts":[["language","English"]],"terms":"CC0 1.0"},
-  {"id":"source/cleveland","kind":"museum-collection","label":"The Cleveland Museum of Art: Open Access","desc":"The open collection data of the Cleveland Museum of Art","lic":"cc0","url":"https://www.clevelandart.org/open-access","publisher":"The Cleveland Museum of Art","facts":[["language","English"]],"terms":"CC0 1.0"},
-  {"id":"source/rijksmuseum","kind":"museum-collection","label":"Rijksmuseum: collection data","desc":"The records of the Rijksmuseum, Amsterdam; no picture is taken from it","lic":"cc0","url":"https://www.rijksmuseum.nl/en","publisher":"Rijksmuseum","facts":[["language","English"]],"terms":"CC0 1.0, for the data"},
-  {"id":"source/berlin-muenzkabinett","kind":"museum-collection","label":"Münzkabinett Berlin: interactive catalogue","desc":"The catalogue of coins of the Staatliche Museen zu Berlin; facts only are taken, no description","lic":"cc-by-sa","url":"https://ikmk.smb.museum/","publisher":"Staatliche Museen zu Berlin","facts":[["language","English"]],"terms":"CC BY-SA 4.0, for the texts"},
-  {"id":"source/princeton","kind":"museum-collection","label":"Princeton University Art Museum: collection records","desc":"The records of the art museum of Princeton University; read and cited until its terms are clear","lic":"read-only","url":"http://artmuseum.princeton.edu","publisher":"Princeton University Art Museum","facts":[["language","English"]],"terms":"not established"},
-  {"id":"source/walters","kind":"museum-collection","label":"The Walters Art Museum: open data","desc":"The open collection data of the Walters Art Museum, Baltimore","lic":"cc0","url":"https://thewalters.org/","publisher":"The Walters Art Museum","facts":[["language","English"]],"terms":"CC0 1.0"},
-  {"id":"source/aic","kind":"museum-collection","label":"Art Institute of Chicago: collection data","desc":"The open collection data of the Art Institute of Chicago","lic":"cc0","url":"https://www.artic.edu","publisher":"Art Institute of Chicago","facts":[["language","English"]],"terms":"CC0 1.0, for the data"},
-  {"id":"source/mia","kind":"museum-collection","label":"Minneapolis Institute of Art: collection data","desc":"The open collection data of the Minneapolis Institute of Art","lic":"cc0","url":"http://www.artsmia.org/","publisher":"Minneapolis Institute of Art","facts":[["language","English"]],"terms":"CC0 1.0, for the data"},
-  {"id":"source/nga","kind":"museum-collection","label":"National Gallery of Art: open data","desc":"The open data and pictures of the National Gallery of Art, Washington","lic":"cc0","url":"https://www.nga.gov/","publisher":"National Gallery of Art","facts":[["language","English"]],"terms":"CC0 1.0"},
-  {"id":"source/smithsonian","kind":"museum-collection","label":"Smithsonian Open Access","desc":"The open records of the museums of the Smithsonian Institution; no picture is taken from it","lic":"cc0","url":"https://www.si.edu/openaccess","publisher":"Smithsonian Institution","facts":[["language","English"]],"terms":"CC0 1.0"},
-  {"id":"source/wellcome","kind":"museum-collection","label":"Wellcome Collection: catalogue","desc":"The open catalogue of the Wellcome Collection, London; each picture has its own licence","lic":"cc0","url":"http://www.wellcomecollection.org","publisher":"Wellcome Collection","facts":[["language","English"]],"terms":"CC0 1.0, for the catalogue"},
-  {"id":"source/pleiades","kind":"gazetteer","label":"Pleiades","desc":"A gazetteer of ancient places","lic":"cc-by","url":"https://pleiades.stoa.org/","publisher":"Pleiades","facts":[["language","English"]],"terms":"CC BY 3.0"},
-  {"id":"source/wikimedia-commons","kind":"media-collection","label":"Wikimedia Commons","desc":"Single pictures; each has its own maker and licence, which stand beside it","lic":"read-only","url":"https://commons.wikimedia.org/","publisher":"Wikimedia Foundation","facts":[["language","English"]],"terms":"by file"},
-  {"id":"source/itiner-e","kind":"dataset","label":"Itiner-e: the digital atlas of ancient roads","desc":"Roman roads as lines, with how sure each is","lic":"cc-by","url":"https://itiner-e.org/","publisher":"Brughmans, Pažout, de Soto and Bjerregaard Vahlstrup","facts":[["language","English"]],"terms":"CC BY 4.0"},
-  {"id":"source/copernicus-dem","kind":"dataset","label":"Copernicus DEM","desc":"Heights of the land, used for the relief of the maps","lic":"copernicus","url":"https://dataspace.copernicus.eu/","publisher":"European Union and ESA","facts":[["language","English"]],"terms":"the licence of COP-DEM-GLO-30-F"},
-  {"id":"source/esa-worldcover","kind":"dataset","label":"ESA WorldCover 2021","desc":"What covers the ground, used for the colours of the maps","lic":"cc-by","url":"https://esa-worldcover.org/","publisher":"ESA WorldCover consortium","facts":[["language","English"]],"terms":"CC BY 4.0"},
-  {"id":"source/openstreetmap","kind":"dataset","label":"OpenStreetMap","desc":"Rivers and lakes of the maps","lic":"odbl","url":"https://www.openstreetmap.org/copyright","publisher":"OpenStreetMap contributors","facts":[["language","English"]],"terms":"ODbL 1.0"},
-  {"id":"source/natural-earth","kind":"dataset","label":"Natural Earth","desc":"Coasts and rivers at a small scale","lic":"pd","url":"https://www.naturalearthdata.com/","publisher":"Natural Earth","facts":[["language","English"]],"terms":"public domain"},
-  {"id":"source/geoboundaries","kind":"dataset","label":"geoBoundaries","desc":"Shapes of the units of government; the licence is that of each file","lic":"read-only","url":"https://www.geoboundaries.org/","publisher":"geoBoundaries","facts":[["language","English"]],"terms":"by file"}
+  {
+   "id": "source/met",
+   "kind": "museum-collection",
+   "label": "The Met Open Access",
+   "desc": "The open records and pictures of the Metropolitan Museum of Art, New York",
+   "lic": "cc0",
+   "url": "https://www.metmuseum.org/",
+   "publisher": "The Metropolitan Museum of Art",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/cleveland",
+   "kind": "museum-collection",
+   "label": "The Cleveland Museum of Art: Open Access",
+   "desc": "The open collection data of the Cleveland Museum of Art",
+   "lic": "cc0",
+   "url": "https://www.clevelandart.org/open-access",
+   "publisher": "The Cleveland Museum of Art",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/rijksmuseum",
+   "kind": "museum-collection",
+   "label": "Rijksmuseum: collection data",
+   "desc": "The records of the Rijksmuseum, Amsterdam; no picture is taken from it",
+   "lic": "cc0",
+   "url": "https://www.rijksmuseum.nl/en",
+   "publisher": "Rijksmuseum",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0, for the data"
+  },
+  {
+   "id": "source/berlin-muenzkabinett",
+   "kind": "museum-collection",
+   "label": "Münzkabinett Berlin: interactive catalogue",
+   "desc": "The catalogue of coins of the Staatliche Museen zu Berlin; facts only are taken, no description",
+   "lic": "cc-by-sa",
+   "url": "https://ikmk.smb.museum/",
+   "publisher": "Staatliche Museen zu Berlin",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC BY-SA 4.0, for the texts"
+  },
+  {
+   "id": "source/princeton",
+   "kind": "museum-collection",
+   "label": "Princeton University Art Museum: collection records",
+   "desc": "The records of the art museum of Princeton University; read and cited until its terms are clear",
+   "lic": "read-only",
+   "url": "http://artmuseum.princeton.edu",
+   "publisher": "Princeton University Art Museum",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "not established"
+  },
+  {
+   "id": "source/walters",
+   "kind": "museum-collection",
+   "label": "The Walters Art Museum: open data",
+   "desc": "The open collection data of the Walters Art Museum, Baltimore",
+   "lic": "cc0",
+   "url": "https://thewalters.org/",
+   "publisher": "The Walters Art Museum",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/aic",
+   "kind": "museum-collection",
+   "label": "Art Institute of Chicago: collection data",
+   "desc": "The open collection data of the Art Institute of Chicago",
+   "lic": "cc0",
+   "url": "https://www.artic.edu",
+   "publisher": "Art Institute of Chicago",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0, for the data"
+  },
+  {
+   "id": "source/mia",
+   "kind": "museum-collection",
+   "label": "Minneapolis Institute of Art: collection data",
+   "desc": "The open collection data of the Minneapolis Institute of Art",
+   "lic": "cc0",
+   "url": "http://www.artsmia.org/",
+   "publisher": "Minneapolis Institute of Art",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0, for the data"
+  },
+  {
+   "id": "source/nga",
+   "kind": "museum-collection",
+   "label": "National Gallery of Art: open data",
+   "desc": "The open data and pictures of the National Gallery of Art, Washington",
+   "lic": "cc0",
+   "url": "https://www.nga.gov/",
+   "publisher": "National Gallery of Art",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/smithsonian",
+   "kind": "museum-collection",
+   "label": "Smithsonian Open Access",
+   "desc": "The open records of the museums of the Smithsonian Institution; no picture is taken from it",
+   "lic": "cc0",
+   "url": "https://www.si.edu/openaccess",
+   "publisher": "Smithsonian Institution",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0"
+  },
+  {
+   "id": "source/wellcome",
+   "kind": "museum-collection",
+   "label": "Wellcome Collection: catalogue",
+   "desc": "The open catalogue of the Wellcome Collection, London; each picture has its own licence",
+   "lic": "cc0",
+   "url": "http://www.wellcomecollection.org",
+   "publisher": "Wellcome Collection",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC0 1.0, for the catalogue"
+  },
+  {
+   "id": "source/pleiades",
+   "kind": "gazetteer",
+   "label": "Pleiades",
+   "desc": "A gazetteer of ancient places",
+   "lic": "cc-by",
+   "url": "https://pleiades.stoa.org/",
+   "publisher": "Pleiades",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC BY 3.0"
+  },
+  {
+   "id": "source/wikimedia-commons",
+   "kind": "media-collection",
+   "label": "Wikimedia Commons",
+   "desc": "Single pictures; each has its own maker and licence, which stand beside it",
+   "lic": "read-only",
+   "url": "https://commons.wikimedia.org/",
+   "publisher": "Wikimedia Foundation",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "by file"
+  },
+  {
+   "id": "source/itiner-e",
+   "kind": "dataset",
+   "label": "Itiner-e: the digital atlas of ancient roads",
+   "desc": "Roman roads as lines, with how sure each is",
+   "lic": "cc-by",
+   "url": "https://itiner-e.org/",
+   "publisher": "Brughmans, Pažout, de Soto and Bjerregaard Vahlstrup",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/copernicus-dem",
+   "kind": "dataset",
+   "label": "Copernicus DEM",
+   "desc": "Heights of the land, used for the relief of the maps",
+   "lic": "copernicus",
+   "url": "https://dataspace.copernicus.eu/",
+   "publisher": "European Union and ESA",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "the licence of COP-DEM-GLO-30-F"
+  },
+  {
+   "id": "source/esa-worldcover",
+   "kind": "dataset",
+   "label": "ESA WorldCover 2021",
+   "desc": "What covers the ground, used for the colours of the maps",
+   "lic": "cc-by",
+   "url": "https://esa-worldcover.org/",
+   "publisher": "ESA WorldCover consortium",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "CC BY 4.0"
+  },
+  {
+   "id": "source/openstreetmap",
+   "kind": "dataset",
+   "label": "OpenStreetMap",
+   "desc": "Rivers and lakes of the maps",
+   "lic": "odbl",
+   "url": "https://www.openstreetmap.org/copyright",
+   "publisher": "OpenStreetMap contributors",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "ODbL 1.0"
+  },
+  {
+   "id": "source/natural-earth",
+   "kind": "dataset",
+   "label": "Natural Earth",
+   "desc": "Coasts and rivers at a small scale",
+   "lic": "pd",
+   "url": "https://www.naturalearthdata.com/",
+   "publisher": "Natural Earth",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "public domain"
+  },
+  {
+   "id": "source/geoboundaries",
+   "kind": "dataset",
+   "label": "geoBoundaries",
+   "desc": "The 2017 outlines of the 48 provinces in the Algeria ADM1 file.",
+   "lic": "odbl",
+   "url": "https://www.geoboundaries.org/",
+   "publisher": "geoBoundaries",
+   "facts": [
+    [
+     "language",
+     "English"
+    ]
+   ],
+   "terms": "ODbL 1.0, OpenStreetMap and Wambacher, 2017"
+  },
+  {
+   "id": "source/al-thurayya",
+   "kind": "gazetteer",
+   "label": "al-Thurayya",
+   "desc": "A gazetteer of the early Islamic world. The museum uses its identifiers for joins.",
+   "lic": "cc-by",
+   "url": "https://althurayya.github.io/",
+   "publisher": "The al-Thurayya Project",
+   "terms": "CC BY 4.0"
+  }
  ]
 }

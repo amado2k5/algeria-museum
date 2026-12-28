@@ -267,3 +267,8 @@ img, svg, video { display: block; max-width: 100%; height: auto; }
 
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 @media print { .site-head, .site-foot, .follow, .find, .skip, .joined { display: none; } }
+
+:lang(arq), :lang(ota) { font-family: "Mada", "EB Garamond", serif; }
+:lang(zgh), :lang(kab), :lang(ber) { font-family: "Noto Sans Tifinagh", "EB Garamond", serif; }
+:lang(he) { font-family: "Noto Serif Hebrew", "EB Garamond", serif; }
+:lang(grc) { font-family: "Share Greek", "EB Garamond", serif; }

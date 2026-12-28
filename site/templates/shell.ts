@@ -102,7 +102,7 @@ export function byPeriod(store: Store, list: readonly R[], href: (id: string) =>
 /** One record in a list: its name, its names in other scripts, and what tells it apart. */
 export function rowItem(row: Row, note: Raw | string = '', anchor = ''): Raw {
   const small = [row.kind, row.where, row.when, row.doubt].filter(Boolean).join(' · ');
-  return h`<li${anchor ? raw(` id="${anchor}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="nolink">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${small ? h` <span class="small">${small}</span>` : ''}${note ? h` <span class="small">${note}</span>` : ''}${unwritten(row.r, !row.url)}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}</li>`;
+  return h`<li${anchor ? raw(` id="${anchor}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="nolink">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${small ? h` <span class="small">· ${small}</span>` : ''}${note ? h` <span class="small">${note}</span>` : ''}${unwritten(row.r, !row.url)}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}</li>`;
 }
 export const rows = (list: readonly Row[]): Raw | '' => (list.length ? h`<ul class="rows">${list.map((r) => rowItem(r))}</ul>` : '');
 

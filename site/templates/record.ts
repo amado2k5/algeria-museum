@@ -239,8 +239,8 @@ function fullList(ctx: Ctx, v: RecordView, g: Group): void {
   const items = [...g.list].sort((a, b) => (a.chapter ?? '~').localeCompare(b.chapter ?? '~') || byImportance(a, b));
   const c = byPeriod(store, items, periodUrl, listUrl(g.list[0]!.cls));
   for (const p of listView(store, { base: g.url, items, from: v.r.id, cert: g.cert })) {
-    write(ctx, p.url, { family: 'connections' }, { title: p.n > 1 ? t('list.titlePage', title, p.n) : title, desc: t('list.groupDesc', items.length, g.title, v.title), share: SHARE_OF[v.r.cls]!, trail: [everything(store), { text: v.title, href: v.r.url }] }, h`
-${p.n === 1 ? block('comb', t('list.byPeriod'), comb(c.channels, { label: t('list.byPeriod'), none: c.none, ofRecord: true }), 'wide first') : ''}
+    write(ctx, p.url, { family: 'connections' }, { title: p.n > 1 ? t('list.titlePage', title, p.n) : title, desc: t('list.groupDesc', g.title, v.title), share: SHARE_OF[v.r.cls]!, trail: [everything(store), { text: v.title, href: v.r.url }] }, h`
+${p.n === 1 && c.channels.filter((channel) => channel.n).length > 1 ? block('comb', t('list.byPeriod'), comb(c.channels, { label: t('list.byPeriod'), none: c.none, ofRecord: true }), 'wide first') : ''}
 ${block('list', t('list.these'), h`<ul class="rows">${p.rows.map((x) => rowItem(x))}</ul>${pager(p)}`)}
 ${follow([{ text: v.title, href: v.r.url }, v.area ? { text: v.area.label, href: areaUrl(v.area) } : undefined, v.chapter ? { text: v.chapter.label, href: periodUrl(v.chapter.id) } : undefined])}`);
   }

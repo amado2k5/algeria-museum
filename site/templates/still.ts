@@ -3,7 +3,7 @@
 import { config } from '#engine/tools/lib/config.mjs';
 import { hasPage } from '#engine/site/lib/floor.ts';
 import { h, raw, type Raw } from '#engine/site/lib/html.ts';
-import type { R, Store } from '#engine/site/lib/store.ts';
+import { byImportance, type R, type Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 
 /** The places and monuments with a position that a map may show: a doubtful point is not drawn. */
@@ -24,5 +24,7 @@ export function still(store: Store, here: readonly R[], label: string, ids = fal
   for (let lon = Math.ceil(w / 5) * 5; lon < e; lon += 5) lines.push(h`<path d="M${x(lon)} 0V${y(s)}"/>${lon + 3 < e ? h`<text x="${(Number(x(lon)) + 4).toFixed(1)}" y="${(Number(y(s)) - 6).toFixed(1)}">${lon < 0 ? t('still.west', -lon) : lon ? t('still.east', lon) : '0°'}</text>` : ''}`);
   for (let lat = Math.ceil(s / 5) * 5; lat < n; lat += 5) lines.push(h`<path d="M0 ${y(lat)}H${x(e)}"/><text x="4" y="${(Number(y(lat)) - 4).toFixed(1)}">${t('still.north', lat)}</text>`);
   const own = new Set(points.map((r) => r.id));
-  return h`<figure class="still"><svg viewBox="0 0 ${x(e)} ${y(s)}" role="img" aria-label="${label}"><g class="degrees">${lines}</g><g class="others">${mapped(store).filter((r) => !own.has(r.id)).map((r) => h`<circle cx="${x(r.geo![1])}" cy="${y(r.geo![0])}" r="2.8"/>`)}</g><g class="own">${points.map((r) => h`<circle${ids ? h` id="${r.id}"` : ''}${isRough(r) ? raw(' class="rough"') : ''} cx="${x(r.geo![1])}" cy="${y(r.geo![0])}" r="8"/>`)}</g></svg><figcaption>${t('still.caption')}</figcaption></figure>`;
+  // Context points recur on every land map. Keep the foreground and its links complete.
+  const context = mapped(store).filter((r) => !own.has(r.id)).sort(byImportance).slice(0, 100);
+  return h`<figure class="still"><svg viewBox="0 0 ${x(e)} ${y(s)}" role="img" aria-label="${label}"><g class="degrees">${lines}</g><g class="others">${context.map((r) => h`<circle cx="${x(r.geo![1])}" cy="${y(r.geo![0])}" r="2.8"/>`)}</g><g class="own">${points.map((r) => h`<circle${ids ? h` id="${r.id}"` : ''}${isRough(r) ? raw(' class="rough"') : ''} cx="${x(r.geo![1])}" cy="${y(r.geo![0])}" r="8"/>`)}</g></svg><figcaption>${t('still.caption')}</figcaption></figure>`;
 }

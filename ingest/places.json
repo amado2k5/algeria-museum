@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "floor": "A",
+ "max_records": 20000,
+ "nature_wikipedias": 5,
+ "pleiades_only": true,
+ "join_km": {
+  "pleiades": 25,
+  "thurayya": 10,
+  "same_name": 3
+ },
+ "units": null,
+ "hold_types": [],
+ "keep": [],
+ "leave_out": [],
+ "contested": [],
+ "name_languages": {
+  "en": [
+   "Latn"
+  ],
+  "fr": [
+   "Latn"
+  ],
+  "la": [
+   "Latn"
+  ],
+  "ar": [
+   "Arab"
+  ],
+  "arq": [
+   "Arab",
+   "Latn"
+  ],
+  "kab": [
+   "Latn",
+   "Tfng"
+  ],
+  "ber": [
+   "Tfng",
+   "Latn",
+   "Arab"
+  ],
+  "zgh": [
+   "Tfng",
+   "Latn",
+   "Arab"
+  ],
+  "shy": [
+   "Latn",
+   "Arab"
+  ],
+  "grc": [
+   "Grek"
+  ],
+  "he": [
+   "Hebr"
+  ],
+  "ota": [
+   "Arab"
+  ]
+ },
+ "expect": {
+  "records": 2139,
+  "within": 0.15
+ }
+}
