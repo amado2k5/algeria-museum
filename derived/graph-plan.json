@@ -1,7 +1,7 @@
 {
  "about": "Written by \"museum graph:plan\": what of the records goes into the graph database, in the order of schema/graph.json, and what is left out (docs/engineering/05-graph.md).",
  "museum": "algeria",
- "rev": "55ab1f0685fd4b3b",
+ "rev": "bb114e27fabf9b25",
  "limits": {
   "nodes": 200000,
   "relationships": 400000,
@@ -11,20 +11,20 @@
   "nodes": 170000,
   "relationships": 340000
  },
- "records": 74,
- "nodes": 38,
- "relationships": 49,
+ "records": 128,
+ "nodes": 73,
+ "relationships": 61,
  "used_percent": {
-  "nodes": 0.02,
-  "relationships": 0.01
+  "nodes": 0.04,
+  "relationships": 0.02
  },
  "labels": {
   "Area": 7,
   "Event": 4,
-  "Holder": 2,
+  "Holder": 25,
   "Monument": 1,
   "Object": 3,
-  "Period": 2,
+  "Period": 14,
   "Person": 10,
   "Place": 6,
   "State": 1,
@@ -33,7 +33,7 @@
  "types": {
   "ABOUT": 2,
   "CHILD_OF": 7,
-  "FOLLOWS": 1,
+  "FOLLOWS": 13,
   "FOUND_AT": 2,
   "HAD_PARTICIPANT": 1,
   "HELD_BY": 2,
@@ -53,8 +53,8 @@
  "steps": [
   {
    "name": "first rank",
-   "records": 35,
-   "loaded": 35,
+   "records": 70,
+   "loaded": 70,
    "left_out": 0
   },
   {
@@ -84,7 +84,7 @@
  ],
  "left_out": {
   "never": {
-   "source": 36
+   "source": 55
   },
   "no_step": 0,
   "cut": 0,
