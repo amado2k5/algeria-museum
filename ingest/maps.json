@@ -2,6 +2,200 @@
  "units": [
   "places/admin-divisions/geoBoundaries-DZA-ADM1.geojson"
  ],
+ "pairs": [
+  {
+   "shape": "Tiaret",
+   "place": "place/tiaret-province"
+  },
+  {
+   "shape": "Ouargla",
+   "place": "place/ouargla-province"
+  },
+  {
+   "shape": "Saïda",
+   "place": "place/saida-province"
+  },
+  {
+   "shape": "Aïn Defla",
+   "place": "place/ain-defla-province"
+  },
+  {
+   "shape": "Adrar",
+   "place": "place/adrar-province"
+  },
+  {
+   "shape": "Aïn Témouchent",
+   "place": "place/ain-temouchent-province"
+  },
+  {
+   "shape": "Béchar",
+   "place": "place/bechar-province"
+  },
+  {
+   "shape": "Biskra",
+   "place": "place/biskra-province"
+  },
+  {
+   "shape": "Bordj Bou Arreridj‎",
+   "place": "place/bordj-bou-arreridj-province"
+  },
+  {
+   "shape": "Chlef",
+   "place": "place/chlef-province"
+  },
+  {
+   "shape": "Constantine",
+   "place": "place/constantine-province"
+  },
+  {
+   "shape": "El Tarf",
+   "place": "place/el-tarf-province"
+  },
+  {
+   "shape": "Ghardaia",
+   "place": "place/ghardaia-province"
+  },
+  {
+   "shape": "Tindouf",
+   "place": "place/tindouf-province"
+  },
+  {
+   "shape": "Skikda",
+   "place": "place/skikda-province"
+  },
+  {
+   "shape": "Tipaza",
+   "place": "place/tipasa-province"
+  },
+  {
+   "shape": "Tissemsilt",
+   "place": "place/tissemsilt-province"
+  },
+  {
+   "shape": "Tlemcen",
+   "place": "place/tlemcen-province"
+  },
+  {
+   "shape": "Sidi Bel Abbès",
+   "place": "place/sidi-bel-abbes-province"
+  },
+  {
+   "shape": "Sétif",
+   "place": "place/setif-province"
+  },
+  {
+   "shape": "Relizane",
+   "place": "place/relizane-province"
+  },
+  {
+   "shape": "Oum El Bouaghi",
+   "place": "place/oum-el-bouaghi-province"
+  },
+  {
+   "shape": "Naâma",
+   "place": "place/naama-province"
+  },
+  {
+   "shape": "M'Sila",
+   "place": "place/msila-province"
+  },
+  {
+   "shape": "Mila",
+   "place": "place/mila-province"
+  },
+  {
+   "shape": "Illizi",
+   "place": "place/illizi-province"
+  },
+  {
+   "shape": "Guelma",
+   "place": "place/guelma-province"
+  },
+  {
+   "shape": "Djelfa",
+   "place": "place/djelfa-province"
+  },
+  {
+   "shape": "El Oued",
+   "place": "place/el-oued-province"
+  },
+  {
+   "shape": "Batna",
+   "place": "place/batna-province"
+  },
+  {
+   "shape": "Algiers",
+   "place": "place/algiers-province"
+  },
+  {
+   "shape": "Laghouat",
+   "place": "place/laghouat-province"
+  },
+  {
+   "shape": "Jijel",
+   "place": "place/jijel-province"
+  },
+  {
+   "shape": "Mascara",
+   "place": "place/mascara-province"
+  },
+  {
+   "shape": "Médéa",
+   "place": "place/medea-province"
+  },
+  {
+   "shape": "Mostaganem",
+   "place": "place/mostaganem-province"
+  },
+  {
+   "shape": "Tébessa",
+   "place": "place/tebessa-province"
+  },
+  {
+   "shape": "Boumerdès",
+   "place": "place/boumerdes-province"
+  },
+  {
+   "shape": "Blida",
+   "place": "place/blida-province"
+  },
+  {
+   "shape": "Bejaia",
+   "place": "place/bejaia-province"
+  },
+  {
+   "shape": "Tamanrasset",
+   "place": "place/tamanrasset-province"
+  },
+  {
+   "shape": "Khenchela",
+   "place": "place/khenchela-province"
+  },
+  {
+   "shape": "Oran",
+   "place": "place/oran-province"
+  },
+  {
+   "shape": "Bouira",
+   "place": "place/bouira-province"
+  },
+  {
+   "shape": "El Bayadh",
+   "place": "place/el-bayadh-province"
+  },
+  {
+   "shape": "Annaba",
+   "place": "place/annaba-province"
+  },
+  {
+   "shape": "Souk Ahras",
+   "place": "place/souk-ahras-province"
+  },
+  {
+   "shape": "Tizi Ouzou",
+   "place": "place/tizi-ouzou-province"
+  }
+ ],
  "frame": [
   -9,
   18.5,

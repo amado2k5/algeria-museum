@@ -59,20 +59,20 @@
    "no_second_source": 0
   },
   "place": {
-   "records": 6,
-   "no_date": 6,
-   "no_place": 0,
-   "no_picture": 6,
+   "records": 2589,
+   "no_date": 2490,
+   "no_place": 43,
+   "no_picture": 2589,
    "no_licence": 0,
-   "no_second_source": 0
+   "no_second_source": 2376
   },
   "source": {
-   "records": 55,
-   "no_date": 55,
-   "no_place": 55,
-   "no_picture": 55,
+   "records": 56,
+   "no_date": 56,
+   "no_place": 56,
+   "no_picture": 56,
    "no_licence": 0,
-   "no_second_source": 55
+   "no_second_source": 56
   },
   "state": {
    "records": 1,

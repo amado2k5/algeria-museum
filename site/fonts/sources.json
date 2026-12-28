@@ -1,5 +1,5 @@
 {
- "about": "The typefaces of The Share: EB Garamond, Inter and Mada, from the packages @fontsource/eb-garamond, @fontsource/inter and @fontsource/mada, each version 6.0.0, and Share Sign, which is the sign U+FDFA alone, cut from Scheherazade New 400 of the package @fontsource/scheherazade-new; all of them under the SIL Open Font License 1.1. The licence stands beside the files in site/fonts/src/. The files are not served as they stand: `museum fonts:subset` cuts them to the characters of the pages.",
+ "about": "The typefaces of The Share: EB Garamond, Inter and Mada, from the packages @fontsource/eb-garamond, @fontsource/inter and @fontsource/mada, each version 6.0.0, and Share Sign, which is the sign U+FDFA alone, cut from Scheherazade New 400 of the package @fontsource/scheherazade-new; all of them under the SIL Open Font License 1.1. The licence stands beside the files in site/fonts/src/. The files are not served as they stand: `museum fonts:subset` cuts them to the characters of the pages. The Tifinagh, Hebrew and Greek files are from Fontsource Noto Sans Tifinagh, Noto Serif Hebrew and Gentium Plus, version 6.0.0, with their SIL Open Font Licenses.",
  "faces": [
   {
    "family": "EB Garamond",
@@ -140,6 +140,76 @@
    "covers": "ﷺ",
    "cut_from": "scheherazade-new/scheherazade-new-arabic-400-normal.woff2",
    "licence": "scheherazade-new/LICENSE"
+  },
+  {
+   "family": "Noto Sans Tifinagh",
+   "file": "noto-sans-tifinagh/noto-sans-tifinagh-tifinagh-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "tfng"
+   ],
+   "licence": "noto-sans-tifinagh/LICENSE"
+  },
+  {
+   "family": "Noto Serif Hebrew",
+   "file": "noto-serif-hebrew/noto-serif-hebrew-hebrew-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "hebr"
+   ],
+   "licence": "noto-serif-hebrew/LICENSE"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus/gentium-plus-greek-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "gentium-plus/LICENSE"
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus/gentium-plus-greek-ext-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "grek"
+   ],
+   "licence": "gentium-plus/LICENSE"
+  },
+  {
+   "family": "Mada",
+   "file": "mada/mada-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "mada/LICENSE"
+  },
+  {
+   "family": "Mada",
+   "file": "mada/mada-latin-600-normal.woff2",
+   "weight": "600",
+   "style": "normal",
+   "subsets": [
+    "arab"
+   ],
+   "licence": "mada/LICENSE"
+  },
+  {
+   "family": "Noto Serif Hebrew",
+   "file": "noto-serif-hebrew/noto-serif-hebrew-latin-400-normal.woff2",
+   "weight": "400",
+   "style": "normal",
+   "subsets": [
+    "hebr"
+   ],
+   "licence": "noto-serif-hebrew/LICENSE"
   }
  ]
 }

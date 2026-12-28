@@ -1,0 +1,1866 @@
+{
+ "about": "Places whose administrative chain gives no single area. The museum uses the recorded point and the dated ADM1 outline.",
+ "leftOut": [
+  [
+   "Q5115696",
+   "Madinat Gharnāṭah",
+   "name",
+   "غرﻧﺎﻃﺔ",
+   "The Arabic label uses presentation forms. The same item gives غرناطة in its Arabic description."
+  ],
+  [
+   "Q116158888",
+   "Ishbiliya",
+   "name",
+   "Is̲h̲bīliya",
+   "The same item gives Ishbīliya without the combining low lines and the Arabic spelling."
+  ]
+ ],
+ "labels": [],
+ "words": [],
+ "descs": [],
+ "dates": [],
+ "rels": [
+  {
+   "wikidata": "Q2005498",
+   "label": "Abiod Valley",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tébessa"
+   },
+   "says": "The point 35.58828, 8.01581 falls inside the Tébessa shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q2401317",
+   "label": "Achir",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Médéa"
+   },
+   "says": "The point 35.9375, 3.24 falls inside the Médéa shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q23810145",
+   "label": "Agoulmim Iker",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.61667, 4.63333 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q2827328",
+   "label": "Aguentour",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.45436, 4.402 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q374598",
+   "label": "Ain Merane",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.16278, 0.97056 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q2828800",
+   "label": "Ait Hidja",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.50708, 4.01855 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q2831972",
+   "label": "Albulae",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Témouchent"
+   },
+   "says": "The point 35.29432, -1.14009 falls inside the Aïn Témouchent shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q2338833",
+   "label": "Algerian Desert",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tamanrasset"
+   },
+   "says": "The point 27.31667, 3.96667 falls inside the Tamanrasset shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q3461539",
+   "label": "Algiers Mountains",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tipaza"
+   },
+   "says": "The point 36.55833, 2.53285 falls inside the Tipaza shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3049715",
+   "label": "Aricha",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tlemcen"
+   },
+   "says": "The point 34.22278, -1.25583 falls inside the Tlemcen shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q110206884",
+   "label": "Arsacal",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Constantine"
+   },
+   "says": "The point 36.30615, 6.45677 falls inside the Constantine shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q54874758",
+   "label": "Arsennaria",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.33103, 0.85283 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q21095804",
+   "label": "Ashir",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Defla"
+   },
+   "says": "The point 36.20477, 1.99419 falls inside the Aïn Defla shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q2868958",
+   "label": "Ath Hemad",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bouira"
+   },
+   "says": "The point 36.4098, 4.21358 falls inside the Bouira shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q62624",
+   "label": "Aurès Mountains",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Batna"
+   },
+   "says": "The point 35.31806, 6.63694 falls inside the Batna shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q11907358",
+   "label": "Auzia",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bouira"
+   },
+   "says": "The point 36.14722, 3.69056 falls inside the Bouira shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q23835648",
+   "label": "BABOR - VILLE",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sétif"
+   },
+   "says": "The point 36.48994, 5.5393 falls inside the Sétif shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q2877938",
+   "label": "Babors",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sétif"
+   },
+   "says": "The point 36.55, 5.46667 falls inside the Sétif shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q54965381",
+   "label": "Bagai",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Khenchela"
+   },
+   "says": "The point 35.53443, 7.11738 falls inside the Khenchela shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3632984",
+   "label": "Bahmer",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 27.5, -0.28333 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q104829908",
+   "label": "Baloul",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.71342, 3.57317 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q2894310",
+   "label": "Belezma Range",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Batna"
+   },
+   "says": "The point 35.6764, 5.90241 falls inside the Batna shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q104829911",
+   "label": "Ben Daoud, Boumerdès",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.71676, 3.52815 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q557016",
+   "label": "Beni-Chougrane",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Mascara"
+   },
+   "says": "The point 35.5, 0.21667 falls inside the Mascara shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q2896720",
+   "label": "Bentalha",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.64808, 3.07897 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q2900927",
+   "label": "Bibans",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bordj Bou Arreridj‎"
+   },
+   "says": "The point 36.18333, 4.43333 falls inside the Bordj Bou Arreridj‎ shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q118925135",
+   "label": "Birmatou",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.62312, 4.66779 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q28499165",
+   "label": "Black Lake",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.69637, 4.60274 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q2911898",
+   "label": "Bou Sellam River",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.40293, 4.59121 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q2921359",
+   "label": "Bouchekfa",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.37221, 4.50383 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q2922101",
+   "label": "Boulimat",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.81412, 4.98696 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q97365861",
+   "label": "Boumahni",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.5754, 3.9166 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q138731216",
+   "label": "Boumessaoud",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.43444, 4.56956 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q1309531",
+   "label": "Caesarea of Mauretania",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tipaza"
+   },
+   "says": "The point 36.60694, 2.19667 falls inside the Tipaza shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q15052636",
+   "label": "Cartennas",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.50978, 1.30883 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q135403381",
+   "label": "Centenarium Aqua Frigida",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.5666, 5.25009 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q131339871",
+   "label": "Centenarium Aqua Viva",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Batna"
+   },
+   "says": "The point 35.08823, 5.11881 falls inside the Batna shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q2964557",
+   "label": "Chott Tinsilt",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oum El Bouaghi"
+   },
+   "says": "The point 35.8833, 6.48333 falls inside the Oum El Bouaghi shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q132174028",
+   "label": "Chullu",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Skikda"
+   },
+   "says": "The point 37.00785, 6.56208 falls inside the Skikda shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q1093156",
+   "label": "Cirta",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Constantine"
+   },
+   "says": "The point 36.3675, 6.61194 falls inside the Constantine shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3011989",
+   "label": "Dahra Range",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Defla"
+   },
+   "says": "The point 36.4, 1.68333 falls inside the Aïn Defla shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3020017",
+   "label": "Dbegh",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Guelma"
+   },
+   "says": "The point 36.52083, 7.28917 falls inside the Guelma shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3032815",
+   "label": "djebel Antar",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 31.9428, -1.9312 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q3032820",
+   "label": "djebel Béchar",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 31.7, -1.96667 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q4115846",
+   "label": "Djebel Chélia",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Batna"
+   },
+   "says": "The point 35.31833, 6.6375 falls inside the Batna shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q23812128",
+   "label": "Djebel el Goufi",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Skikda"
+   },
+   "says": "The point 36.9686, 6.4278 falls inside the Skikda shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3032827",
+   "label": "Djebel Hammimat",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oum El Bouaghi"
+   },
+   "says": "The point 35.9756, 7.1882 falls inside the Oum El Bouaghi shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3032853",
+   "label": "Djebel Tsili",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Defla"
+   },
+   "says": "The point 36.335, 1.841 falls inside the Aïn Defla shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q23779889",
+   "label": "Djebel Zrega",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tébessa"
+   },
+   "says": "The point 34.6746, 8.2372 falls inside the Tébessa shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q392217",
+   "label": "Djedi River",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Biskra"
+   },
+   "says": "The point 34.49986, 6.09698 falls inside the Biskra shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q104829899",
+   "label": "Djenah, Boumerdès",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.69596, 3.57128 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3048243",
+   "label": "Edough massif",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Annaba"
+   },
+   "says": "The point 36.86667, 7.65 falls inside the Annaba shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3056157",
+   "label": "Erg Chech",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 24.58333, -2.58333 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q3056158",
+   "label": "Erg Iguidi",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tindouf"
+   },
+   "says": "The point 26.255, -6.298 falls inside the Tindouf shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q104829897",
+   "label": "Fekhara",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.6929, 3.57124 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q1537020",
+   "label": "Grand Erg Occidental",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 30.66667, 0 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q925665",
+   "label": "Hamiz River",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.77735, 3.2318 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q55395395",
+   "label": "Hamma",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.748, 3.076 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3126504",
+   "label": "Hammam Meskhoutine",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Guelma"
+   },
+   "says": "The point 36.45985, 7.26939 falls inside the Guelma shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q18207810",
+   "label": "Hodna Mountains",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, M'Sila"
+   },
+   "says": "The point 35.8167, 4.85 falls inside the M'Sila shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q139023462",
+   "label": "Ibouzithen",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.43822, 4.65508 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3502671",
+   "label": "Icosium",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.7763, 3.0585 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q138752937",
+   "label": "Ifirakh",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.44, 4.67722 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q16643119",
+   "label": "Ighil Azem",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Médéa"
+   },
+   "says": "The point 36.20231, 3.46301 falls inside the Médéa shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q1657150",
+   "label": "Igilgili",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jijel"
+   },
+   "says": "The point 36.82208, 5.76644 falls inside the Jijel shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3148412",
+   "label": "Ikhelidjene",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.6115, 4.20869 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q16253860",
+   "label": "Ilougane",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.25903, 4.58464 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q6009057",
+   "label": "In Belbel",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 27.9, 1.16697 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q113827285",
+   "label": "Iomnium",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.89302, 4.12327 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q15229472",
+   "label": "Jebel Azao",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Illizi"
+   },
+   "says": "The point 25.20343, 8.12267 falls inside the Illizi shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q46178",
+   "label": "Kabylia",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.6, 5 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3199245",
+   "label": "Koudiat Sidi Abdelkader",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Blida"
+   },
+   "says": "The point 36.4029, 2.83722 falls inside the Blida shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q6436872",
+   "label": "Krettamia",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 28.68333, -3.53333 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q15240675",
+   "label": "Ksour Range",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, El Bayadh"
+   },
+   "says": "The point 32.86667, 0.48333 falls inside the El Bayadh shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q3215549",
+   "label": "Lac de Sidi Mohamed Benali",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sidi Bel Abbès"
+   },
+   "says": "The point 35.2425, -0.6475 falls inside the Sidi Bel Abbès shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q48784059",
+   "label": "Lake Menghough",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Illizi"
+   },
+   "says": "The point 26.38248, 8.81756 falls inside the Illizi shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q23846130",
+   "label": "Lambaesis",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Batna"
+   },
+   "says": "The point 35.48928, 6.25987 falls inside the Batna shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q111338011",
+   "label": "Macomades",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oum El Bouaghi"
+   },
+   "says": "The point 35.8254, 7.16518 falls inside the Oum El Bouaghi shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3275040",
+   "label": "Macta",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oran"
+   },
+   "says": "The point 35.78194, -0.11833 falls inside the Oran shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q476281",
+   "label": "Maouna",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Guelma"
+   },
+   "says": "The point 36.3675, 7.39167 falls inside the Guelma shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q340043",
+   "label": "Medjerda River",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Souk Ahras"
+   },
+   "says": "The point 36.22286, 7.60322 falls inside the Souk Ahras shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q3321693",
+   "label": "Mont Bissa",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.4517, 1.48361 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q2423720",
+   "label": "Mont Zaccar",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Defla"
+   },
+   "says": "The point 36.3312, 2.21334 falls inside the Aïn Defla shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q21512408",
+   "label": "Monts de Daïa",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sidi Bel Abbès"
+   },
+   "says": "The point 34.67889, -0.1406 falls inside the Sidi Bel Abbès shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q21656877",
+   "label": "Monts du Zab",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, M'Sila"
+   },
+   "says": "The point 34.83605, 4.80219 falls inside the M'Sila shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q55624944",
+   "label": "Nemours-Nedroma",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tlemcen"
+   },
+   "says": "The point 35.07, -2 falls inside the Tlemcen shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q6995267",
+   "label": "Nepka",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tamanrasset"
+   },
+   "says": "The point 27.5, 3.2 falls inside the Tamanrasset shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q18207216",
+   "label": "Numerus Syrorum",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tlemcen"
+   },
+   "says": "The point 34.8864, -1.02472 falls inside the Tlemcen shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q99298929",
+   "label": "Numituriana",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Mila"
+   },
+   "says": "The point 36.397, 6.3229 falls inside the Mila shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q607637",
+   "label": "Oran region",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sidi Bel Abbès"
+   },
+   "says": "The point 34.78333, -0.56667 falls inside the Sidi Bel Abbès shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q22949229",
+   "label": "Ouallene",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 24.60667, 1.28722 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q3357948",
+   "label": "Ouarsenis",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tissemsilt"
+   },
+   "says": "The point 35.86667, 1.61667 falls inside the Tissemsilt shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q2421774",
+   "label": "Oued Daoura",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 29.54311, -4.347 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q111935987",
+   "label": "Oued el Maleh",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Témouchent"
+   },
+   "says": "The point 35.3, -1.13333 falls inside the Aïn Témouchent shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q48789740",
+   "label": "Oued Meboudja",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Annaba"
+   },
+   "says": "The point 36.82306, 7.73806 falls inside the Annaba shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q17747302",
+   "label": "Ouled Naïl Range",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Djelfa"
+   },
+   "says": "The point 34.6667, 3.4 falls inside the Djelfa shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q11906698",
+   "label": "Portus Sigensis",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Témouchent"
+   },
+   "says": "The point 35.29388, -1.4689 falls inside the Aïn Témouchent shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q7272713",
+   "label": "Quiza Cenitana",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Mostaganem"
+   },
+   "says": "The point 36.0299, 0.2416 falls inside the Mostaganem shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q109626723",
+   "label": "Rapidum",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Médéa"
+   },
+   "says": "The point 36.13333, 3.43333 falls inside the Médéa shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q25387195",
+   "label": "Réghaïa lake",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.77083, 3.33444 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q21013453",
+   "label": "Reghaïa River",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.78292, 3.34505 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q23790303",
+   "label": "Rocher de Sel",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Djelfa"
+   },
+   "says": "The point 34.83333, 3.08333 falls inside the Djelfa shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q48739867",
+   "label": "Rusada",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.90917, 4.42306 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q125421752",
+   "label": "Rusguniae",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Algiers"
+   },
+   "says": "The point 36.79909, 3.23789 falls inside the Algiers shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q15843385",
+   "label": "Rusuccuru",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.91285, 3.90964 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3331943",
+   "label": "Sabkha Zamoul",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oum El Bouaghi"
+   },
+   "says": "The point 35.875, 6.54717 falls inside the Oum El Bouaghi shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q23791117",
+   "label": "Sahel River",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.42831, 4.54511 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3469364",
+   "label": "Saket",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.82561, 4.94416 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q1557873",
+   "label": "Saldae",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.75, 5.06667 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3476847",
+   "label": "Sebaou River",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.9114, 3.8543 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q635192",
+   "label": "Sebkha d'Oran",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Oran"
+   },
+   "says": "The point 35.5333, -0.8 falls inside the Oran shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q3480994",
+   "label": "Seybouse River",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Annaba"
+   },
+   "says": "The point 36.86694, 7.77167 falls inside the Annaba shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q60792835",
+   "label": "Sidi Ali Bounab",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.7, 3.86667 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q28223378",
+   "label": "Sly River",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.09744, 1.13606 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q3513533",
+   "label": "Taboukert",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.69444, 4.21389 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q7674633",
+   "label": "Tadjellet",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tamanrasset"
+   },
+   "says": "The point 22.785, 5.52278 falls inside the Tamanrasset shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q613805",
+   "label": "Tadjmout",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Laghouat"
+   },
+   "says": "The point 33.8667, 2.51667 falls inside the Laghouat shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q55634593",
+   "label": "Tafna Beni Saf",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Aïn Témouchent"
+   },
+   "says": "The point 35.28, -1.45 falls inside the Aïn Témouchent shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q138732919",
+   "label": "Takhlidjt Ichachoaen",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.44889, 4.59028 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3514330",
+   "label": "Takhlijt",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.59218, 4.57855 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q138736789",
+   "label": "Tala Abdellah",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.43822, 4.59972 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q133888652",
+   "label": "Tamascani",
+   "pred": "in_area",
+   "target": "area/high-plateaux",
+   "targetLabel": "The High Plateaux",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bordj Bou Arreridj‎"
+   },
+   "says": "The point 35.99136, 4.85119 falls inside the Bordj Bou Arreridj‎ shape in the 2017 file. The museum assigns it to The High Plateaux."
+  },
+  {
+   "wikidata": "Q7685989",
+   "label": "Tarhit",
+   "pred": "in_area",
+   "target": "area/saharan-atlas-and-northern-oases",
+   "targetLabel": "The Saharan Atlas and the northern oases",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Béchar"
+   },
+   "says": "The point 30.9167, -2.03333 falls inside the Béchar shape in the 2017 file. The museum assigns it to The Saharan Atlas and the northern oases."
+  },
+  {
+   "wikidata": "Q138731078",
+   "label": "Tasfart",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.43833, 4.55667 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q1324444",
+   "label": "Thagaste",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Souk Ahras"
+   },
+   "says": "The point 36.28639, 7.95111 falls inside the Souk Ahras shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q1231079",
+   "label": "Thagora",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Souk Ahras"
+   },
+   "says": "The point 36.16667, 8.03333 falls inside the Souk Ahras shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q2387341",
+   "label": "Thaletat",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tizi Ouzou"
+   },
+   "says": "The point 36.481, 4.235 falls inside the Tizi Ouzou shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3528366",
+   "label": "Tigrine",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bejaia"
+   },
+   "says": "The point 36.55235, 4.59325 falls inside the Bejaia shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q3528404",
+   "label": "Tiksiridène",
+   "pred": "in_area",
+   "target": "area/kabylia",
+   "targetLabel": "Kabylia",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Bouira"
+   },
+   "says": "The point 36.40061, 4.30759 falls inside the Bouira shape in the 2017 file. The museum assigns it to Kabylia."
+  },
+  {
+   "wikidata": "Q139573596",
+   "label": "Timici",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.22995, 0.93153 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q12185205",
+   "label": "Titteri",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Médéa"
+   },
+   "says": "The point 36.2667, 2.75 falls inside the Médéa shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q104829905",
+   "label": "Tizouighine",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Boumerdès"
+   },
+   "says": "The point 36.71684, 3.55509 falls inside the Boumerdès shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q7810791",
+   "label": "Tnihaia",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 24.2333, -2.96667 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q3538089",
+   "label": "Trara",
+   "pred": "in_area",
+   "target": "area/west",
+   "targetLabel": "The west, with Oran and Tlemcen",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Tlemcen"
+   },
+   "says": "The point 35, -1.75 falls inside the Tlemcen shape in the 2017 file. The museum assigns it to The west, with Oran and Tlemcen."
+  },
+  {
+   "wikidata": "Q176635",
+   "label": "Tropic of Cancer",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 23.43603, 0 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q909981",
+   "label": "Tuat",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Adrar"
+   },
+   "says": "The point 27.33333, -0.21667 falls inside the Adrar shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q127431472",
+   "label": "Tucca",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Jijel"
+   },
+   "says": "The point 36.75, 6.25 falls inside the Jijel shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q28221473",
+   "label": "Vagalitanus",
+   "pred": "in_area",
+   "target": "area/coast-and-tell",
+   "targetLabel": "The coast and the Tell",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Chlef"
+   },
+   "says": "The point 36.07382, 1.09488 falls inside the Chlef shape in the 2017 file. The museum assigns it to The coast and the Tell."
+  },
+  {
+   "wikidata": "Q127420300",
+   "label": "Vicus Phosphorianus",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Guelma"
+   },
+   "says": "The point 36.13741, 7.08089 falls inside the Guelma shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  },
+  {
+   "wikidata": "Q2538725",
+   "label": "Wadi Igharghar",
+   "pred": "in_area",
+   "target": "area/deep-sahara",
+   "targetLabel": "The deep Sahara",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Illizi"
+   },
+   "says": "The point 28.40083, 6.63222 falls inside the Illizi shape in the 2017 file. The museum assigns it to The deep Sahara."
+  },
+  {
+   "wikidata": "Q3574664",
+   "label": "Zakou",
+   "pred": "in_area",
+   "target": "area/aures-and-east",
+   "targetLabel": "The Aurès and the east",
+   "alone": true,
+   "src": {
+    "id": "source/geoboundaries",
+    "loc": "2017 ADM1, Sétif"
+   },
+   "says": "The point 36.43861, 4.90889 falls inside the Sétif shape in the 2017 file. The museum assigns it to The Aurès and the east."
+  }
+ ],
+ "names": [],
+ "notes": [],
+ "texts": [],
+ "wikidataOf": [],
+ "imSame": [],
+ "onePerson": [],
+ "pleiadesOf": [],
+ "former": []
+}
