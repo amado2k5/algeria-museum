@@ -68,7 +68,10 @@ ${follow([next ? { text: `${word}: ${next.letter.toUpperCase()}`, href: next.url
 function kindPages(ctx: Ctx, cls: string, kind: string, list: readonly R[], trail: Parameters<typeof write>[3]['trail'] & object): void {
   const { store } = ctx;
   const base = kindUrl(cls, kind);
-  const title = `${plural(store, cls)} · ${capital(kindLabel(store, { cls, kind }, true))}`;
+  const labelForKind = capital(kindLabel(store, { cls, kind }, true));
+  const shared = [...store.byClass].some(([other, records]) =>
+    other !== cls && records.some((r) => capital(kindLabel(store, r, true)) === labelForKind));
+  const title = shared ? `${plural(store, cls)} · ${labelForKind}` : labelForKind;
   const holderOf = (r: R): R | undefined => store.byId.get((r.rel ?? []).find((e) => e[0] === 'held_by')?.[1] ?? '');
   const keyOf = (r: R): string => (cls === 'object' ? holderOf(r)?.id ?? '' : r.area ?? '');
   const nameOf = (k: string): string => (k ? store.areas.find((a) => a.id === k)?.label ?? store.byId.get(k)?.label ?? k : t(cls === 'object' ? 'comb.noHolder' : 'comb.noLand'));
