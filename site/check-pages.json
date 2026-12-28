@@ -5,7 +5,7 @@
   "land": "/region/high-plateaux/", "land-period": "/region/high-plateaux/rustamids-of-tahert-and-their-neighbours/", "period": "/period/rustamids-of-tahert-and-their-neighbours/",
   "place": "/place/tahert/", "monument": "/monument/mosque-of-tahert/", "object": "/object/niche-from-sedrata/", "holder": "/holder/louvre/", "person": "/person/abd-al-rahman-ibn-rustam/", "event": "/event/founding-of-tahert/", "work": "/work/chronicle-of-ibn-al-saghir/", "source": "/source/ibn-al-saghir-motylinski-1907/",
   "story": "/story/from-tahert-to-sedrata/", "quiet": "/state/rustamids/", "names": "/ledger/", "names-class": "/ledger/place/", "letter": "/ledger/place/t/", "kind": "/ledger/place/kind/city/",
-  "search": "/search/", "map": "/map/", "between": "/channel/", "about": "/about/", "method": "/about/colophon/"
+  "connections": "/place/tizi-ouzou-province/i-places/", "search": "/search/", "map": "/map/", "between": "/channel/", "about": "/about/", "method": "/about/colophon/"
  },
  "also": ["/region/kabylia/", "/ledger/group/", "/about/method/", "/about/api/", "/about/privacy/", "/about/volunteer/", "/about/donate/"],
  "scripted": [
