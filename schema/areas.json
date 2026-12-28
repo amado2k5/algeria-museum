@@ -5,49 +5,125 @@
    "id": "area/coast-and-tell",
    "order": 1,
    "label": "The coast and the Tell",
-   "units": [],
+   "units": [
+    "algiers",
+    "blida",
+    "boumerdes",
+    "tipaza",
+    "medea",
+    "ain-defla",
+    "chlef"
+   ],
    "note": "The coast of the Mediterranean and the hills and plains behind it."
   },
   {
    "id": "area/kabylia",
    "order": 2,
    "label": "Kabylia",
-   "units": [],
+   "units": [
+    "tizi-ouzou",
+    "bejaia",
+    "bouira"
+   ],
    "note": "The mountains east of Algiers."
   },
   {
    "id": "area/aures-and-east",
    "order": 3,
    "label": "The Aurès and the east",
-   "units": [],
+   "units": [
+    "batna",
+    "khenchela",
+    "oum-el-bouaghi",
+    "tebessa",
+    "bir-el-ater",
+    "barika",
+    "constantine",
+    "mila",
+    "setif",
+    "jijel",
+    "skikda",
+    "annaba",
+    "el-tarf",
+    "guelma",
+    "souk-ahras"
+   ],
    "note": "The massif of the Aurès and the east of the country."
   },
   {
    "id": "area/west",
    "order": 4,
    "label": "The west, with Oran and Tlemcen",
-   "units": [],
+   "units": [
+    "oran",
+    "mostaganem",
+    "relizane",
+    "mascara",
+    "sidi-bel-abbes",
+    "ain-temouchent",
+    "tlemcen"
+   ],
    "note": "The west of the country, with Oran and Tlemcen."
   },
   {
    "id": "area/high-plateaux",
    "order": 5,
    "label": "The High Plateaux",
-   "units": [],
+   "units": [
+    "tiaret",
+    "ksar-chellala",
+    "tissemsilt",
+    "djelfa",
+    "ain-oussera",
+    "ksar-el-boukhari",
+    "m-sila",
+    "boussaada",
+    "bordj-bou-arreridj",
+    "saida",
+    "el-bayadh",
+    "naama",
+    "el-aricha"
+   ],
    "note": "The high plains between the mountains of the Tell and the Saharan Atlas."
   },
   {
    "id": "area/saharan-atlas-and-northern-oases",
    "order": 6,
    "label": "The Saharan Atlas and the northern oases",
-   "units": [],
+   "units": [
+    "laghouat",
+    "aflou",
+    "messaad",
+    "el-abiodh-sidi-cheikh",
+    "biskra",
+    "el-kantara",
+    "ouled-djellal",
+    "el-oued",
+    "el-m-ghair",
+    "touggourt",
+    "ouargla",
+    "ghardaia",
+    "el-meniaa",
+    "bechar",
+    "beni-abbes"
+   ],
    "note": "The Saharan Atlas and the oases at its foot, with the M'zab, the Souf and the Ziban."
   },
   {
    "id": "area/deep-sahara",
    "order": 7,
    "label": "The deep Sahara",
-   "units": [],
+   "units": [
+    "adrar",
+    "timimoun",
+    "bordj-badji-mokhtar",
+    "in-salah",
+    "in-guezzam",
+    "tamanrasset",
+    "illizi",
+    "djanet",
+    "tindouf"
+   ],
    "note": "The Touat, the Gourara, the Tidikelt, the Hoggar and the Tassili n'Ajjer."
   }
  ]

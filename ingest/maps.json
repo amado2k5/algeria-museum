@@ -1,0 +1,16 @@
+{
+ "units": [
+  "places/admin-divisions/geoBoundaries-DZA-ADM1.geojson"
+ ],
+ "frame": [
+  -9,
+  18.5,
+  12.5,
+  37.8
+ ],
+ "zooms": [
+  4,
+  12
+ ],
+ "detail_tiles": 6000
+}
