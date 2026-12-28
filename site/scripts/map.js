@@ -32,6 +32,7 @@ function start({ frame, places }) {
     const g = svg('g', { class: `point${p.rough ? ' rough' : ''}`, role: 'button', tabindex: '0', 'aria-label': p.rough ? `${p.label}, ${S.rough}` : p.label }, touch, dot);
     const take = () => { chosen = p; onTop(g); draw(); };
     g.addEventListener('click', take);
+    g.addEventListener("focus", () => onTop(g));
     g.addEventListener('keydown', (event) => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); take(); } });
     return { p, g, touch, dot };
   });
