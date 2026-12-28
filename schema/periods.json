@@ -1,10 +1,17 @@
 {
- "about": "The periods of The Share. The thin slice holds the period of its subject and the one after it, in which the records of Sedrata and of the Ibadi chronicle stand; the others follow with their records. The titles are those of docs/engineering/01-concept.md, section 4; the years are read from Wikidata, and the cut of time into periods is the museum's own.",
- "first_sure_year": 777,
- "first_dated_year": 777,
+ "about": "The periods of The Share. The titles are those of docs/engineering/01-concept.md, section 4. Each year has its source in `src`; the cut of time into periods is the museum's own. `first_sure_year` -46: from this year on the limits of the periods are known to the year, and the limits before it print with “c.”; it is the year of the battle of Thapsus, from the article “Battle of Thapsus” of the English Wikipedia (revision 1381864315). `first_dated_year` -203: a bare year before it prints with “c.”; it is the year of the battle of Cirta (Q1660792), from the article “Battle of Cirta” of the English Wikipedia (revision 1387417425). `first_days`: the month and the day on which a period began in 1830, 1954 and 1962, from the articles “Invasion of Algiers (1830)” (revision 1383096669) and “Algerian War” (revision 1393385117). Four pairs of periods overlap: 2 and 3, 5 and 6, 8 and 9, 10 and 11. A record with a bare year in an overlap goes to the shorter period (`chapterForYear`): -814 to 400 to period 3 or 4 and not to 2; 670 to 697 to period 6; 1081 to 1151 to period 9; 1516 to 1550 to period 11.",
+ "first_sure_year": -46,
+ "first_dated_year": -203,
+ "first_days": {"1830":[6,14],"1954":[11,1],"1962":[7,5]},
  "chapters": [
+  {"n":1,"id":"period/first-people","label":"The first people","long":"The years in which people lived in this land by hunting and gathering, and made their tools of stone.","start":-2400000,"end":-10000,"deep":true,"shown_start":"the first people","src":{"start":{"wikidata":"Q60851742","label":"Aïn Boucherit","note":"The article “Aïn Boucherit” of the French Wikipedia (revision 238478649) says that the stone tools found there were published in 2018 and dated up to 2.4 million years."},"end":{"wikidata":"Q1653440","label":"Saharan rock art","note":"The article “Saharan rock art” of the English Wikipedia (revision 1384073349) lets it begin about 12,000 years ago. The museum takes the round year."}}},
+  {"n":2,"id":"period/painted-and-engraved-sahara","label":"The painted and engraved Sahara","long":"The years in which people painted and engraved the rocks of the Tassili, the Hoggar and the Saharan Atlas, and kept cattle where the desert is today.","start":-10000,"end":400,"src":{"start":{"wikidata":"Q1653440","label":"Saharan rock art","note":"The article “Saharan rock art” of the English Wikipedia (revision 1384073349) lets it begin about 12,000 years ago. The museum takes the round year."},"end":{"wikidata":"Q3531165","label":"Tin Hinan Tomb","note":"The article “Tin Hinan Tomb” of the English Wikipedia (revision 1339708205) puts the woman who was buried at Abalessa into the third or fourth century. The museum lets the period end with that century."}}},
+  {"n":3,"id":"period/punic-ports-and-numidian-kings","label":"Punic ports and Numidian kings","long":"The years in which Punic ports stood on the coast and the kings of Numidia ruled inland.","start":-814,"end":-46,"src":{"start":{"wikidata":"Q2429397","label":"Ancient Carthage","note":"The article “Ancient Carthage” of the English Wikipedia (revision 1393337245) says that Carthage was settled around 814 BC. The article “Hippo Regius” (revision 1391548570) puts the first Phoenicians at Hippo, today's Annaba, into the twelfth century BC."},"end":{"wikidata":"Q849653","label":"Battle of Thapsus","note":"The article “Battle of Thapsus” of the English Wikipedia (revision 1381864315) puts the battle into 46 BC; after it Rome made a province of the kingdom of Juba I."}}},
+  {"n":4,"id":"period/roman-africa","label":"Roman Africa","long":"The years in which Rome ruled the north of this land, and its towns were built or rebuilt in stone.","start":-46,"end":429,"src":{"start":{"wikidata":"Q849653","label":"Battle of Thapsus","note":"The article “Battle of Thapsus” of the English Wikipedia (revision 1381864315) puts the battle into 46 BC; after it Rome made a province of the kingdom of Juba I."},"end":{"wikidata":"Q10416611","label":"Vandal Kingdom","note":"The article “Vandal Kingdom” of the English Wikipedia (revision 1385884835) says that the Vandals crossed to North Africa in 429."}}},
+  {"n":5,"id":"period/vandals-byzantines-and-kingdoms-of-the-interior","label":"Vandals, Byzantines and the kingdoms of the interior","long":"The years in which Vandals and then Byzantines held the coast and its towns, and kingdoms of the land itself ruled the interior.","start":429,"end":698,"src":{"start":{"wikidata":"Q10416611","label":"Vandal Kingdom","note":"The article “Vandal Kingdom” of the English Wikipedia (revision 1385884835) says that the Vandals crossed to North Africa in 429."},"end":{"wikidata":"Q246737","label":"Exarchate of Africa","note":"The article “Exarchate of Africa” of the English Wikipedia (revision 1392438823) says that Hasan ibn al-Nu'man took Carthage in 698."}}},
+  {"n":6,"id":"period/coming-of-islam-and-first-muslim-century","label":"The coming of Islam and the first Muslim century","long":"The years in which Islam came to this land, and in which its people took part in governing it or rose against its governors.","start":670,"end":777,"src":{"start":{"wikidata":"Q423772","label":"Uqba ibn Nafi","note":"The article “Uqba ibn Nafi” of the English Wikipedia (revision 1390305405) says that he was made governor of Ifriqiya in 670 and began the building of Kairouan. The period begins before the one before it ends: until 698 the coast and the interior had different rulers."},"end":{"wikidata":"Q940123","label":"Rustamid dynasty","note":"Wikidata gives 777 as a year in which it began, beside 767, and 909 as the year in which it ended."}}},
   {
-   "n": 1,
+   "n": 7,
    "id": "period/rustamids-of-tahert-and-their-neighbours",
    "label": "The Rustamids of Tahert and their neighbours",
    "long": "The years in which the house of Rustam ruled from Tahert.",
@@ -24,7 +31,7 @@
    }
   },
   {
-   "n": 2,
+   "n": 8,
    "id": "period/fatimids-zirids-and-hammadids",
    "label": "Fatimids, Zirids and Hammadids",
    "long": "The years from the end of the Rustamid house at Tahert to the end of the Hammadid house at Béjaïa.",
@@ -42,16 +49,25 @@
      "note": "Wikidata gives 1152 as the year in which it ended."
     }
    }
-  }
+  },
+  {"n":9,"id":"period/almoravids-and-almohads","label":"Almoravids and Almohads","long":"The years in which the Almoravids and then the Almohads ruled the west and at last the whole north of this land.","start":1081,"end":1235,"src":{"start":{"wikidata":"Q185134","label":"Tlemcen","note":"The article “Tlemcen” of the English Wikipedia (revision 1392314185) says that Yusuf ibn Tashfin founded the town of Tagrart there in 1081 or 1082. The museum takes the first of the two years. The period begins before the one before it ends: until 1152 the Hammadids ruled at Béjaïa."},"end":{"wikidata":"Q17030701","label":"Kingdom of Tlemcen","note":"The article “Kingdom of Tlemcen” of the English Wikipedia (revision 1389005589) says that Yaghmurasen ibn Zyan declared his independence in 1235."}}},
+  {"n":10,"id":"period/zayyanids-of-tlemcen-and-their-neighbours","label":"The Zayyanids of Tlemcen and their neighbours","long":"The years in which the house of Zayyan ruled from Tlemcen, between the Marinids in the west and the Hafsids in the east.","start":1235,"end":1551,"src":{"start":{"wikidata":"Q17030701","label":"Kingdom of Tlemcen","note":"The article “Kingdom of Tlemcen” of the English Wikipedia (revision 1389005589) says that Yaghmurasen ibn Zyan declared his independence in 1235."},"end":{"wikidata":"Q17030701","label":"Kingdom of Tlemcen","note":"The article “Kingdom of Tlemcen” of the English Wikipedia (revision 1389005589) says that the Ottomans of Algiers took Tlemcen in 1551."}}},
+  {"n":11,"id":"period/regency-of-algiers","label":"The Regency of Algiers","long":"The years in which Algiers was the seat of a province of the Ottoman Empire that chose its own rulers.","start":1516,"end":1830,"src":{"start":{"wikidata":"Q3045696","label":"Regency of Algiers","note":"The article “Regency of Algiers” of the English Wikipedia (revision 1393323513) gives 1516 to 1830. The period begins before the one before it ends: until 1551 the house of Zayyan ruled at Tlemcen."},"end":{"wikidata":"Q3317226","label":"Invasion of Algiers","note":"The article “Invasion of Algiers (1830)” of the English Wikipedia (revision 1383096669) says that the landing began on 14 June 1830."}}},
+  {"n":12,"id":"period/french-rule","label":"French rule","long":"The years in which France took this land and ruled it, from the landing of June 1830 to the first day of the war of independence.","start":1830,"end":1954,"src":{"start":{"wikidata":"Q3317226","label":"Invasion of Algiers","note":"The article “Invasion of Algiers (1830)” of the English Wikipedia (revision 1383096669) says that the landing began on 14 June 1830."},"end":{"wikidata":"Q200790","label":"Algerian War","note":"The article “Algerian War” of the English Wikipedia (revision 1393385117) says that it began on 1 November 1954."}}},
+  {"n":13,"id":"period/war-of-independence","label":"The war of independence","long":"The years from 1 November 1954 to the independence of 5 July 1962.","start":1954,"end":1962,"src":{"start":{"wikidata":"Q200790","label":"Algerian War","note":"The article “Algerian War” of the English Wikipedia (revision 1393385117) says that it began on 1 November 1954."},"end":{"wikidata":"Q200790","label":"Algerian War","note":"The article “Algerian War” of the English Wikipedia (revision 1393385117) gives 5 July 1962 as the day of independence."}}},
+  {"n":14,"id":"period/independent-algeria","label":"Independent Algeria","long":"The years since the independence of 5 July 1962.","start":1962,"end":null,"src":{"start":{"wikidata":"Q200790","label":"Algerian War","note":"The article “Algerian War” of the English Wikipedia (revision 1393385117) gives 5 July 1962 as the day of independence."}}}
  ],
  "words": [
-  [
-   "rustamid|rostemid|rostémid",
-   "period/rustamids-of-tahert-and-their-neighbours"
-  ],
-  [
-   "hammadid|zirid",
-   "period/fatimids-zirids-and-hammadids"
-  ]
+  ["pal(a)?eolithic|acheulean|aterian|iberomaurusian", "period/first-people"],
+  ["neolithic|capsian|rock art|bubaline", "period/painted-and-engraved-sahara"],
+  ["punic|phoenician|numidian", "period/punic-ports-and-numidian-kings"],
+  ["roman africa|mauretania caesariensis", "period/roman-africa"],
+  ["vandal|byzantine", "period/vandals-byzantines-and-kingdoms-of-the-interior"],
+  ["rustamid|rostemid|rostémid", "period/rustamids-of-tahert-and-their-neighbours"],
+  ["hammadid|zirid", "period/fatimids-zirids-and-hammadids"],
+  ["almoravid|almohad", "period/almoravids-and-almohads"],
+  ["zayyanid|abdalwadid|ziyanid", "period/zayyanids-of-tlemcen-and-their-neighbours"],
+  ["regency of algiers|ottoman algeria", "period/regency-of-algiers"],
+  ["french algeria|french colonial", "period/french-rule"]
  ]
 }

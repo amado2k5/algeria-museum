@@ -11,7 +11,7 @@ import { Notes } from '#engine/site/lib/prose.ts';
 import { byImportance, type Area, type R, type Store } from '#engine/site/lib/store.ts';
 import { t } from '#engine/site/lib/strings.ts';
 import { pager } from './ledger.ts';
-import { areaUrl, block, byLand, byPeriod, comb, counted, everything, field, follow, kindUrl, lede, linked, listUrl, periodUrl, plural, rowItem, rows, SHARES, shareUrl, write, type Channel, type Share } from './shell.ts';
+import { areaUrl, block, byLand, byPeriod, comb, counted, everything, field, follow, kindUrl, lede, linked, listUrl, periodUrl, plural, rowItem, rows, SHARES, shareUrl, unwritten, write, type Channel, type Share } from './shell.ts';
 
 const factOf = (r: R | undefined, key: string) => r?.facts?.find((f) => f.k === key);
 const widest = (list: readonly Channel[], n: number): Channel[] => [...list].sort((a, b) => b.n - a.n).slice(0, n);
@@ -126,7 +126,7 @@ function peoplesPage(ctx: Ctx): void {
   const own = (r: R): Raw => { const n = r.names?.find((x) => x.lang === 'ber-Latn' || x.lang === 'kab') ?? r.names?.[0]; return n ? h` ${name(n.t, n.lang)}` : h``; };
   page(ctx, 'people', h`
 ${list.length ? h`${block('comb', t('share.people.comb'), h`<div class="comb-box"><ol class="comb equal">${list.map((r) => h`<li>${hasPage(store, r) ? h`<a class="channel" href="${r.url}"><span class="name">${r.label}</span></a>` : h`<div class="channel"><span class="name">${r.label}</span></div>`}</li>`)}</ol></div><p>${t('people.own')}</p>`, 'wide first')}
-${block('names', t('people.names'), h`<ul class="rows">${list.map((r) => h`<li>${linked(store, r)}${own(r)} <span class="desc">${r.desc ?? ''}</span></li>`)}</ul>`)}` : h`<p class="block">${t('people.none')}</p>`}
+${block('names', t('people.names'), h`<ul class="rows">${list.map((r) => h`<li>${linked(store, r)}${own(r)}${unwritten(r, !hasPage(store, r))} <span class="desc">${r.desc ?? ''}</span></li>`)}</ul>`)}` : h`<p class="block">${t('people.none')}</p>`}
 <ul class="block rows"><li><a href="${listUrl('person')}">${t('people.persons')}</a></li><li><a href="${listUrl('group')}">${t('people.groups')}</a></li></ul>
 ${follow(others('people'))}`, lede(t('people.line')));
 }

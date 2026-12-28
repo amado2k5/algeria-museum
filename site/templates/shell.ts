@@ -34,6 +34,8 @@ export const kindUrl = (cls: string, kind: string): string => `${listUrl(cls)}ki
 export const plural = (store: Store, cls: string): string => capital(store.schema.classes[cls]!.plural);
 export const link = (r: Pick<R, 'url' | 'label'>): Raw => h`<a href="${r.url}">${r.label}</a>`;
 export const linked = (store: Store, r: R): Raw => (hasPage(store, r) ? link(r) : h`<span class="nolink">${r.label}</span>`);
+/** A people or a group that is named and has no page says so in its row. */
+export const unwritten = (r: R, noPage: boolean): Raw | '' => (noPage && r.cls === 'group' ? h` <span class="small">${t('page.unwritten')}</span>` : '');
 /** All records of the ten classes that a comb counts. */
 export const counted = (store: Store): R[] => STORY_CLASSES.flatMap((c) => store.byClass.get(c) ?? []);
 export const figure = (n: number, claim?: string): Raw => h`<span class="n"${claim ? raw(` data-claim="${claim}"`) : ''}>${num(n)}</span>`;
@@ -100,7 +102,7 @@ export function byPeriod(store: Store, list: readonly R[], href: (id: string) =>
 /** One record in a list: its name, its names in other scripts, and what tells it apart. */
 export function rowItem(row: Row, note: Raw | string = '', anchor = ''): Raw {
   const small = [row.kind, row.where, row.when, row.doubt].filter(Boolean).join(' · ');
-  return h`<li${anchor ? raw(` id="${anchor}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="nolink">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${small ? h` <span class="small">${small}</span>` : ''}${note ? h` <span class="small">${note}</span>` : ''}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}</li>`;
+  return h`<li${anchor ? raw(` id="${anchor}"`) : ''}>${row.url ? h`<a href="${row.url}">${row.label}</a>` : h`<span class="nolink">${row.label}</span>`}${row.names.map((n) => h` ${name(n.text, n.lang)}`)}${small ? h` <span class="small">${small}</span>` : ''}${note ? h` <span class="small">${note}</span>` : ''}${unwritten(row.r, !row.url)}${row.desc ? h` <span class="desc">${row.desc}</span>` : ''}</li>`;
 }
 export const rows = (list: readonly Row[]): Raw | '' => (list.length ? h`<ul class="rows">${list.map((r) => rowItem(r))}</ul>` : '');
 

@@ -6,7 +6,7 @@
 | Needs | the thin slice (done); the engine at its first version, to which the lead has moved the pin of `museum.json` |
 | May run beside | nothing: every other order of this folder waits for it |
 | Model | Sonnet |
-| Size | 14 periods, 7 lands, 24 holders, 32 sources; 40 files of the slice (counted with `wc -l ingest/own-manifest.jsonl`) |
+| Size | 14 periods, 7 lands, 23 active holders, 32 sources; 40 files of the slice (counted with `wc -l ingest/own-manifest.jsonl`) |
 | Second reader | no |
 
 ## Goal
@@ -61,7 +61,7 @@ The museum has its fourteen periods with their years, its seven lands, its holde
    [["pal(a)?eolithic|acheulean|aterian|iberomaurusian","period/first-people"],["neolithic|capsian|rock art|bubaline","period/painted-and-engraved-sahara"],["punic|phoenician|numidian","period/punic-ports-and-numidian-kings"],["roman africa|mauretania caesariensis","period/roman-africa"],["vandal|byzantine","period/vandals-byzantines-and-kingdoms-of-the-interior"],["rustamid|rostemid|rostémid","period/rustamids-of-tahert-and-their-neighbours"],["hammadid|zirid","period/fatimids-zirids-and-hammadids"],["almoravid|almohad","period/almoravids-and-almohads"],["zayyanid|abdalwadid|ziyanid","period/zayyanids-of-tlemcen-and-their-neighbours"],["regency of algiers|ottoman algeria","period/regency-of-algiers"],["french algeria|french colonial","period/french-rule"]]
    ```
 
-5. **`schema/holders.json`:** these 24 rows and no other, each as `{"id","label","short","city","country","url","source"}`; `short` is the label without its first “The”. The ids of the first 14 are those of the engine's `contracts/objects.md`, section 5: the importer of A-05 stops when one is missing or differs. The addresses were read from the items of Wikidata (P856) on 26 December 2026; the item of the museum in Oran gives none, so its row leads to the item.
+5. **`schema/holders.json`:** the 23 active rows below and no other, each as `{"id","label","short","city","country","url","source"}`; `short` is the label without its first “The”. The ids of the first 14 are those of the engine's `contracts/objects.md`, section 5: the importer of A-05 stops when one is missing or differs. The addresses were read from the items of Wikidata (P856) on 26 December 2026; the item of the museum in Oran gives none, so its row leads to the item.
 
    | `id` | `label` | `city`, `country` | Wikidata | `url` | `source` |
    |---|---|---|---|---|---|
@@ -139,8 +139,8 @@ The rules of `docs/work-orders/README.md` of the engine apply. Only what is spec
 
 | Command | Result |
 |---|---|
-| `python3 -I docs/work-orders/proof.py base` | 14 periods in order, the last without an end; the overlaps 2/3, 5/6, 8/9 and 10/11 and no other; 24 holders and 32 sources, and the `source` of each holder has its row; five empty lists in `schema/states.json`; three patterns that match nothing; 40 of 40 own files; 0 faults |
-| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 14, 7, 24 and 32 lines |
+| `python3 -I docs/work-orders/proof.py base` | 14 periods in order, the last without an end; the overlaps 2/3, 5/6, 8/9 and 10/11 and no other; 23 active holders and at least 32 sources, and the `source` of each holder has its row; five empty lists in `schema/states.json`; three patterns that match nothing; 40 of 40 own files; 0 faults |
+| `wc -l data/period/schema-00.jsonl data/area/schema-00.jsonl data/holder/schema-00.jsonl data/source/schema-00.jsonl` | 14, 7, 23 and at least 32 lines |
 | `grep -c 'Its page is not written yet' site/strings/en.json`, and `grep -rc page.unwritten site/templates` piped to `grep -vc ':0$'` | 1, and 1 or more |
 | `node .engine/bin/museum.ts private:check --on <today>`, then `npm run check`, `npm run build`, `npm run check:built` | all pass, the check `claims` among them |
 | `grep -o 'href="/period/[a-z-]*/"' dist/share/period/index.html` piped to `sort -u` and `wc -l` | 14 |

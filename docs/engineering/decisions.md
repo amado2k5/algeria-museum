@@ -162,3 +162,18 @@ channel shows where help is wanted. The ways to give have channels of one width,
 **To reverse.** Take `PART` and the emblem out of `site/templates/shell.ts`, and `volunteer` and `donate` out of
 `PAGES` in `site/templates/about.ts`. The two addresses were published, so give each a row in the redirect table that
 leads to `/about/`, and write `site/addresses.lock` anew. The former icons and card are in git, at the commit before.
+
+## D14 · The base lists
+
+**Decided on 27 December 2026, order A-01.** The fourteen periods have their years in `schema/periods.json`, letter by
+letter as the order states them; four pairs overlap. `schema/holders.json` holds 23 holders; the row of the Ahmed Zabana National Museum waits and `schema/sources.json` 55
+sources: the slice had grown from 13 to 36 sources after the order was written, and all of them stay.
+`schema/states.json` and `caution.json` are empty in the shape that the importers read. A named people or group without a
+page says so in its row (`unwritten` in `site/templates/shell.ts`; the order named `parts.ts`, but the rows are drawn
+from `shell.ts` and `shares.ts`).
+
+**A holder's row carries its number of Wikidata** where the table of the order gives one, so that the record of the
+holder has it in `ext`. The list of keys in the order leaves it out, and its note on the coin cabinet of Berlin implies it.
+
+**To reverse.** Change the row in its file under `schema/` and run the step `base` again; for the sentence, take the
+function `unwritten` and the string `page.unwritten` out.

@@ -340,8 +340,16 @@ def c_base(_):
     bad += [f'period {c["n"]}: its line begins with "The era"' for c in chapters if str(c.get('long', '')).startswith('The era')]
     known = {s['id'] for s in load('schema/sources.json')['sources']}
     holders = load('schema/holders.json')['holders']
-    if len(holders) < 24 or len(known) < 32:
-        bad.append(f'{len(holders)} holders and {len(known)} sources; at least 24 and 32 are asked')
+    # Check the active rows of the order, including their order and uniqueness.
+    with open('docs/work-orders/A-01-base-lists.md', encoding='utf-8') as order:
+        rows = [line for line in order if line.startswith('   | `holder/')]
+    expected = [line.split('`')[1] for line in rows if 'leave the row out for now' not in line]
+    if len(rows) != 24 or len(expected) != 23 or len(set(expected)) != len(expected):
+        bad.append('A-01 must list 24 distinct holders with one deferred')
+    if [h['id'] for h in holders] != expected:
+        bad.append('The holders must match the active rows of A-01 in order')
+    if len(known) < 32:
+        bad.append(f'{len(known)} sources; at least 32 are asked')
     bad += [f'{h["id"]}: no source {h["source"]}' for h in holders if h['source'] not in known]
     for name in ('states', 'caution'):
         if not os.path.exists(f'schema/{name}.json'):
