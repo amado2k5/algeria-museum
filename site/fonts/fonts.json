@@ -4,9 +4,24 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin",
-  "file": "text/eb-garamond-italic-latin-1b52848d0f.woff2",
-  "bytes": 17904,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C9, U+00CE, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00FB-00FC, U+0153, U+0304, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/eb-garamond-italic-latin-b66de0239d.woff2",
+  "bytes": 17988,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7, U+00C9, U+00CE, U+00DB, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00F6, U+00FB-00FC, U+0131, U+0153, U+0304, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "7aa60c87b0336b99",
+  "licence": "text/eb-garamond/LICENSE",
+  "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)"
+ },
+ {
+  "family": "EB Garamond",
+  "weight": "400",
+  "style": "italic",
+  "subset": "latin-ext",
+  "file": "text/eb-garamond-italic-latin-ext-494cdba47c.woff2",
+  "bytes": 636,
+  "range": "U+02BC",
   "scripts": [
    "latn"
   ],
@@ -19,9 +34,24 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/eb-garamond-regular-latin-8d3db27fcc.woff2",
-  "bytes": 16928,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C9, U+00CE, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00FB-00FC, U+0153, U+0304, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/eb-garamond-regular-latin-8aa879d2c2.woff2",
+  "bytes": 17096,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7, U+00C9, U+00CE, U+00DB, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00F6, U+00FB-00FC, U+0131, U+0153, U+0304, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "eae1d50e47b8fdae",
+  "licence": "text/eb-garamond/LICENSE",
+  "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)"
+ },
+ {
+  "family": "EB Garamond",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/eb-garamond-regular-latin-ext-019ef2ce66.woff2",
+  "bytes": 628,
+  "range": "U+02BC",
   "scripts": [
    "latn"
   ],
@@ -34,9 +64,24 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/eb-garamond-600-latin-16c4354429.woff2",
-  "bytes": 18076,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C9, U+00CE, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00FB-00FC, U+0153, U+0304, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/eb-garamond-600-latin-cf1c5b6785.woff2",
+  "bytes": 18176,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7, U+00C9, U+00CE, U+00DB, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00F6, U+00FB-00FC, U+0131, U+0153, U+0304, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "47210c243e79c79a",
+  "licence": "text/eb-garamond/LICENSE",
+  "copyright": "Copyright 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12)"
+ },
+ {
+  "family": "EB Garamond",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/eb-garamond-600-latin-ext-5c821b2ff4.woff2",
+  "bytes": 652,
+  "range": "U+02BC",
   "scripts": [
    "latn"
   ],
@@ -64,9 +109,9 @@
   "weight": "400",
   "style": "italic",
   "subset": "latin-ext",
-  "file": "text/eb-garamond-italic-latin-ext-3632394fc4.woff2",
-  "bytes": 4340,
-  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+013A, U+013C, U+0144, U+0146, U+014D, U+017E, U+02BD-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
+  "file": "text/eb-garamond-italic-latin-ext-eaf4f257ee.woff2",
+  "bytes": 4560,
+  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+0130, U+013A, U+013C, U+0144, U+0146, U+014D, U+015E-015F, U+017E, U+02BC-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
   "scripts": [
    "latn"
   ],
@@ -109,9 +154,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/eb-garamond-regular-latin-ext-65d16d64d3.woff2",
-  "bytes": 4132,
-  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+013A, U+013C, U+0144, U+0146, U+014D, U+017E, U+02BD-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
+  "file": "text/eb-garamond-regular-latin-ext-ac344981f2.woff2",
+  "bytes": 4412,
+  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+0130, U+013A, U+013C, U+0144, U+0146, U+014D, U+015E-015F, U+017E, U+02BC-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
   "scripts": [
    "latn"
   ],
@@ -154,9 +199,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/eb-garamond-600-latin-ext-d81387926a.woff2",
-  "bytes": 4244,
-  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+013A, U+013C, U+0144, U+0146, U+014D, U+017E, U+02BD-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
+  "file": "text/eb-garamond-600-latin-ext-f6e7b2789d.woff2",
+  "bytes": 4524,
+  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+0130, U+013A, U+013C, U+0144, U+0146, U+014D, U+015E-015F, U+017E, U+02BC-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
   "scripts": [
    "latn"
   ],
@@ -184,9 +229,24 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/inter-regular-latin-e163f94f63.woff2",
-  "bytes": 13452,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C9, U+00CE, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00FB-00FC, U+0153, U+0304, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/inter-regular-latin-bae5602ac9.woff2",
+  "bytes": 14012,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7, U+00C9, U+00CE, U+00DB, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00F6, U+00FB-00FC, U+0131, U+0153, U+0304, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "c80dc32f725bc0d2",
+  "licence": "text/inter/LICENSE",
+  "copyright": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)"
+ },
+ {
+  "family": "Inter",
+  "weight": "400",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/inter-regular-latin-ext-08045de505.woff2",
+  "bytes": 688,
+  "range": "U+02BC",
   "scripts": [
    "latn"
   ],
@@ -199,9 +259,24 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/inter-600-latin-ca5dce4531.woff2",
-  "bytes": 13828,
-  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C9, U+00CE, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00FB-00FC, U+0153, U+0304, U+2013, U+2018-2019, U+201C-201D, U+2026",
+  "file": "text/inter-600-latin-69f1eabb4a.woff2",
+  "bytes": 14456,
+  "range": "U+0020-007E, U+00A9, U+00B0, U+00B7, U+00C2, U+00C7, U+00C9, U+00CE, U+00DB, U+00E0-00E3, U+00E7-00E9, U+00EB-00EC, U+00EE-00EF, U+00F1, U+00F3, U+00F6, U+00FB-00FC, U+0131, U+0153, U+0304, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+  "scripts": [
+   "latn"
+  ],
+  "source": "a65d6cf3472be692",
+  "licence": "text/inter/LICENSE",
+  "copyright": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)"
+ },
+ {
+  "family": "Inter",
+  "weight": "600",
+  "style": "normal",
+  "subset": "latin-ext",
+  "file": "text/inter-600-latin-ext-701c539337.woff2",
+  "bytes": 688,
+  "range": "U+02BC",
   "scripts": [
    "latn"
   ],
@@ -229,9 +304,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/inter-regular-latin-ext-c6967c57e3.woff2",
-  "bytes": 2728,
-  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+013A, U+013C, U+0144, U+0146, U+014D, U+017E, U+02BD-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
+  "file": "text/inter-regular-latin-ext-3e126d0260.woff2",
+  "bytes": 2996,
+  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+0130, U+013A, U+013C, U+0144, U+0146, U+014D, U+015E-015F, U+017E, U+02BC-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
   "scripts": [
    "latn"
   ],
@@ -274,9 +349,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin-ext",
-  "file": "text/inter-600-latin-ext-12463d1420.woff2",
-  "bytes": 2764,
-  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+013A, U+013C, U+0144, U+0146, U+014D, U+017E, U+02BD-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
+  "file": "text/inter-600-latin-ext-94c371398c.woff2",
+  "bytes": 2984,
+  "range": "U+0101, U+0117, U+011E-011F, U+012B, U+0130, U+013A, U+013C, U+0144, U+0146, U+014D, U+015E-015F, U+017E, U+02BC-02BE, U+1E0C-1E0D, U+1E24-1E25, U+1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E92-1E93",
   "scripts": [
    "latn"
   ],
@@ -304,9 +379,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "arab",
-  "file": "text/mada-regular-arab-ef8db66f65.woff2",
-  "bytes": 4792,
-  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0686, U+06A4-06A5, U+06A8, U+06BE, U+06CC",
+  "file": "text/mada-regular-arab-cd3557d4ab.woff2",
+  "bytes": 4888,
+  "range": "U+0020, U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0686, U+06A4-06A5, U+06A8, U+06BE, U+06CC",
   "script": "arab",
   "scripts": [
    "arab"
@@ -320,9 +395,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "arab",
-  "file": "text/mada-600-arab-c79a9676c9.woff2",
-  "bytes": 5024,
-  "range": "U+0020, U+060C, U+0621-0623, U+0625-063A, U+0640-064A, U+064E-0652, U+0686, U+06A4-06A5, U+06A8, U+06BE, U+06CC",
+  "file": "text/mada-600-arab-fd84ecc1da.woff2",
+  "bytes": 5092,
+  "range": "U+0020, U+060C, U+061B, U+0621-063A, U+0640-064B, U+064E-0652, U+0686, U+06A4-06A5, U+06A8, U+06BE, U+06CC",
   "script": "arab",
   "scripts": [
    "arab"
@@ -433,9 +508,9 @@
   "weight": "400",
   "style": "normal",
   "subset": "latin",
-  "file": "text/mada-regular-latin-79e2428b05.woff2",
-  "bytes": 760,
-  "range": "U+0020, U+0027, U+002C-002D, U+002F, U+005F",
+  "file": "text/mada-regular-latin-bd16c5349d.woff2",
+  "bytes": 1592,
+  "range": "U+0020, U+0027-0029, U+002C-002D, U+002F-0039, U+005F, U+2014",
   "scripts": [
    "arab"
   ],
@@ -448,9 +523,9 @@
   "weight": "600",
   "style": "normal",
   "subset": "latin",
-  "file": "text/mada-600-latin-7a0b3e9006.woff2",
-  "bytes": 756,
-  "range": "U+0020, U+0027, U+002C-002D, U+002F, U+005F",
+  "file": "text/mada-600-latin-06fbedb242.woff2",
+  "bytes": 1616,
+  "range": "U+0020, U+0027-0029, U+002C-002D, U+002F-0039, U+005F, U+2014",
   "scripts": [
    "arab"
   ],

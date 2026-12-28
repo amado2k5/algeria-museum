@@ -2,6 +2,7 @@
  "v": 1,
  "about": "What the import remembers between two runs: the step of each shard, the records that stand under another id, and the edges and pictures that wait for a record. Written by \"museum ingest\"; never by hand.",
  "shards": {
+  "im": "im",
   "places": "places",
   "schema": "base",
   "selected-border": "border",
@@ -10,5 +11,306 @@
   "selected-violence": "violence"
  },
  "heirs": {},
- "open": {}
+ "open": {
+  "person/abd-al-samad-al-dinawari": {
+   "rel": [
+    [
+     0,
+     [
+      "died_in",
+      "wikidata:Q1530",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q1530",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-yaqub-yusuf-an-nasr": {
+   "rel": [
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q1028",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "child_of",
+      "wikidata:Q335496",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "successor_of",
+      "wikidata:Q335496",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/abu-zakariya-al-hafsi": {
+   "rel": [
+    [
+     1,
+     [
+      "founder_of",
+      "wikidata:Q752662",
+      {
+       "s": 1
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "ruler_of",
+      "wikidata:Q752662",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-hasan-ibn-ali-al-zayri": {
+   "rel": [
+    [
+     1,
+     [
+      "ruler_of",
+      "wikidata:Q622855",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/al-tadmiri-ahmad-ibn-abd-al-jalil": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q10400",
+      {
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/edulji-dinshaw": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q8660",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-al-ahmar-ismail-ibn-yusuf": {
+   "rel": [
+    [
+     0,
+     [
+      "lived_in",
+      "wikidata:Q8810",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/ibn-tumart": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q115810943",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     4,
+     [
+      "lived_in",
+      "wikidata:Q796",
+      {
+       "cert": "low",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/kaddour-benghabrit": {
+   "rel": [
+    [
+     1,
+     [
+      "died_in",
+      "wikidata:Q238723",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "buried_in",
+      "wikidata:Q392564",
+      {
+       "cert": "medium",
+       "s": 4
+      }
+     ]
+    ]
+   ]
+  },
+  "person/kemal-reis": {
+   "rel": [
+    [
+     0,
+     [
+      "born_in",
+      "wikidata:Q216907",
+      {
+       "cert": "medium",
+       "s": 2
+      }
+     ]
+    ]
+   ]
+  },
+  "person/mohamed-bachir-el-ibrahimi": {
+   "rel": [
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q262",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "person/saad-bouh": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q137108",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  },
+  "person/tayeb-el-oqbi": {
+   "rel": [
+    [
+     1,
+     [
+      "buried_in",
+      "wikidata:Q262",
+      {
+       "cert": "medium",
+       "s": 3
+      }
+     ]
+    ]
+   ]
+  },
+  "person/uqba-ibn-nafi": {
+   "rel": [
+    [
+     0,
+     [
+      "member_of",
+      "wikidata:Q485732",
+      {
+       "s": 2
+      }
+     ]
+    ],
+    [
+     2,
+     [
+      "died_in",
+      "wikidata:Q98749704",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ],
+    [
+     3,
+     [
+      "buried_in",
+      "wikidata:Q48813977",
+      {
+       "cert": "medium",
+       "s": 0
+      }
+     ]
+    ]
+   ]
+  },
+  "place/annaba-im": {
+   "rel": [
+    [
+     0,
+     [
+      "located_in",
+      "wikidata:Q262",
+      {
+       "s": 1
+      }
+     ]
+    ]
+   ]
+  }
+ }
 }

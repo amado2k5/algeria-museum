@@ -10,7 +10,9 @@
   "human-remains": [],
   "image-withheld": [],
   "modern-dead": [],
-  "no-depiction": [],
+  "no-depiction": [
+   "person/uqba-ibn-nafi"
+  ],
   "prophet-depiction": []
  }
 }
